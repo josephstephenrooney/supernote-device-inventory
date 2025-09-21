@@ -1,0 +1,230 @@
+Service: bluetooth_manager
+==================================================
+
+Bluetooth Status
+  enabled: true
+  state: ON
+  address: F0:23:AE:12:90:7D
+  name: Supernote A5 X2 Manta
+  time since enabled: 00:04:33.271
+
+Enable log:
+  09-19 13:39:27  Enabled  due to APPLICATION_REQUEST by com.ratta.supernote.launcher
+  09-19 13:39:29  Enabled  due to APPLICATION_REQUEST by com.ratta.settings
+  09-19 13:39:29  Enabled  due to APPLICATION_REQUEST by com.ratta.settings
+  09-19 13:39:36  Enabled  due to RESTARTED by android
+  09-19 14:19:23 Disabled  due to APPLICATION_REQUEST by null
+  09-20 15:53:56  Enabled  due to APPLICATION_REQUEST by null
+  09-21 11:17:32 Disabled  due to APPLICATION_REQUEST by null
+  09-21 13:27:16  Enabled  due to APPLICATION_REQUEST by null
+
+Bluetooth crashed 0 times
+
+0 BLE apps registered
+
+BluetoothManagerService:
+  mEnable:true
+  mQuietEnable:false
+  mEnableExternal:true
+  mQuietEnableExternal:false
+
+
+AdapterProperties
+  Name: Supernote A5 X2 Manta
+  Address: F0:23:AE:12:90:7D
+  BluetoothClass: 1a0110
+  ScanMode: SCAN_MODE_CONNECTABLE
+  ConnectionState: STATE_DISCONNECTED
+  State: ON
+  MaxConnectedAudioDevices: 5
+  A2dpOffloadEnabled: false
+  Discovering: false
+  DiscoveryEndMs: 0
+  Bonded devices:
+    DB:F1:2C:E4:25:AD [  LE  ] MX Master 3S
+    15:14:DB:F5:82:6A [BR/EDR] Bluetooth 5.1 Keyboard
+mSnoopLogSettingAtEnable = empty
+mDefaultSnoopLogSettingAtEnable = null
+
+AdapterState:
+ total records=4
+ rec[0]: time=09-21 13:27:16.927 processed=OffState org=OffState dest=TurningBleOnState what=3(0x3) BLE_TURN_ON
+ rec[1]: time=09-21 13:27:18.976 processed=TurningBleOnState org=TurningBleOnState dest=BleOnState what=7(0x7) BLE_STARTED
+ rec[2]: time=09-21 13:27:18.981 processed=BleOnState org=BleOnState dest=TurningOnState what=1(0x1) USER_TURN_ON
+ rec[3]: time=09-21 13:27:19.082 processed=TurningOnState org=TurningOnState dest=OnState what=5(0x5) BREDR_STARTED
+curState=OnState
+
+SilenceDeviceManager:
+  Address            | Is silenced?
+
+BluetoothDatabase:
+  Metadata Changes:
+
+Metadata:
+    DB:F1:2C:E4:25:AD {profile connection policy(A2DP=-1|A2DP_SINK=-1|HEADSET=-1|HEADSET_CLIENT=-1|HID_HOST=100|PAN=-1|PBAP=-1|PBAP_CLIENT=-1|MAP=-1|MAP_CLIENT=-1|SAP=-1|HEARING_AID=-1), optional codec(support=-1|enabled=-1), custom metadata(manufacturer_name=null|model_name=null|software_version=null|hardware_version=null|companion_app=null|main_icon=null|is_untethered_headset=null|untethered_left_icon=null|untethered_right_icon=null|untethered_case_icon=null|untethered_left_battery=null|untethered_right_battery=null|untethered_case_battery=null|untethered_left_charging=null|untethered_right_charging=null|untethered_case_charging=null|enhanced_settings_ui_uri=null)}
+    15:14:DB:F5:82:6A {profile connection policy(A2DP=-1|A2DP_SINK=-1|HEADSET=-1|HEADSET_CLIENT=-1|HID_HOST=100|PAN=-1|PBAP=-1|PBAP_CLIENT=-1|MAP=-1|MAP_CLIENT=-1|SAP=-1|HEARING_AID=-1), optional codec(support=-1|enabled=-1), custom metadata(manufacturer_name=null|model_name=null|software_version=null|hardware_version=null|companion_app=null|main_icon=null|is_untethered_headset=null|untethered_left_icon=null|untethered_right_icon=null|untethered_case_icon=null|untethered_left_battery=null|untethered_right_battery=null|untethered_case_battery=null|untethered_left_charging=null|untethered_right_charging=null|untethered_case_charging=null|enhanced_settings_ui_uri=null)}
+
+Profile: GattService
+  mAdvertisingServiceUuids:
+  mMaxScanFilters: 0
+
+Registered App
+  Scanner:
+  Client:
+  Server:
+
+
+GATT Scanner Map
+  Entries: 0
+
+GATT Client Map
+  Entries: 0
+
+GATT Server Map
+  Entries: 0
+
+GATT Handle Map
+  Entries: 0
+  Requests: 0
+
+Profile: HeadsetService
+  mMaxHeadsetConnections: 5
+  DefaultMaxHeadsetConnections: 5
+  mActiveDevice: null
+  isInbandRingingEnabled: false
+  isInbandRingingSupported: false
+  mInbandRingingRuntimeDisable: false
+  mAudioRouteAllowed: true
+  mVoiceRecognitionStarted: false
+  mVoiceRecognitionTimeoutEvent: null
+  mVirtualCallStarted: false
+  mDialingOutTimeoutEvent: null
+  mForceScoAudio: false
+  mCreated: true
+  mStarted: true
+  AudioManager.isBluetoothScoOn(): false
+  Telecom.isInCall(): false
+  Telecom.isRinging(): false
+
+Profile: A2dpService
+  mActiveDevice: null
+  mMaxConnectedAudioDevices: 5
+  codecConfigPriorities:
+    SBC: 1001
+    AAC: 2001
+    aptX: 3001
+    aptX HD: 4001
+    LDAC: 5001
+  mA2dpOffloadEnabled: false
+
+Profile: HidHostService
+  mTargetDevice: null
+  mInputDevices:
+
+Profile: AvrcpTargetService:
+  List of MediaControllers: size=0
+  List of Browsers: size=0
+  Avrcp Active Player Events:
+  
+  Avrcp Audio Playback State Events:
+  
+  Avrcp Media Key Events:
+  
+  AvrcpVolumeManager:
+    mCurrentDevice: null
+    Current System Volume: 8
+    Device Volume Memory Map:
+      Device Address    : Device Name    : Vol : AbsVol
+    Avrcp Volume Events:
+
+Profile: AvrcpControllerService
+  Devices Tracked = 0
+
+  sBrowseTree: Size: 2
+  Cover Artwork Enabled: False
+Profile: HidDeviceService
+
+Connection Events:
+  None
+
+Bond Events: 
+  Total Number of events: 0
+
+A2DP State:
+  TxQueue:
+  Counts (enqueue/dequeue/readbuf)                        : 0 / 0 / 0
+  Last update time ago in ms (enqueue/dequeue/readbuf)    : 0 / 0 / 0
+  Frames per packet (total/max/ave)                       : 0 / 0 / 0
+  Counts (flushed/dropped/dropouts)                       : 0 / 0 / 0
+  Counts (max dropped)                                    : 0
+  Last update time ago in ms (flushed/dropped)            : 0 / 0
+  Counts (underflow)                                      : 0
+  Bytes (underflow)                                       : 0
+  Last update time ago in ms (underflow)                  : 0
+  Enqueue deviation counts (overdue/premature)            : 0 / 0
+  Enqueue overdue scheduling time in ms (total/max/ave)   : 0 / 0 / 0
+  Enqueue premature scheduling time in ms (total/max/ave) : 0 / 0 / 0
+  Dequeue deviation counts (overdue/premature)            : 0 / 0
+  Dequeue overdue scheduling time in ms (total/max/ave)   : 0 / 0 / 0
+  Dequeue premature scheduling time in ms (total/max/ave) : 0 / 0 / 0
+
+A2DP Source State: Enabled
+  Active peer: 00:00:00:00:00:00
+
+A2DP Sink State: Disabled
+
+AVRCP Target Native Service: 0 devices
+
+Bluetooth Config:
+  Config Source: Original file
+  Devices loaded: 5
+  File created/tagged: 2025-09-19 13:39:28
+  File source: Empty
+
+Bluetooth HF Client BTA Statistics
+
+Bluetooth Wakelock Statistics:
+  Is acquired                    : false
+  Acquired/released count        : 38 / 38
+  Acquired/released error count  : 0 / 0
+  Last acquire/release error code: 0 / 0
+  Last acquired time (ms)        : 1
+  Acquired time min/max/avg (ms) : 0 / 1724 / 50
+  Total acquired time (ms)       : 1900
+  Total run time (ms)            : 272716
+
+Bluetooth Memory Allocation Statistics:
+  Total allocated/free/used counts : 0 / 0 / 0
+  Total allocated/free/used octets : 0 / 0 / 0
+
+Bluetooth Alarms Statistics:
+  Total Alarms: 0
+
+Hearing Aid Manager:
+  Hearing Aid Audio HAL:
+    Counts (underflow)                                      : 0
+    Bytes (underflow)                                       : 0
+    Last update time ago in ms (underflow)                  : 0
+
+
+connection_manager state:
+	devices attempting connection: 1
+	 * db:f1:2c:e4:25:ad: 
+		apps doing background connect: 4, 
+
+BT Quality Report Events: 
+Event queue is empty.
+--- BEGIN:BTSNOOP_LOG_SUMMARY (3580 bytes in) ---
+AnZH0ANTPwYAeJzdl11IVEEUx8/ce3fvdXd29+4qsZnZgBoRpeYqfRmmm6iQIGoSVNRSG1T4kdmLIWsv+SBlUS9lb0EWlA9Fr0mPRVL06mtYEPRFUZB5O2dmyhZkeyva
+Obhy/P/nzMxv5l5nLbCAmjA52Bj3CwHcsMUwtTCKTJR8LoQx9vtJCjJMv5s7HWAQxNhooCPB7Um/VwQBWWPIp2okVI12hg7mQgTjvEUSZ5gGG6xgBPxHydJFlgIXQhi3
+pSXAMB25GJsue0+GFBkMF1owMrL8Loap53nmU+8d/lpY8zHyerHhy4RXQvYvnpf56smGPS1wYNnmw2ij0pbLIIrxRg4eZpYLYMwsPluc886MkesCuXpw4rTAqWtMLrCH
+gx9jO4IRvdxQ4s0CtfpeLstfsVR5RuWrA7/KM8P+bRLjpnIZ5Ao4v1yGkQkuuTqo1rCexHs9zrCifIQqRASu1IFJKfkYpqOkjZJmCNyeALTJ4jbD9BtESK1HnqJEyP25
+Y6v9wVTCM0EWj1MBU1leaAumKEuwZLlKlvVq/Bq/Gn+9Hr+NzkiV6t6ru1fR+K0O/ZBlnCxlQh6pt7K7wzBdBa2MA4cRkplwMiWGpCGPqq0AMAFkCdEEGHfUrs/sIEuZ
+X1sUo9NUJehmLQNTP26Gafkk4nu4INHMaXdsGNPdm9VWVtAZaNH4Z7XWorTH9AwltXZdPwBJ9Uw9Ia2cmy4rpvSS7lmuTs8sqXFugCDxte4aV+I8iRHH8MlCE1qMOHI5
+D0ks4uBhzHOSFhimTcn22kRtXbJONPYOpE4cTO6uEXsaO7tFYnNlrWhvHRZN3aKuskbs60kPnjrW37dNbKpObK3cVL1l84Hln5P/oi1g1CMTUci/dp0eSA/29Q+lRWOd
+2Fsj2lN9Q6l/PcG/0OTbKahOSSGHzxhT+GfRyT+wFQXLUmEm8521/1j5/2vEYlqz6FQsjKrcLEwTYnlJg1h0LLGgV8vzy8hiLTcOSfGRqcS1ClQf5AblM2PRvERFLDZm
+H5rjkJuFjSzW5CMNYnErkMXiVX9uFgUmj+YlDWIRzz4XNyA3i6AZiOYlDWJxLvtc0P/WXCxCkkU4/2gQi5Klc0HX13QYWUSFze5WvNzwYY4ck5ZyRAWsxjiKHUVIrASn
+Gr9F6RaHdfj5if2s+p0ue3hBZyFBd+rGLuxTyvGrTEzKD/QLu1TdPw9SyWLOpHbSUFqx0g5rTd5pM0vaD8SY/hk=
+--- END:BTSNOOP_LOG_SUMMARY ---
+--------- 0.015s was the duration of dumpsys bluetooth_manager, ending at: 2025-09-21 13:31:49
+-------------------------------------------------------------------------------

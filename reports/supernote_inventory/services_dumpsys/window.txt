@@ -1,0 +1,1154 @@
+Service: window
+==================================================
+
+-------------------------------------------------------------------------------
+WINDOW MANAGER LAST ANR (dumpsys window lastanr)
+  <no ANR has occurred since boot>
+
+-------------------------------------------------------------------------------
+WINDOW MANAGER POLICY STATE (dumpsys window policy)
+    mSafeMode=false mSystemReady=true mSystemBooted=true
+    mCameraLensCoverState=CAMERA_LENS_COVER_ABSENT
+    mWakeGestureEnabledSetting=true
+    mUiMode=UI_MODE_TYPE_NORMALmEnableCarDockHomeCapture=true
+    mLidKeyboardAccessibility=0 mLidNavigationAccessibility=0 getLidBehavior=LID_BEHAVIOR_NONE
+    mLongPressOnBackBehavior=LONG_PRESS_BACK_NOTHING
+    mLongPressOnHomeBehavior=LONG_PRESS_HOME_NOTHING
+    mDoubleTapOnHomeBehavior=DOUBLE_TAP_HOME_NOTHING
+    mShortPressOnPowerBehavior=SHORT_PRESS_POWER_GO_TO_SLEEP
+    mLongPressOnPowerBehavior=LONG_PRESS_POWER_GLOBAL_ACTIONS
+    mVeryLongPressOnPowerBehavior=VERY_LONG_PRESS_POWER_NOTHING
+    mDoublePressOnPowerBehavior=MULTI_PRESS_POWER_NOTHING
+    mTriplePressOnPowerBehavior=MULTI_PRESS_POWER_NOTHING
+    mShortPressOnSleepBehavior=SHORT_PRESS_SLEEP_GO_TO_SLEEP
+    mShortPressOnWindowBehavior=SHORT_PRESS_WINDOW_NOTHING
+    mAllowStartActivityForLongPressOnPowerDuringSetup=false
+    mHasSoftInput=true mHapticTextHandleEnabled=false
+    mDismissImeOnBackKeyPressed=false mIncallPowerBehavior=sleep
+    mIncallBackBehavior=<nothing> mEndcallBehavior=sleep
+    mDisplayHomeButtonHandlers=    mKeyguardOccluded=false mKeyguardOccludedChanged=false mPendingKeyguardOccluded=false
+    mAllowLockscreenWhenOnDisplays=false mLockScreenTimeout=300000 mLockScreenTimerActive=false
+    mKeyMapping.size=0
+    WakeGestureListener
+      mTriggerRequested=false
+      mSensor=null
+    KeyguardServiceDelegate
+      showing=false
+      showingAndNotOccluded=true
+      inputRestricted=false
+      occluded=false
+      secure=false
+      dreaming=false
+      systemIsReady=true
+      deviceHasKeyguard=true
+      enabled=true
+      offReason=OFF_BECAUSE_OF_TIMEOUT
+      currentUser=-10000
+      bootCompleted=true
+      screenState=SCREEN_STATE_ON
+      interactiveState=INTERACTIVE_STATE_AWAKE
+      KeyguardStateMonitor
+        mIsShowing=false
+        mSimSecure=false
+        mInputRestricted=false
+        mTrusted=false
+        mCurrentUserId=0
+    Looper state:
+      Looper (android.ui, tid 19) {9391c6e}
+        (Total messages: 0, polling=true, quitting=false)
+    mGlobalGuestureEnable=true
+    mStylusGuestureEnable=true
+
+-------------------------------------------------------------------------------
+WINDOW MANAGER ANIMATOR STATE (dumpsys window animator)
+    DisplayContentsAnimator #0:
+      Window #0: WindowStateAnimator{2dcad6a com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}
+      Window #1: WindowStateAnimator{ec8525b com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}
+      Window #2: WindowStateAnimator{1c4faf8 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}
+      Window #3: WindowStateAnimator{9269bd1 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}
+      Window #4: WindowStateAnimator{d903636 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}
+      Window #5: WindowStateAnimator{aafb937 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}
+      Window #6: WindowStateAnimator{ecacea4 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}
+      Window #7: WindowStateAnimator{e28240d com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}
+      Window #8: WindowStateAnimator{1217fc2 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}
+      Window #9: WindowStateAnimator{23cb1d3 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}
+      Window #10: WindowStateAnimator{e383110 com.ratta.supernote.browser/com.ratta.supernote.browser.BrowserMainActivity}
+      Window #11: WindowStateAnimator{f3ff409 com.ratta.supernote.inbox/com.ratta.supernote.explorer.FileManagerMainActivity}
+      Window #12: WindowStateAnimator{6e31234 com.inkwriter.fromteacher/com.inkwriter.fromteacher.MainActivity}
+      Window #13: WindowStateAnimator{5579107 InputMethod}
+      Window #14: WindowStateAnimator{a5236a3 StatusBar}
+      Window #15: WindowStateAnimator{28bd60e NotificationShade}
+      Window #16: WindowStateAnimator{d96982f pip-dismiss-overlay}
+
+
+    mCurrentTime=85025903 (293766 ms ago)
+    mBulkUpdateParams=0x4 ORIENTATION_CHANGE_COMPLETE
+
+-------------------------------------------------------------------------------
+WINDOW MANAGER SESSIONS (dumpsys window sessions)
+  Session Session{a247fa 1371:1000}:
+    mNumWindow=0 mCanAddInternalSystemWindow=true mAppOverlaySurfaces={} mAlertWindowSurfaces={} mClientDead=false mSurfaceSession=android.view.SurfaceSession@ed74e3c
+    mPackageName=com.ratta.supernote.launcher
+  Session Session{279e468 1553:1000}:
+    mNumWindow=1 mCanAddInternalSystemWindow=true mAppOverlaySurfaces={} mAlertWindowSurfaces={} mClientDead=false mSurfaceSession=android.view.SurfaceSession@9eac7c5
+    mPackageName=com.android.inputmethod.keyboard
+  Session Session{4119029 1990:1000}:
+    mNumWindow=10 mCanAddInternalSystemWindow=true mAppOverlaySurfaces={} mAlertWindowSurfaces={} mClientDead=false mSurfaceSession=android.view.SurfaceSession@933451a
+    mPackageName=com.supernote.document
+  Session Session{8f676f3 1396:1000}:
+    mNumWindow=0 mCanAddInternalSystemWindow=true mAppOverlaySurfaces={} mAlertWindowSurfaces={} mClientDead=false mSurfaceSession=android.view.SurfaceSession@5fe884b
+    mPackageName=com.ratta.settings
+  Session Session{b31bcf3 6287:u0a10092}:
+    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces={} mAlertWindowSurfaces={} mClientDead=false mSurfaceSession=android.view.SurfaceSession@fe91228
+    mPackageName=com.inkwriter.fromteacher
+  Session Session{c3409ce 1284:1000}:
+    mNumWindow=0 mCanAddInternalSystemWindow=true mAppOverlaySurfaces={} mAlertWindowSurfaces={} mClientDead=false mSurfaceSession=android.view.SurfaceSession@cb51b41
+    mPackageName=com.ratta.supernote.setupwizard
+  Session Session{d00457a 5352:1000}:
+    mNumWindow=1 mCanAddInternalSystemWindow=true mAppOverlaySurfaces={} mAlertWindowSurfaces={} mClientDead=false mSurfaceSession=android.view.SurfaceSession@cb098e6
+    mPackageName=com.ratta.supernote.browser
+  Session Session{dc1651d 707:u0a10086}:
+    mNumWindow=3 mCanAddInternalSystemWindow=true mAppOverlaySurfaces={} mAlertWindowSurfaces={} mClientDead=false mSurfaceSession=android.view.SurfaceSession@dab5e27
+    mPackageName=com.android.systemui
+  Session Session{ec5bc26 2482:1000}:
+    mNumWindow=0 mCanAddInternalSystemWindow=true mAppOverlaySurfaces={} mAlertWindowSurfaces={} mClientDead=false mSurfaceSession=android.view.SurfaceSession@1d128d4
+    mPackageName=com.android.settings
+  Session Session{f03dc6d 2118:1000}:
+    mNumWindow=1 mCanAddInternalSystemWindow=true mAppOverlaySurfaces={} mAlertWindowSurfaces={} mClientDead=false mSurfaceSession=android.view.SurfaceSession@8772a7d
+    mPackageName=com.ratta.supernote.inbox
+
+-------------------------------------------------------------------------------
+-------------------------------------------------------------------------------
+WINDOW MANAGER DISPLAY CONTENTS (dumpsys window displays)
+  mLastOrientationSource=ActivityRecord{60c2480 u0 com.inkwriter.fromteacher/.MainActivity t42}
+  deepestLastOrientationSource=ActivityRecord{60c2480 u0 com.inkwriter.fromteacher/.MainActivity t42}
+  Display: mDisplayId=0 stacks=7
+    init=1920x2560 300dpi cur=1920x2560 app=1920x2560 rng=1920x1875-2560x2515
+    deferred=false mLayoutNeeded=false mTouchExcludeRegion=SkRegion((0,0,1920,2560))
+
+  mLayoutSeq=3463
+  mCurrentFocus=Window{a9833ae u0 com.inkwriter.fromteacher/com.inkwriter.fromteacher.MainActivity}
+  mFocusedApp=ActivityRecord{60c2480 u0 com.inkwriter.fromteacher/.MainActivity t42}
+  mLastStatusBarVisibility=0x8008
+
+  displayId=0
+  mWallpaperTarget=null
+  mLastWallpaperX=-1.0 mLastWallpaperY=-1.0
+
+  Task display areas in top down Z order:
+    TaskDisplayArea DefaultTaskDisplayArea
+      mPreferredTopFocusableStack=Task{5cc0efe #42 visible=true type=standard mode=fullscreen translucent=false A=10092:com.inkwriter.fromteacher U=0 StackId=42 sz=1}
+      mLastFocusedStack=Task{5cc0efe #42 visible=true type=standard mode=fullscreen translucent=false A=10092:com.inkwriter.fromteacher U=0 StackId=42 sz=1}
+      Application tokens in top down Z order:
+      * Task{5cc0efe #42 visible=true type=standard mode=fullscreen translucent=false A=10092:com.inkwriter.fromteacher U=0 StackId=42 sz=1}
+        bounds=[0,0][1920,2560]
+        * ActivityRecord{60c2480 u0 com.inkwriter.fromteacher/.MainActivity t42}
+      * Task{dacfbbc #16 visible=false type=standard mode=fullscreen translucent=true A=1000:com.ratta.supernote.inbox U=0 StackId=16 sz=1}
+        bounds=[0,0][1920,2560]
+        * ActivityRecord{fa88baf u0 com.ratta.supernote.inbox/com.ratta.supernote.explorer.FileManagerMainActivity t16}
+      * Task{d1f92e3 #36 visible=false type=standard mode=fullscreen translucent=true A=1000:com.ratta.supernote.browser U=0 StackId=36 sz=1}
+        bounds=[0,0][1920,2560]
+        * ActivityRecord{5cdfb12 u0 com.ratta.supernote.browser/.BrowserMainActivity t36}
+      * Task{4a7cdb9 #8 visible=false type=standard mode=fullscreen translucent=true A=1000:com.ratta.supernote.note U=0 StackId=8 sz=1}
+        bounds=[0,0][1920,2560]
+        * ActivityRecord{f95af81 u0 com.ratta.supernote.note/.view.NoteInsidePagesActivity t8}
+      * Task{b2b25b2 #17 visible=false type=standard mode=fullscreen translucent=true A=1000:com.supernote.document U=0 StackId=17 sz=1}
+        bounds=[0,0][1920,2560]
+        * ActivityRecord{9b9ebbd u0 com.supernote.document/.smartoffice.DocEditorActivity t17}
+      * Task{ae6489d #4 visible=false type=undefined mode=split-screen-primary translucent=true ?? U=0 StackId=4 sz=0}
+        bounds=[0,0][1920,1293]
+      * Task{49af112 #5 visible=false type=undefined mode=split-screen-secondary translucent=true ?? U=0 StackId=5 sz=0}
+        bounds=[0,1311][1920,2560]
+
+  no ScreenRotationAnimation 
+
+  splitScreenPrimaryStack=Task=4
+
+  PinnedStackController
+    mIsImeShowing=false
+    mImeHeight=0
+    mAspectRatio=-1.0
+    mMinAspectRatio=0.41841003
+    mMaxAspectRatio=2.39
+    mActions=[]
+    mDisplayInfo=DisplayInfo{"Built-in Screen", displayId 0, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS, FLAG_TRUSTED, real 1920 x 2560, largest app 2560 x 2515, smallest app 1920 x 1875, appVsyncOff 1000000, presDeadline 16666666, mode 1, defaultMode 1, modes [{id=1, width=1920, height=2560, fps=60.000004}], hdrCapabilities HdrCapabilities{mSupportedHdrTypes=[], mMaxLuminance=500.0, mMaxAverageLuminance=500.0, mMinLuminance=0.0}, minimalPostProcessingSupported false, rotation 0, state OFF, type INTERNAL, uniqueId "local:0", app 1920 x 2560, density 300 (300.0 x 300.0) dpi, layerStack 0, colorMode 0, supportedColorModes [0], address {port=0}, deviceProductInfo null, removeMode 0}
+  ImeStateController
+
+    mIsImeShowing=false
+    mIsMinimized=0
+
+  DisplayFrames w=1920 h=2560 r=0
+    mStable=[0,45][1920,2560]
+    mStableFullscreen=[0,0][1920,2560]
+    mDock=[0,0][1920,2560]
+    mCurrent=[0,0][1920,2560]
+    mSystem=[0,0][1920,2560]
+    mContent=[0,0][1920,2560]
+    mVoiceContent=[0,0][1920,2560]
+    mRestricted=[0,0][1920,2560]
+    mUnrestricted=[0,0][1920,2560]
+    mDisplayCutout=WmDisplayCutout{DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}}, mFrameSize=null}
+
+  DisplayPolicy
+    mCarDockEnablesAccelerometer=true mDeskDockEnablesAccelerometer=true
+    mDockMode=EXTRA_DOCK_STATE_UNDOCKED mLidState=LID_ABSENT
+    mAwake=true mScreenOnEarly=true mScreenOnFully=true
+    mKeyguardDrawComplete=true mWindowManagerDrawComplete=true
+    mHdmiPlugged=false
+    mLastSystemUiFlags=0x8008 mResettingSystemUiFlags=0x0 mForceClearedSystemUiFlags=0x0
+    mShowingDream=false mDreamingLockscreen=false    mStatusBar=Window{2a639db u0 StatusBar}    mExpandedPanel=Window{f6cd6de u0 NotificationShade} isKeyguardShowing=false
+    mFocusedWindow=Window{a9833ae u0 com.inkwriter.fromteacher/com.inkwriter.fromteacher.MainActivity}
+    mTopFullscreenOpaqueWindowState=Window{a9833ae u0 com.inkwriter.fromteacher/com.inkwriter.fromteacher.MainActivity}
+    mTopFullscreenOpaqueOrDimmingWindowState=Window{a9833ae u0 com.inkwriter.fromteacher/com.inkwriter.fromteacher.MainActivity}
+    mTopIsFullscreen=false
+    mForceStatusBar=false    mRemoteInsetsControllerControlsSystemBarsfalse mAllowLockscreenWhenOn=false
+    Looper state:
+      Looper (android.ui, tid 19) {9391c6e}
+        (Total messages: 0, polling=true, quitting=false)
+
+  DisplayRotation
+    mCurrentAppOrientation=SCREEN_ORIENTATION_UNSPECIFIED
+    mLastOrientation=-1
+    mRotation=0 mDeferredRotationPauseCount=0
+    mLandscapeRotation=ROTATION_90 mSeascapeRotation=ROTATION_270
+    mPortraitRotation=ROTATION_0 mUpsideDownRotation=ROTATION_180
+    mSupportAutoRotation=true
+    WindowOrientationListener
+      mEnabled=true
+      mCurrentRotation=ROTATION_0
+      mSensorType=null
+      mSensor={Sensor name="Accelerometer sensor", vendor="The Android Open Source Project", version=1, type=1, maxRange=39.2, resolution=0.009570313, power=0.2, minDelay=7000}
+      mRate=2
+      AccelSensorJudge
+        mProposedRotation=-1
+        mPredictedRotation=-1
+        mLastFilteredX=-0.27428806
+        mLastFilteredY=0.3895465
+        mLastFilteredZ=9.826284
+        mLastFilteredTimestampNanos=265459487661016 (64.89788ms ago)
+        mTiltHistory={last: 87.0}
+        mFlat=true
+        mSwinging=false
+        mAccelerating=false
+        mOverhead=false
+        mTouched=false
+        mTiltToleranceConfig=[[-25, 70], [-25, 65], [-25, 60], [-25, 65]]
+
+    mCarDockRotation=-1 mDeskDockRotation=-1
+    mUserRotationMode=USER_ROTATION_LOCKED mUserRotation=ROTATION_0 mAllowAllRotations=unknown
+    mDemoHdmiRotation=ROTATION_90 mDemoHdmiRotationLock=false mUndockedHdmiRotation=-1
+    mLidOpenRotation=-1
+    mFixedToUserRotation=false
+
+
+  WindowInsetsStateController
+    InsetsState
+      InsetsSource type=ITYPE_STATUS_BAR frame=[0,0][0,0] visible=false
+      InsetsSource type=ITYPE_TOP_GESTURES frame=[0,0][0,0] visible=false
+      InsetsSource type=ITYPE_TOP_TAPPABLE_ELEMENT frame=[0,0][0,0] visible=false
+      InsetsSource type=ITYPE_IME frame=[0,0][0,0] visibleFrame=[0,1745][1920,2560] visible=false
+    Control map:
+    ITYPE_IME -> Window{a9833ae u0 com.inkwriter.fromteacher/com.inkwriter.fromteacher.MainActivity}
+    ITYPE_STATUS_BAR -> Window{a9833ae u0 com.inkwriter.fromteacher/com.inkwriter.fromteacher.MainActivity}
+    InsetsSourceProviders map:
+    ITYPE_IME -> 
+  InsetsSourceProvider
+   mSource=    InsetsSource type=ITYPE_IME frame=[0,0][0,0] visibleFrame=[0,1745][1920,2560] visible=false
+   mControl=    InsetsSourceControl type=ITYPE_IME mLeash=Surface(name=Surface(name=1b70567 InputMethod)/@0x8ad9db2 - animation-leash)/@0xf0ecf0f mSurfacePosition=Point(0, 1570)
+   mFakeControl=    InsetsSourceControl type=ITYPE_IME mLeash=null mSurfacePosition=Point(0, 0)
+ mIsLeashReadyForDispatching=true mImeOverrideFrame=Rect(0, 0 - 0, 0)   mWin=    mDisplayId=0 mSession=Session{279e468 1553:1000} mClient=android.os.BinderProxy@5115526
+    mOwnerUid=1000 showForAllUsers=false package=com.android.inputmethod.keyboard appop=NONE
+    mAttrs={(0,0)(fillxwrap) gr=BOTTOM CENTER_VERTICAL sim={adjust=pan} ty=INPUT_METHOD fmt=TRANSPARENT wanim=0x1030056
+      fl=NOT_FOCUSABLE LAYOUT_IN_SCREEN SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=FORCE_HARDWARE_ACCELERATED FIT_INSETS_CONTROLLED
+      fitTypes=STATUS_BARS NAVIGATION_BARS
+      fitSides=LEFT TOP RIGHT}
+    Requested w=1920 h=990 mLayoutSeq=2062
+    mIsImWindow=true mIsWallpaper=false mIsFloatingLayer=true mWallpaperVisible=false
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    ContainerAnimator:
+      mLeash=Surface(name=Surface(name=1b70567 InputMethod)/@0x8ad9db2 - animation-leash)/@0xf0ecf0f mAnimationType=32
+      Animation: com.android.server.wm.InsetsSourceProvider$ControlAdapter@a344b46
+        ControlAdapter
+         mCapturedLeash=Surface(name=Surface(name=1b70567 InputMethod)/@0x8ad9db2 - animation-leash)/@0xf0ecf0f    WindowStateAnimator{5579107 InputMethod}:
+       mAnimationIsEntrance=true    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=false
+    isVisible=false
+   mAdapter=    ControlAdapter
+     mCapturedLeash=Surface(name=Surface(name=1b70567 InputMethod)/@0x8ad9db2 - animation-leash)/@0xf0ecf0f   mControlTarget=    mDisplayId=0 rootTaskId=42 mSession=Session{b31bcf3 6287:u0a10092} mClient=android.os.BinderProxy@eb2c429
+    mOwnerUid=10092 showForAllUsers=false package=com.inkwriter.fromteacher appop=NONE
+    mAttrs={(0,0)(fillxfill) sim={adjust=pan forwardNavigation} ty=BASE_APPLICATION wanim=0x10302ff
+      fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=FORCE_HARDWARE_ACCELERATED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+      fitSides=}
+    Requested w=1920 h=2560 mLayoutSeq=3463
+    mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
+    WindowStateAnimator{6e31234 com.inkwriter.fromteacher/com.inkwriter.fromteacher.MainActivity}:
+      Surface: shown=true layer=0 alpha=1.0 rect=(0.0,0.0) 1920 x 2560 transform=(1.0, 0.0, 1.0, 0.0)
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=true
+    isVisible=true
+    ITYPE_TOP_TAPPABLE_ELEMENT -> 
+  InsetsSourceProvider
+   mSource=    InsetsSource type=ITYPE_TOP_TAPPABLE_ELEMENT frame=[0,0][0,0] visible=false
+   mFakeControl=    InsetsSourceControl type=ITYPE_TOP_TAPPABLE_ELEMENT mLeash=null mSurfacePosition=Point(0, 0)
+ mIsLeashReadyForDispatching=true mImeOverrideFrame=Rect(0, 0 - 0, 0)   mWin=    mDisplayId=0 mSession=Session{dc1651d 707:u0a10086} mClient=android.os.BinderProxy@7291ad5
+    mOwnerUid=10086 showForAllUsers=true package=com.android.systemui appop=NONE
+    mAttrs={(0,0)(fillx45) gr=TOP CENTER_VERTICAL sim={adjust=pan} layoutInDisplayCutoutMode=always ty=STATUS_BAR fmt=TRANSLUCENT
+      fl=NOT_FOCUSABLE SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=FORCE_HARDWARE_ACCELERATED COLOR_SPACE_AGNOSTIC FIT_INSETS_CONTROLLED}
+    Requested w=0 h=0 mLayoutSeq=-1
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    ContainerAnimator:
+      mLeash=Surface(name=Surface(name=2a639db StatusBar)/@0xfe48747 - animation-leash)/@0x672c85d mAnimationType=32
+      Animation: com.android.server.wm.InsetsSourceProvider$ControlAdapter@cd9d5d2
+        ControlAdapter
+         mCapturedLeash=Surface(name=Surface(name=2a639db StatusBar)/@0xfe48747 - animation-leash)/@0x672c85d    WindowStateAnimator{a5236a3 StatusBar}:
+      mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=false
+    isVisible=false
+    ITYPE_TOP_GESTURES -> 
+  InsetsSourceProvider
+   mSource=    InsetsSource type=ITYPE_TOP_GESTURES frame=[0,0][0,0] visible=false
+   mFakeControl=    InsetsSourceControl type=ITYPE_TOP_GESTURES mLeash=null mSurfacePosition=Point(0, 0)
+ mIsLeashReadyForDispatching=true mImeOverrideFrame=Rect(0, 0 - 0, 0)   mWin=    mDisplayId=0 mSession=Session{dc1651d 707:u0a10086} mClient=android.os.BinderProxy@7291ad5
+    mOwnerUid=10086 showForAllUsers=true package=com.android.systemui appop=NONE
+    mAttrs={(0,0)(fillx45) gr=TOP CENTER_VERTICAL sim={adjust=pan} layoutInDisplayCutoutMode=always ty=STATUS_BAR fmt=TRANSLUCENT
+      fl=NOT_FOCUSABLE SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=FORCE_HARDWARE_ACCELERATED COLOR_SPACE_AGNOSTIC FIT_INSETS_CONTROLLED}
+    Requested w=0 h=0 mLayoutSeq=-1
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    ContainerAnimator:
+      mLeash=Surface(name=Surface(name=2a639db StatusBar)/@0xfe48747 - animation-leash)/@0x672c85d mAnimationType=32
+      Animation: com.android.server.wm.InsetsSourceProvider$ControlAdapter@cd9d5d2
+        ControlAdapter
+         mCapturedLeash=Surface(name=Surface(name=2a639db StatusBar)/@0xfe48747 - animation-leash)/@0x672c85d    WindowStateAnimator{a5236a3 StatusBar}:
+      mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=false
+    isVisible=false
+    ITYPE_STATUS_BAR -> 
+  InsetsSourceProvider
+   mSource=    InsetsSource type=ITYPE_STATUS_BAR frame=[0,0][0,0] visible=false
+   mControl=    InsetsSourceControl type=ITYPE_STATUS_BAR mLeash=Surface(name=Surface(name=2a639db StatusBar)/@0xfe48747 - animation-leash)/@0x672c85d mSurfacePosition=Point(0, 0)
+   mFakeControl=    InsetsSourceControl type=ITYPE_STATUS_BAR mLeash=null mSurfacePosition=Point(0, 0)
+ mIsLeashReadyForDispatching=true mImeOverrideFrame=Rect(0, 0 - 0, 0)   mWin=    mDisplayId=0 mSession=Session{dc1651d 707:u0a10086} mClient=android.os.BinderProxy@7291ad5
+    mOwnerUid=10086 showForAllUsers=true package=com.android.systemui appop=NONE
+    mAttrs={(0,0)(fillx45) gr=TOP CENTER_VERTICAL sim={adjust=pan} layoutInDisplayCutoutMode=always ty=STATUS_BAR fmt=TRANSLUCENT
+      fl=NOT_FOCUSABLE SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=FORCE_HARDWARE_ACCELERATED COLOR_SPACE_AGNOSTIC FIT_INSETS_CONTROLLED}
+    Requested w=0 h=0 mLayoutSeq=-1
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    ContainerAnimator:
+      mLeash=Surface(name=Surface(name=2a639db StatusBar)/@0xfe48747 - animation-leash)/@0x672c85d mAnimationType=32
+      Animation: com.android.server.wm.InsetsSourceProvider$ControlAdapter@cd9d5d2
+        ControlAdapter
+         mCapturedLeash=Surface(name=Surface(name=2a639db StatusBar)/@0xfe48747 - animation-leash)/@0x672c85d    WindowStateAnimator{a5236a3 StatusBar}:
+      mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=false
+    isVisible=false
+   mAdapter=    ControlAdapter
+     mCapturedLeash=Surface(name=Surface(name=2a639db StatusBar)/@0xfe48747 - animation-leash)/@0x672c85d   mControlTarget=    mDisplayId=0 rootTaskId=42 mSession=Session{b31bcf3 6287:u0a10092} mClient=android.os.BinderProxy@eb2c429
+    mOwnerUid=10092 showForAllUsers=false package=com.inkwriter.fromteacher appop=NONE
+    mAttrs={(0,0)(fillxfill) sim={adjust=pan forwardNavigation} ty=BASE_APPLICATION wanim=0x10302ff
+      fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=FORCE_HARDWARE_ACCELERATED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+      fitSides=}
+    Requested w=1920 h=2560 mLayoutSeq=3463
+    mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
+    WindowStateAnimator{6e31234 com.inkwriter.fromteacher/com.inkwriter.fromteacher.MainActivity}:
+      Surface: shown=true layer=0 alpha=1.0 rect=(0.0,0.0) 1920 x 2560 transform=(1.0, 0.0, 1.0, 0.0)
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=true
+    isVisible=true
+
+-------------------------------------------------------------------------------
+WINDOW MANAGER TOKENS (dumpsys window tokens)
+  All tokens:
+  Display #0
+  ActivityRecord{9b9ebbd u0 com.supernote.document/.smartoffice.DocEditorActivity t17}:
+    packageName=com.supernote.document processName=com.supernote.document
+    launchedFromUid=1000 launchedFromPackage=com.ratta.supernote.inbox launchedFromFeature=null userId=0
+    app=ProcessRecord{62b1bf3 1990:com.supernote.document/1000}
+    Intent { act=android.intent.action.VIEW flg=0x10000000 cmp=com.supernote.document/.smartoffice.DocEditorActivity (has extras) }
+    rootOfTask=true task=Task{b2b25b2 #17 visible=false type=standard mode=fullscreen translucent=true A=1000:com.supernote.document U=0 StackId=17 sz=1}
+    taskAffinity=1000:com.supernote.document
+    mActivityComponent=com.supernote.document/.smartoffice.DocEditorActivity
+    baseDir=/system_ext/app/SupernoteDocument/SupernoteDocument.apk
+    dataDir=/data/user/0/com.supernote.document
+    stateNotNeeded=false componentSpecified=false mActivityType=standard
+    compat={300dpi always-compat} labelRes=0x7f1000c6 icon=0x7f070112 theme=0x7f1100eb
+    mLastReportedConfigurations:
+      mGlobalConfig={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.6860}
+      mOverrideConfig={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.643}
+    CurrentConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.643}
+    taskDescription: label="null" icon=null iconResource=/0 iconFilename=null primaryColor=fff5f5f5
+      backgroundColor=fffafafa statusBarColor=ff757575 navigationBarColor=ff000000
+    launchFailed=false launchCount=0 lastLaunchTime=-22h16m26s793ms
+    mHaveState=true mIcicle=Bundle[mParcelledData.dataSize=14188]
+    state=STOPPED stopped=true delayedResume=false finishing=false
+    keysPaused=false inHistory=true setToSleep=false idle=true mStartingWindowState=STARTING_WINDOW_NOT_SHOWN
+    occludesParent=true noDisplay=false immersive=false launchMode=2
+    frozenBeforeDestroy=false forceNewConfig=false
+    mActivityType=standard
+    windows=[Window{15230dc u0 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}, Window{35b1a74 u0 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}, Window{369435e u0 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}, Window{d0145b u0 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}, Window{b3408a4 u0 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}, Window{6a2c609 u0 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}, Window{8cf4f1a u0 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}, Window{2a9c027 u0 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}, Window{3183196 u0 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}, Window{9b697b3 u0 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}]
+    windowType=2 hasVisible=true
+    mOccludesParent=true mOrientation=12
+    mVisibleRequested=false mVisible=false mClientVisible=false reportedDrawn=false reportedVisible=false
+    mAppStopped=true
+    mNumInterestingWindows=1 mNumDrawnWindows=1 allDrawn=true lastAllDrawn=true)
+    startingData=null firstWindowDrawn=true mIsExiting=false
+    nowVisible=false lastVisibleTime=-21h37m37s460ms
+    resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+    mLastReportedMultiWindowMode=false mLastReportedPictureInPictureMode=false
+  ActivityRecord{5cdfb12 u0 com.ratta.supernote.browser/.BrowserMainActivity t36}:
+    packageName=com.ratta.supernote.browser processName=com.ratta.supernote.browser
+    launchedFromUid=2000 launchedFromPackage=com.android.shell launchedFromFeature=null userId=0
+    app=ProcessRecord{3c4e4e0 5352:com.ratta.supernote.browser/1000}
+    Intent { act=android.intent.action.VIEW dat=https://google.com flg=0x10000000 cmp=com.ratta.supernote.browser/.BrowserMainActivity }
+    rootOfTask=true task=Task{d1f92e3 #36 visible=false type=standard mode=fullscreen translucent=true A=1000:com.ratta.supernote.browser U=0 StackId=36 sz=1}
+    taskAffinity=1000:com.ratta.supernote.browser
+    mActivityComponent=com.ratta.supernote.browser/.BrowserMainActivity
+    baseDir=/system_ext/app/SupernoteBrowser/SupernoteBrowser.apk
+    dataDir=/data/user/0/com.ratta.supernote.browser
+    stateNotNeeded=false componentSpecified=false mActivityType=standard
+    compat={300dpi always-compat} labelRes=0x7f0c001b icon=0x7f0b0002 theme=0x7f0d0005
+    mLastReportedConfigurations:
+      mGlobalConfig={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.6857}
+      mOverrideConfig={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.1}
+    CurrentConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.1}
+    taskDescription: label="null" icon=null iconResource=/0 iconFilename=null primaryColor=ff6200ee
+      backgroundColor=fffafafa statusBarColor=ff3700b3 navigationBarColor=ff000000
+    launchFailed=false launchCount=0 lastLaunchTime=-20h28m59s197ms
+    mHaveState=true mIcicle=Bundle[mParcelledData.dataSize=2156]
+    state=STOPPED stopped=true delayedResume=false finishing=false
+    keysPaused=false inHistory=true setToSleep=false idle=true mStartingWindowState=STARTING_WINDOW_NOT_SHOWN
+    occludesParent=true noDisplay=false immersive=false launchMode=0
+    frozenBeforeDestroy=false forceNewConfig=false
+    mActivityType=standard
+    windows=[Window{7ccdf21 u0 com.ratta.supernote.browser/com.ratta.supernote.browser.BrowserMainActivity}]
+    windowType=2 hasVisible=true
+    mOccludesParent=true mOrientation=12
+    mVisibleRequested=false mVisible=false mClientVisible=false reportedDrawn=false reportedVisible=false
+    mAppStopped=true
+    mNumInterestingWindows=1 mNumDrawnWindows=1 allDrawn=true lastAllDrawn=true)
+    startingData=null firstWindowDrawn=true mIsExiting=false
+    nowVisible=false lastVisibleTime=-20h27m52s2ms
+    resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+    mLastReportedMultiWindowMode=false mLastReportedPictureInPictureMode=false
+  WindowToken{86b82ea android.os.BinderProxy@53dc38c}:
+    windows=[Window{2a639db u0 StatusBar}]
+    windowType=2000 hasVisible=false
+  ActivityRecord{f95af81 u0 com.ratta.supernote.note/.view.NoteInsidePagesActivity t8}:
+    packageName=com.ratta.supernote.note processName=com.ratta.supernote.note
+    launchedFromUid=1000 launchedFromPackage=com.ratta.supernote.setupwizard launchedFromFeature=null userId=0
+    app=null
+    Intent { act=android.intent.action.VIEW flg=0x10000000 cmp=com.ratta.supernote.note/.view.NoteInsidePagesActivity (has extras) }
+    rootOfTask=true task=Task{4a7cdb9 #8 visible=false type=standard mode=fullscreen translucent=true A=1000:com.ratta.supernote.note U=0 StackId=8 sz=1}
+    taskAffinity=1000:com.ratta.supernote.note
+    mActivityComponent=com.ratta.supernote.note/.view.NoteInsidePagesActivity
+    baseDir=/system_ext/app/SupernoteNote/SupernoteNote.apk
+    dataDir=/data/user/0/com.ratta.supernote.note
+    stateNotNeeded=false componentSpecified=false mActivityType=standard
+    compat={300dpi always-compat} labelRes=0x7f0d0292 icon=0x7f070311 theme=0x7f0e0008
+    mLastReportedConfigurations:
+      mGlobalConfig={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.6857}
+      mOverrideConfig={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.643}
+    CurrentConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.643}
+    taskDescription: label="null" icon=null iconResource=/0 iconFilename=null primaryColor=ff6200ee
+      backgroundColor=fffafafa statusBarColor=ff3700b3 navigationBarColor=ff000000
+    launchFailed=false launchCount=0 lastLaunchTime=-21h20m51s835ms
+    mHaveState=true mIcicle=Bundle[mParcelledData.dataSize=17500]
+    state=DESTROYED stopped=true delayedResume=false finishing=false
+    keysPaused=false inHistory=true setToSleep=false idle=true mStartingWindowState=STARTING_WINDOW_NOT_SHOWN
+    occludesParent=true noDisplay=false immersive=false launchMode=2
+    frozenBeforeDestroy=false forceNewConfig=false
+    mActivityType=standard
+    windows=[]
+    windowType=2 hasVisible=true
+    mOccludesParent=true mOrientation=-1
+    mVisibleRequested=false mVisible=false mClientVisible=false reportedDrawn=false reportedVisible=false
+    mAppStopped=true
+    mNumInterestingWindows=1 mNumDrawnWindows=1 allDrawn=false lastAllDrawn=false)
+    nowVisible=false lastVisibleTime=-20h30m5s443ms
+    resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+    mLastReportedMultiWindowMode=false mLastReportedPictureInPictureMode=false
+  WindowToken{c40d3ea android.os.Binder@4ad0fd5}:
+    windows=[Window{1b70567 u0 InputMethod}]
+    windowType=2011 hasVisible=true
+  WindowToken{66470b1 android.os.BinderProxy@3739758}:
+    windows=[Window{d001996 u0 pip-dismiss-overlay}]
+    windowType=2024 hasVisible=false
+  ActivityRecord{fa88baf u0 com.ratta.supernote.inbox/com.ratta.supernote.explorer.FileManagerMainActivity t16}:
+    packageName=com.ratta.supernote.inbox processName=com.ratta.supernote.inbox
+    launchedFromUid=1000 launchedFromPackage=com.ratta.supernote.launcher launchedFromFeature=null userId=0
+    app=ProcessRecord{9668043 2118:com.ratta.supernote.inbox/1000}
+    Intent { act=android.intent.action.VIEW flg=0x10000000 cmp=com.ratta.supernote.inbox/com.ratta.supernote.explorer.FileManagerMainActivity (has extras) }
+    rootOfTask=true task=Task{dacfbbc #16 visible=false type=standard mode=fullscreen translucent=true A=1000:com.ratta.supernote.inbox U=0 StackId=16 sz=1}
+    taskAffinity=1000:com.ratta.supernote.inbox
+    mActivityComponent=com.ratta.supernote.inbox/com.ratta.supernote.explorer.FileManagerMainActivity
+    baseDir=/system_ext/app/inbox/inbox.apk
+    dataDir=/data/user/0/com.ratta.supernote.inbox
+    stateNotNeeded=false componentSpecified=false mActivityType=standard
+    compat={300dpi always-compat} labelRes=0x7f0e0049 icon=0x7f0700bc theme=0x7f0f0008
+    mLastReportedConfigurations:
+      mGlobalConfig={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.6}
+      mOverrideConfig={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.1}
+    CurrentConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.643}
+    taskDescription: label="null" icon=null iconResource=/0 iconFilename=null primaryColor=ff6200ee
+      backgroundColor=fffafafa statusBarColor=ff3700b3 navigationBarColor=ff000000
+    launchFailed=false launchCount=0 lastLaunchTime=-22h16m32s555ms
+    mHaveState=true mIcicle=Bundle[mParcelledData.dataSize=21928]
+    state=STOPPED stopped=true delayedResume=false finishing=false
+    keysPaused=false inHistory=true setToSleep=false idle=true mStartingWindowState=STARTING_WINDOW_NOT_SHOWN
+    occludesParent=true noDisplay=false immersive=false launchMode=2
+    frozenBeforeDestroy=false forceNewConfig=false
+    mActivityType=standard
+    windows=[Window{bd80cf0 u0 com.ratta.supernote.inbox/com.ratta.supernote.explorer.FileManagerMainActivity}]
+    windowType=2 hasVisible=true
+    mOccludesParent=true mOrientation=12
+    mVisibleRequested=false mVisible=false mClientVisible=false reportedDrawn=false reportedVisible=false
+    mAppStopped=true
+    mNumInterestingWindows=1 mNumDrawnWindows=1 allDrawn=true lastAllDrawn=true)
+    startingData=null firstWindowDrawn=true mIsExiting=false
+    nowVisible=false lastVisibleTime=-19h0m45s434ms
+    resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+    mLastReportedMultiWindowMode=false mLastReportedPictureInPictureMode=false
+  WindowToken{6143619 android.os.BinderProxy@55c0163}:
+    windows=[Window{f6cd6de u0 NotificationShade}]
+    windowType=2040 hasVisible=false
+  ActivityRecord{60c2480 u0 com.inkwriter.fromteacher/.MainActivity t42}:
+    packageName=com.inkwriter.fromteacher processName=com.inkwriter.fromteacher
+    launchedFromUid=2000 launchedFromPackage=com.android.shell launchedFromFeature=null userId=0
+    app=ProcessRecord{14abab9 6287:com.inkwriter.fromteacher/u0a92}
+    Intent { flg=0x10000000 cmp=com.inkwriter.fromteacher/.MainActivity }
+    rootOfTask=true task=Task{5cc0efe #42 visible=true type=standard mode=fullscreen translucent=false A=10092:com.inkwriter.fromteacher U=0 StackId=42 sz=1}
+    taskAffinity=10092:com.inkwriter.fromteacher
+    mActivityComponent=com.inkwriter.fromteacher/.MainActivity
+    baseDir=/data/app/~~-WDDhDBu-iKorDEA4uMb1g==/com.inkwriter.fromteacher-ZVdXVkXfHXNQWnNJaqjLXQ==/base.apk
+    dataDir=/data/user/0/com.inkwriter.fromteacher
+    stateNotNeeded=false componentSpecified=false mActivityType=standard
+    compat={300dpi always-compat} labelRes=0x7f10001c icon=0x7f0e0000 theme=0x7f11022a
+    mLastReportedConfigurations:
+      mGlobalConfig={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.6857}
+      mOverrideConfig={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.1}
+    CurrentConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.1}
+    taskDescription: label="null" icon=null iconResource=/0 iconFilename=null primaryColor=ff6200ee
+      backgroundColor=ffffffff statusBarColor=ff3700b3 navigationBarColor=ff000000
+    launchFailed=false launchCount=0 lastLaunchTime=-19h0m37s125ms
+    mHaveState=false mIcicle=null
+    state=RESUMED stopped=false delayedResume=false finishing=false
+    keysPaused=false inHistory=true setToSleep=false idle=true mStartingWindowState=STARTING_WINDOW_NOT_SHOWN
+    occludesParent=true noDisplay=false immersive=false launchMode=0
+    frozenBeforeDestroy=false forceNewConfig=false
+    mActivityType=standard
+    windows=[Window{a9833ae u0 com.inkwriter.fromteacher/com.inkwriter.fromteacher.MainActivity}]
+    windowType=2 hasVisible=true
+    mOccludesParent=true mOrientation=-1
+    mVisibleRequested=true mVisible=true mClientVisible=true reportedDrawn=true reportedVisible=true
+    mNumInterestingWindows=1 mNumDrawnWindows=1 allDrawn=true lastAllDrawn=true)
+    startingData=null firstWindowDrawn=true mIsExiting=false
+    nowVisible=true lastVisibleTime=-4m53s805ms
+    resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+    mLastReportedMultiWindowMode=false mLastReportedPictureInPictureMode=false
+
+-------------------------------------------------------------------------------
+WINDOW MANAGER WINDOWS (dumpsys window windows)
+  Window #0 Window{d001996 u0 pip-dismiss-overlay}:
+    mDisplayId=0 mSession=Session{dc1651d 707:u0a10086} mClient=android.os.BinderProxy@3739758
+    mOwnerUid=10086 showForAllUsers=true package=com.android.systemui appop=NONE
+    mAttrs={(0,2091)(fillx469) sim={adjust=pan} ty=NAVIGATION_BAR_PANEL fmt=TRANSLUCENT
+      fl=NOT_FOCUSABLE NOT_TOUCHABLE LAYOUT_IN_SCREEN
+      pfl=SHOW_FOR_ALL_USERS FIT_INSETS_CONTROLLED}
+    Requested w=1920 h=469 mLayoutSeq=400
+    mBaseLayer=251000 mSubLayer=0    mToken=WindowToken{66470b1 android.os.BinderProxy@3739758}
+    mViewVisibility=0x4 mHaveFrame=true mObscured=false
+    mSeq=0 mSystemUiVisibility=0x0
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.6857}
+    mLastReportedConfiguration={0.0 ?mcc?mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mWindowingMode=undefined mDisplayWindowingMode=undefined mActivityType=undefined mAlwaysOnTop=undefined mRotation=undefined}}
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    Frames: containing=[0,0][1920,2560] parent=[0,0][1920,2560]
+        display=[0,0][1920,2560]
+        content=[0,2091][1920,2560] visible=[0,2091][1920,2560]
+        decor=[0,0][1920,2560]
+    mFrame=[0,2091][1920,2560] last=[0,0][0,0]
+     cutout=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}} last=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}}
+    Cur insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,0][0,0]    Lst insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,0][0,0]
+     surface=[0,0][0,0]
+    WindowStateAnimator{d96982f pip-dismiss-overlay}:
+      mDrawState=NO_SURFACE       mLastHidden=false
+      mEnterAnimationPending=false      mSystemDecorRect=[0,0][0,0] mLastClipRect=[0,0][0,0]
+      mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=false
+    isVisible=false
+    mRequestedInsetsState: InsetsState: {mDisplayFrame=Rect(0, 0 - 0, 0), mSources= {  }
+  Window #1 Window{f6cd6de u0 NotificationShade}:
+    mDisplayId=0 mSession=Session{dc1651d 707:u0a10086} mClient=android.os.BinderProxy@62af160
+    mOwnerUid=10086 showForAllUsers=true package=com.android.systemui appop=NONE
+    mAttrs={(0,0)(fillxfill) gr=TOP CENTER_VERTICAL sim={adjust=resize} layoutInDisplayCutoutMode=always ty=2040 fmt=TRANSLUCENT
+      fl=NOT_FOCUSABLE TOUCHABLE_WHEN_WAKING WATCH_OUTSIDE_TOUCH SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=FORCE_HARDWARE_ACCELERATED COLOR_SPACE_AGNOSTIC BEHAVIOR_CONTROLLED FIT_INSETS_CONTROLLED
+      bhv=SHOW_TRANSIENT_BARS_BY_SWIPE}
+    Requested w=1920 h=2560 mLayoutSeq=22
+    mBaseLayer=191000 mSubLayer=0    mToken=WindowToken{6143619 android.os.BinderProxy@55c0163}
+    mViewVisibility=0x4 mHaveFrame=true mObscured=false
+    mSeq=0 mSystemUiVisibility=0x0
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.6857}
+    mLastReportedConfiguration={0.0 ?mcc?mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mWindowingMode=undefined mDisplayWindowingMode=undefined mActivityType=undefined mAlwaysOnTop=undefined mRotation=undefined}}
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    Frames: containing=[0,0][1920,2560] parent=[0,0][1920,2560]
+        display=[0,0][1920,2560]
+        content=[0,0][1920,2560] visible=[0,0][1920,2560]
+        decor=[0,0][1920,2560]
+    mFrame=[0,0][1920,2560] last=[0,0][1920,2560]
+     cutout=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}} last=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}}
+    Cur insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]    Lst insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]
+     surface=[0,0][0,0]
+    WindowStateAnimator{28bd60e NotificationShade}:
+      mDrawState=NO_SURFACE       mLastHidden=false
+      mEnterAnimationPending=false      mSystemDecorRect=[0,0][0,0] mLastClipRect=[0,0][0,0]
+      mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=false
+    isVisible=false
+    mRequestedInsetsState: InsetsState: {mDisplayFrame=Rect(0, 0 - 0, 0), mSources= {  }
+  Window #2 Window{2a639db u0 StatusBar}:
+    mDisplayId=0 mSession=Session{dc1651d 707:u0a10086} mClient=android.os.BinderProxy@7291ad5
+    mOwnerUid=10086 showForAllUsers=true package=com.android.systemui appop=NONE
+    mAttrs={(0,0)(fillx45) gr=TOP CENTER_VERTICAL sim={adjust=pan} layoutInDisplayCutoutMode=always ty=STATUS_BAR fmt=TRANSLUCENT
+      fl=NOT_FOCUSABLE SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=FORCE_HARDWARE_ACCELERATED COLOR_SPACE_AGNOSTIC FIT_INSETS_CONTROLLED}
+    Requested w=0 h=0 mLayoutSeq=-1
+    mBaseLayer=171000 mSubLayer=0    mToken=WindowToken{86b82ea android.os.BinderProxy@53dc38c}
+    mViewVisibility=0x8 mHaveFrame=true mObscured=false
+    mSeq=0 mSystemUiVisibility=0x0
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.6857}
+    mLastReportedConfiguration={0.0 ?mcc?mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mWindowingMode=undefined mDisplayWindowingMode=undefined mActivityType=undefined mAlwaysOnTop=undefined mRotation=undefined}}
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    Frames: containing=[0,0][1920,2560] parent=[0,0][1920,2560]
+        display=[0,0][1920,2560]
+        content=[0,0][1920,0] visible=[0,0][1920,0]
+        decor=[0,0][0,0]
+    mFrame=[0,0][1920,0] last=[0,0][0,0]
+     cutout=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}} last=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}}
+    Cur insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,0][0,0]    Lst insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,0][0,0]
+     surface=[0,0][0,0]
+    ContainerAnimator:
+      mLeash=Surface(name=Surface(name=2a639db StatusBar)/@0xfe48747 - animation-leash)/@0x672c85d mAnimationType=32
+      Animation: com.android.server.wm.InsetsSourceProvider$ControlAdapter@cd9d5d2
+        ControlAdapter
+         mCapturedLeash=Surface(name=Surface(name=2a639db StatusBar)/@0xfe48747 - animation-leash)/@0x672c85d    WindowStateAnimator{a5236a3 StatusBar}:
+      mDrawState=NO_SURFACE       mLastHidden=false
+      mEnterAnimationPending=false      mSystemDecorRect=[0,0][0,0] mLastClipRect=[0,0][0,0]
+      mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=false
+    isVisible=false
+    mRequestedInsetsState: InsetsState: {mDisplayFrame=Rect(0, 0 - 0, 0), mSources= {  }
+  Window #3 Window{1b70567 u0 InputMethod}:
+    mDisplayId=0 mSession=Session{279e468 1553:1000} mClient=android.os.BinderProxy@5115526
+    mOwnerUid=1000 showForAllUsers=false package=com.android.inputmethod.keyboard appop=NONE
+    mAttrs={(0,0)(fillxwrap) gr=BOTTOM CENTER_VERTICAL sim={adjust=pan} ty=INPUT_METHOD fmt=TRANSPARENT wanim=0x1030056
+      fl=NOT_FOCUSABLE LAYOUT_IN_SCREEN SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=FORCE_HARDWARE_ACCELERATED FIT_INSETS_CONTROLLED
+      fitTypes=STATUS_BARS NAVIGATION_BARS
+      fitSides=LEFT TOP RIGHT}
+    Requested w=1920 h=990 mLayoutSeq=2062
+    mIsImWindow=true mIsWallpaper=false mIsFloatingLayer=true mWallpaperVisible=false
+    mBaseLayer=151000 mSubLayer=0    mToken=WindowToken{c40d3ea android.os.Binder@4ad0fd5}
+    mViewVisibility=0x8 mHaveFrame=true mObscured=false
+    mSeq=0 mSystemUiVisibility=0x0
+    mGivenContentInsets=[0,175][0,0] mGivenVisibleInsets=[0,175][0,0]
+    mTouchableInsets=2 mGivenInsetsPending=false
+    touchable region=SkRegion((0,1745,1920,2560))
+    mFullConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.6857}
+    mLastReportedConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.6857}
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    Frames: containing=[0,0][1920,2560] parent=[0,0][1920,2560]
+        display=[0,0][1920,2560]
+        content=[0,1570][1920,2560] visible=[0,1570][1920,2560]
+        decor=[0,0][1920,2560]
+    mFrame=[0,1570][1920,2560] last=[0,1570][1920,2560]
+     cutout=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}} last=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}}
+    Cur insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,0][0,0]    Lst insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,0][0,0]
+     surface=[0,0][0,0]
+    ContainerAnimator:
+      mLeash=Surface(name=Surface(name=1b70567 InputMethod)/@0x8ad9db2 - animation-leash)/@0xf0ecf0f mAnimationType=32
+      Animation: com.android.server.wm.InsetsSourceProvider$ControlAdapter@a344b46
+        ControlAdapter
+         mCapturedLeash=Surface(name=Surface(name=1b70567 InputMethod)/@0x8ad9db2 - animation-leash)/@0xf0ecf0f    WindowStateAnimator{5579107 InputMethod}:
+       mAnimationIsEntrance=true      mDrawState=NO_SURFACE       mLastHidden=false
+      mEnterAnimationPending=false      mSystemDecorRect=[0,0][1920,990] mLastClipRect=[0,0][1920,990]
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=false
+    isVisible=false
+    mRequestedInsetsState: InsetsState: {mDisplayFrame=Rect(0, 0 - 0, 0), mSources= {  }
+  Window #4 Window{a9833ae u0 com.inkwriter.fromteacher/com.inkwriter.fromteacher.MainActivity}:
+    mDisplayId=0 rootTaskId=42 mSession=Session{b31bcf3 6287:u0a10092} mClient=android.os.BinderProxy@eb2c429
+    mOwnerUid=10092 showForAllUsers=false package=com.inkwriter.fromteacher appop=NONE
+    mAttrs={(0,0)(fillxfill) sim={adjust=pan forwardNavigation} ty=BASE_APPLICATION wanim=0x10302ff
+      fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=FORCE_HARDWARE_ACCELERATED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+      fitSides=}
+    Requested w=1920 h=2560 mLayoutSeq=3463
+    mBaseLayer=21000 mSubLayer=0    mToken=ActivityRecord{60c2480 u0 com.inkwriter.fromteacher/.MainActivity t42}
+    mActivityRecord=ActivityRecord{60c2480 u0 com.inkwriter.fromteacher/.MainActivity t42}
+    mAppDied=false    drawnStateEvaluated=true    mightAffectAllDrawn=true
+    mViewVisibility=0x0 mHaveFrame=true mObscured=false
+    mSeq=0 mSystemUiVisibility=0x0
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.1}
+    mLastReportedConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.1}
+    mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
+    Frames: containing=[0,0][1920,2560] parent=[0,0][1920,2560]
+        display=[0,0][1920,2560]
+        content=[0,0][1920,2560] visible=[0,0][1920,2560]
+        decor=[0,0][1920,2560]
+    mFrame=[0,0][1920,2560] last=[0,0][1920,2560]
+     cutout=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}} last=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}}
+    Cur insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]    Lst insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]
+     surface=[0,0][0,0]
+    WindowStateAnimator{6e31234 com.inkwriter.fromteacher/com.inkwriter.fromteacher.MainActivity}:
+      mSurface=Surface(name=com.inkwriter.fromteacher/com.inkwriter.fromteacher.MainActivity)/@0x35d5d72
+      Surface: shown=true layer=0 alpha=1.0 rect=(0.0,0.0) 1920 x 2560 transform=(1.0, 0.0, 1.0, 0.0)
+      mDrawState=HAS_DRAWN       mLastHidden=false
+      mEnterAnimationPending=false      mSystemDecorRect=[0,0][1920,2560] mLastClipRect=[0,0][1920,2560]
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=true
+    isVisible=true
+    mRequestedInsetsState: InsetsState: {mDisplayFrame=Rect(0, 0 - 0, 0), mSources= { InsetsSource: {mType=ITYPE_STATUS_BAR, mFrame=[0,0][0,0], mVisible=true}, InsetsSource: {mType=ITYPE_IME, mFrame=[0,0][0,0], mVisible=false} }
+  Window #5 Window{bd80cf0 u0 com.ratta.supernote.inbox/com.ratta.supernote.explorer.FileManagerMainActivity}:
+    mDisplayId=0 rootTaskId=16 mSession=Session{f03dc6d 2118:1000} mClient=android.os.BinderProxy@6051133
+    mOwnerUid=1000 showForAllUsers=false package=com.ratta.supernote.inbox appop=NONE
+    mAttrs={(0,0)(fillxfill) sim={state=always_hidden adjust=nothing forwardNavigation} ty=BASE_APPLICATION wanim=0x10302ff
+      fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=FORCE_HARDWARE_ACCELERATED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+      fitSides=}
+    Requested w=1920 h=2560 mLayoutSeq=2812
+    mBaseLayer=21000 mSubLayer=0    mToken=ActivityRecord{fa88baf u0 com.ratta.supernote.inbox/com.ratta.supernote.explorer.FileManagerMainActivity t16}
+    mActivityRecord=ActivityRecord{fa88baf u0 com.ratta.supernote.inbox/com.ratta.supernote.explorer.FileManagerMainActivity t16}
+    mAppDied=false    drawnStateEvaluated=true    mightAffectAllDrawn=true
+    mViewVisibility=0x8 mHaveFrame=true mObscured=true
+    mSeq=0 mSystemUiVisibility=0x0
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.643}
+    mLastReportedConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.643}
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    Frames: containing=[0,0][1920,2560] parent=[0,0][1920,2560]
+        display=[0,0][1920,2560]
+        content=[0,0][1920,2560] visible=[0,0][1920,2560]
+        decor=[0,0][1920,2560]
+    mFrame=[0,0][1920,2560] last=[0,0][1920,2560]
+     cutout=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}} last=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}}
+    Cur insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]    Lst insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]
+     surface=[0,0][0,0]
+    WindowStateAnimator{f3ff409 com.ratta.supernote.inbox/com.ratta.supernote.explorer.FileManagerMainActivity}:
+      mDrawState=NO_SURFACE       mLastHidden=true
+      mEnterAnimationPending=false      mSystemDecorRect=[0,0][1920,2560] mLastClipRect=[0,0][1920,2560]
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=false
+    isVisible=false
+    mRequestedInsetsState: InsetsState: {mDisplayFrame=Rect(0, 0 - 0, 0), mSources= { InsetsSource: {mType=ITYPE_STATUS_BAR, mFrame=[0,0][0,0], mVisible=true}, InsetsSource: {mType=ITYPE_IME, mFrame=[0,0][0,0], mVisible=false} }
+  Window #6 Window{7ccdf21 u0 com.ratta.supernote.browser/com.ratta.supernote.browser.BrowserMainActivity}:
+    mDisplayId=0 rootTaskId=36 mSession=Session{d00457a 5352:1000} mClient=android.os.BinderProxy@df7f988
+    mOwnerUid=1000 showForAllUsers=false package=com.ratta.supernote.browser appop=NONE
+    mAttrs={(0,0)(fillxfill) sim={state=hidden adjust=pan forwardNavigation} ty=BASE_APPLICATION wanim=0x10302ff
+      fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=FORCE_HARDWARE_ACCELERATED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+      fitSides=}
+    Requested w=1920 h=2560 mLayoutSeq=2660
+    mBaseLayer=21000 mSubLayer=0    mToken=ActivityRecord{5cdfb12 u0 com.ratta.supernote.browser/.BrowserMainActivity t36}
+    mActivityRecord=ActivityRecord{5cdfb12 u0 com.ratta.supernote.browser/.BrowserMainActivity t36}
+    mAppDied=false    drawnStateEvaluated=true    mightAffectAllDrawn=true
+    mViewVisibility=0x8 mHaveFrame=true mObscured=true
+    mSeq=0 mSystemUiVisibility=0x0
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.1}
+    mLastReportedConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.1}
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    Frames: containing=[0,0][1920,2560] parent=[0,0][1920,2560]
+        display=[0,0][1920,2560]
+        content=[0,0][1920,2560] visible=[0,0][1920,2560]
+        decor=[0,0][1920,2560]
+    mFrame=[0,0][1920,2560] last=[0,0][1920,2560]
+     cutout=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}} last=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}}
+    Cur insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]    Lst insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]
+     surface=[0,0][0,0]
+    WindowStateAnimator{e383110 com.ratta.supernote.browser/com.ratta.supernote.browser.BrowserMainActivity}:
+      mDrawState=NO_SURFACE       mLastHidden=true
+      mEnterAnimationPending=false      mSystemDecorRect=[0,0][1920,2560] mLastClipRect=[0,0][1920,2560]
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=false
+    isVisible=false
+    mRequestedInsetsState: InsetsState: {mDisplayFrame=Rect(0, 0 - 0, 0), mSources= { InsetsSource: {mType=ITYPE_STATUS_BAR, mFrame=[0,0][0,0], mVisible=true}, InsetsSource: {mType=ITYPE_IME, mFrame=[0,0][0,0], mVisible=false} }
+  Window #7 Window{9b697b3 u0 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}:
+    mDisplayId=0 rootTaskId=17 mSession=Session{4119029 1990:1000} mClient=android.os.BinderProxy@91dd122
+    mOwnerUid=1000 showForAllUsers=false package=com.supernote.document appop=NONE
+    mAttrs={(0,0)(fillxfill) gr=CENTER sim={adjust=pan forwardNavigation} ty=APPLICATION wanim=0x10302ff
+      fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR ALT_FOCUSABLE_IM SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=FORCE_HARDWARE_ACCELERATED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+      fitSides=}
+    Requested w=0 h=0 mLayoutSeq=1826
+    mBaseLayer=21000 mSubLayer=0    mToken=ActivityRecord{9b9ebbd u0 com.supernote.document/.smartoffice.DocEditorActivity t17}
+    mActivityRecord=ActivityRecord{9b9ebbd u0 com.supernote.document/.smartoffice.DocEditorActivity t17}
+    mAppDied=false    drawnStateEvaluated=true    mightAffectAllDrawn=false
+    mViewVisibility=0x8 mHaveFrame=true mObscured=true
+    mSeq=0 mSystemUiVisibility=0x0
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.643}
+    mLastReportedConfiguration={0.0 ?mcc?mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mWindowingMode=undefined mDisplayWindowingMode=undefined mActivityType=undefined mAlwaysOnTop=undefined mRotation=undefined}}
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    Frames: containing=[0,0][1920,2560] parent=[0,0][1920,2560]
+        display=[0,0][1920,2560]
+        content=[0,0][1920,2560] visible=[0,0][1920,2560]
+        decor=[0,0][1920,2560]
+    mFrame=[0,0][1920,2560] last=[0,0][1920,2560]
+     cutout=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}} last=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}}
+    Cur insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]    Lst insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]
+     surface=[0,0][0,0]
+    WindowStateAnimator{23cb1d3 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}:
+      mDrawState=NO_SURFACE       mLastHidden=true
+      mEnterAnimationPending=false      mSystemDecorRect=[0,0][0,0] mLastClipRect=[0,0][0,0]
+      mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=false
+    isVisible=false
+    mRequestedInsetsState: InsetsState: {mDisplayFrame=Rect(0, 0 - 0, 0), mSources= { InsetsSource: {mType=ITYPE_STATUS_BAR, mFrame=[0,0][0,0], mVisible=true} }
+  Window #8 Window{3183196 u0 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}:
+    mDisplayId=0 rootTaskId=17 mSession=Session{4119029 1990:1000} mClient=android.os.BinderProxy@3ede8b1
+    mOwnerUid=1000 showForAllUsers=false package=com.supernote.document appop=NONE
+    mAttrs={(0,0)(fillxfill) gr=CENTER sim={adjust=pan forwardNavigation} ty=APPLICATION wanim=0x10302ff
+      fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR ALT_FOCUSABLE_IM SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=FORCE_HARDWARE_ACCELERATED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+      fitSides=}
+    Requested w=0 h=0 mLayoutSeq=1824
+    mBaseLayer=21000 mSubLayer=0    mToken=ActivityRecord{9b9ebbd u0 com.supernote.document/.smartoffice.DocEditorActivity t17}
+    mActivityRecord=ActivityRecord{9b9ebbd u0 com.supernote.document/.smartoffice.DocEditorActivity t17}
+    mAppDied=false    drawnStateEvaluated=true    mightAffectAllDrawn=false
+    mViewVisibility=0x8 mHaveFrame=true mObscured=true
+    mSeq=0 mSystemUiVisibility=0x0
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.643}
+    mLastReportedConfiguration={0.0 ?mcc?mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mWindowingMode=undefined mDisplayWindowingMode=undefined mActivityType=undefined mAlwaysOnTop=undefined mRotation=undefined}}
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    Frames: containing=[0,0][1920,2560] parent=[0,0][1920,2560]
+        display=[0,0][1920,2560]
+        content=[0,0][1920,2560] visible=[0,0][1920,2560]
+        decor=[0,0][1920,2560]
+    mFrame=[0,0][1920,2560] last=[0,0][1920,2560]
+     cutout=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}} last=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}}
+    Cur insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]    Lst insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]
+     surface=[0,0][0,0]
+    WindowStateAnimator{1217fc2 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}:
+      mDrawState=NO_SURFACE       mLastHidden=true
+      mEnterAnimationPending=false      mSystemDecorRect=[0,0][0,0] mLastClipRect=[0,0][0,0]
+      mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=false
+    isVisible=false
+    mRequestedInsetsState: InsetsState: {mDisplayFrame=Rect(0, 0 - 0, 0), mSources= {  }
+  Window #9 Window{2a9c027 u0 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}:
+    mDisplayId=0 rootTaskId=17 mSession=Session{4119029 1990:1000} mClient=android.os.BinderProxy@b0342e6
+    mOwnerUid=1000 showForAllUsers=false package=com.supernote.document appop=NONE
+    mAttrs={(0,0)(fillxfill) gr=CENTER sim={adjust=pan forwardNavigation} ty=APPLICATION wanim=0x10302ff
+      fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR ALT_FOCUSABLE_IM SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=FORCE_HARDWARE_ACCELERATED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+      fitSides=}
+    Requested w=0 h=0 mLayoutSeq=1822
+    mBaseLayer=21000 mSubLayer=0    mToken=ActivityRecord{9b9ebbd u0 com.supernote.document/.smartoffice.DocEditorActivity t17}
+    mActivityRecord=ActivityRecord{9b9ebbd u0 com.supernote.document/.smartoffice.DocEditorActivity t17}
+    mAppDied=false    drawnStateEvaluated=true    mightAffectAllDrawn=false
+    mViewVisibility=0x8 mHaveFrame=true mObscured=true
+    mSeq=0 mSystemUiVisibility=0x0
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.643}
+    mLastReportedConfiguration={0.0 ?mcc?mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mWindowingMode=undefined mDisplayWindowingMode=undefined mActivityType=undefined mAlwaysOnTop=undefined mRotation=undefined}}
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    Frames: containing=[0,0][1920,2560] parent=[0,0][1920,2560]
+        display=[0,0][1920,2560]
+        content=[0,0][1920,2560] visible=[0,0][1920,2560]
+        decor=[0,0][1920,2560]
+    mFrame=[0,0][1920,2560] last=[0,0][1920,2560]
+     cutout=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}} last=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}}
+    Cur insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]    Lst insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]
+     surface=[0,0][0,0]
+    WindowStateAnimator{e28240d com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}:
+      mDrawState=NO_SURFACE       mLastHidden=true
+      mEnterAnimationPending=false      mSystemDecorRect=[0,0][0,0] mLastClipRect=[0,0][0,0]
+      mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=false
+    isVisible=false
+    mRequestedInsetsState: InsetsState: {mDisplayFrame=Rect(0, 0 - 0, 0), mSources= {  }
+  Window #10 Window{8cf4f1a u0 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}:
+    mDisplayId=0 rootTaskId=17 mSession=Session{4119029 1990:1000} mClient=android.os.BinderProxy@9a8b9c5
+    mOwnerUid=1000 showForAllUsers=false package=com.supernote.document appop=NONE
+    mAttrs={(0,0)(fillxfill) gr=CENTER sim={adjust=pan forwardNavigation} ty=APPLICATION wanim=0x10302ff
+      fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR ALT_FOCUSABLE_IM SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=FORCE_HARDWARE_ACCELERATED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+      fitSides=}
+    Requested w=0 h=0 mLayoutSeq=1820
+    mBaseLayer=21000 mSubLayer=0    mToken=ActivityRecord{9b9ebbd u0 com.supernote.document/.smartoffice.DocEditorActivity t17}
+    mActivityRecord=ActivityRecord{9b9ebbd u0 com.supernote.document/.smartoffice.DocEditorActivity t17}
+    mAppDied=false    drawnStateEvaluated=true    mightAffectAllDrawn=false
+    mViewVisibility=0x8 mHaveFrame=true mObscured=true
+    mSeq=0 mSystemUiVisibility=0x0
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.643}
+    mLastReportedConfiguration={0.0 ?mcc?mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mWindowingMode=undefined mDisplayWindowingMode=undefined mActivityType=undefined mAlwaysOnTop=undefined mRotation=undefined}}
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    Frames: containing=[0,0][1920,2560] parent=[0,0][1920,2560]
+        display=[0,0][1920,2560]
+        content=[0,0][1920,2560] visible=[0,0][1920,2560]
+        decor=[0,0][1920,2560]
+    mFrame=[0,0][1920,2560] last=[0,0][1920,2560]
+     cutout=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}} last=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}}
+    Cur insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]    Lst insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]
+     surface=[0,0][0,0]
+    WindowStateAnimator{ecacea4 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}:
+      mDrawState=NO_SURFACE       mLastHidden=true
+      mEnterAnimationPending=false      mSystemDecorRect=[0,0][0,0] mLastClipRect=[0,0][0,0]
+      mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=false
+    isVisible=false
+    mRequestedInsetsState: InsetsState: {mDisplayFrame=Rect(0, 0 - 0, 0), mSources= {  }
+  Window #11 Window{6a2c609 u0 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}:
+    mDisplayId=0 rootTaskId=17 mSession=Session{4119029 1990:1000} mClient=android.os.BinderProxy@fb0b10
+    mOwnerUid=1000 showForAllUsers=false package=com.supernote.document appop=NONE
+    mAttrs={(0,0)(fillxfill) gr=CENTER sim={adjust=pan forwardNavigation} ty=APPLICATION wanim=0x10302ff
+      fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR ALT_FOCUSABLE_IM SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=FORCE_HARDWARE_ACCELERATED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+      fitSides=}
+    Requested w=0 h=0 mLayoutSeq=1818
+    mBaseLayer=21000 mSubLayer=0    mToken=ActivityRecord{9b9ebbd u0 com.supernote.document/.smartoffice.DocEditorActivity t17}
+    mActivityRecord=ActivityRecord{9b9ebbd u0 com.supernote.document/.smartoffice.DocEditorActivity t17}
+    mAppDied=false    drawnStateEvaluated=true    mightAffectAllDrawn=false
+    mViewVisibility=0x8 mHaveFrame=true mObscured=true
+    mSeq=0 mSystemUiVisibility=0x0
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.643}
+    mLastReportedConfiguration={0.0 ?mcc?mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mWindowingMode=undefined mDisplayWindowingMode=undefined mActivityType=undefined mAlwaysOnTop=undefined mRotation=undefined}}
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    Frames: containing=[0,0][1920,2560] parent=[0,0][1920,2560]
+        display=[0,0][1920,2560]
+        content=[0,0][1920,2560] visible=[0,0][1920,2560]
+        decor=[0,0][1920,2560]
+    mFrame=[0,0][1920,2560] last=[0,0][1920,2560]
+     cutout=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}} last=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}}
+    Cur insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]    Lst insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]
+     surface=[0,0][0,0]
+    WindowStateAnimator{aafb937 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}:
+      mDrawState=NO_SURFACE       mLastHidden=true
+      mEnterAnimationPending=false      mSystemDecorRect=[0,0][0,0] mLastClipRect=[0,0][0,0]
+      mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=false
+    isVisible=false
+    mRequestedInsetsState: InsetsState: {mDisplayFrame=Rect(0, 0 - 0, 0), mSources= {  }
+  Window #12 Window{b3408a4 u0 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}:
+    mDisplayId=0 rootTaskId=17 mSession=Session{4119029 1990:1000} mClient=android.os.BinderProxy@2719b37
+    mOwnerUid=1000 showForAllUsers=false package=com.supernote.document appop=NONE
+    mAttrs={(0,0)(fillxfill) gr=CENTER sim={adjust=pan forwardNavigation} ty=APPLICATION wanim=0x10302ff
+      fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR ALT_FOCUSABLE_IM SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=FORCE_HARDWARE_ACCELERATED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+      fitSides=}
+    Requested w=0 h=0 mLayoutSeq=1816
+    mBaseLayer=21000 mSubLayer=0    mToken=ActivityRecord{9b9ebbd u0 com.supernote.document/.smartoffice.DocEditorActivity t17}
+    mActivityRecord=ActivityRecord{9b9ebbd u0 com.supernote.document/.smartoffice.DocEditorActivity t17}
+    mAppDied=false    drawnStateEvaluated=true    mightAffectAllDrawn=false
+    mViewVisibility=0x8 mHaveFrame=true mObscured=true
+    mSeq=0 mSystemUiVisibility=0x0
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.643}
+    mLastReportedConfiguration={0.0 ?mcc?mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mWindowingMode=undefined mDisplayWindowingMode=undefined mActivityType=undefined mAlwaysOnTop=undefined mRotation=undefined}}
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    Frames: containing=[0,0][1920,2560] parent=[0,0][1920,2560]
+        display=[0,0][1920,2560]
+        content=[0,0][1920,2560] visible=[0,0][1920,2560]
+        decor=[0,0][1920,2560]
+    mFrame=[0,0][1920,2560] last=[0,0][1920,2560]
+     cutout=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}} last=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}}
+    Cur insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]    Lst insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]
+     surface=[0,0][0,0]
+    WindowStateAnimator{d903636 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}:
+      mDrawState=NO_SURFACE       mLastHidden=true
+      mEnterAnimationPending=false      mSystemDecorRect=[0,0][0,0] mLastClipRect=[0,0][0,0]
+      mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=false
+    isVisible=false
+    mRequestedInsetsState: InsetsState: {mDisplayFrame=Rect(0, 0 - 0, 0), mSources= {  }
+  Window #13 Window{d0145b u0 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}:
+    mDisplayId=0 rootTaskId=17 mSession=Session{4119029 1990:1000} mClient=android.os.BinderProxy@102376a
+    mOwnerUid=1000 showForAllUsers=false package=com.supernote.document appop=NONE
+    mAttrs={(0,0)(fillxfill) gr=CENTER sim={adjust=pan forwardNavigation} ty=APPLICATION wanim=0x10302ff
+      fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR ALT_FOCUSABLE_IM SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=FORCE_HARDWARE_ACCELERATED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+      fitSides=}
+    Requested w=0 h=0 mLayoutSeq=1814
+    mBaseLayer=21000 mSubLayer=0    mToken=ActivityRecord{9b9ebbd u0 com.supernote.document/.smartoffice.DocEditorActivity t17}
+    mActivityRecord=ActivityRecord{9b9ebbd u0 com.supernote.document/.smartoffice.DocEditorActivity t17}
+    mAppDied=false    drawnStateEvaluated=true    mightAffectAllDrawn=false
+    mViewVisibility=0x8 mHaveFrame=true mObscured=true
+    mSeq=0 mSystemUiVisibility=0x0
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.643}
+    mLastReportedConfiguration={0.0 ?mcc?mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mWindowingMode=undefined mDisplayWindowingMode=undefined mActivityType=undefined mAlwaysOnTop=undefined mRotation=undefined}}
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    Frames: containing=[0,0][1920,2560] parent=[0,0][1920,2560]
+        display=[0,0][1920,2560]
+        content=[0,0][1920,2560] visible=[0,0][1920,2560]
+        decor=[0,0][1920,2560]
+    mFrame=[0,0][1920,2560] last=[0,0][1920,2560]
+     cutout=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}} last=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}}
+    Cur insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]    Lst insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]
+     surface=[0,0][0,0]
+    WindowStateAnimator{9269bd1 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}:
+      mDrawState=NO_SURFACE       mLastHidden=true
+      mEnterAnimationPending=false      mSystemDecorRect=[0,0][0,0] mLastClipRect=[0,0][0,0]
+      mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=false
+    isVisible=false
+    mRequestedInsetsState: InsetsState: {mDisplayFrame=Rect(0, 0 - 0, 0), mSources= {  }
+  Window #14 Window{369435e u0 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}:
+    mDisplayId=0 rootTaskId=17 mSession=Session{4119029 1990:1000} mClient=android.os.BinderProxy@8c48499
+    mOwnerUid=1000 showForAllUsers=false package=com.supernote.document appop=NONE
+    mAttrs={(0,0)(fillxfill) gr=CENTER sim={adjust=pan forwardNavigation} ty=APPLICATION wanim=0x10302ff
+      fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR ALT_FOCUSABLE_IM SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=FORCE_HARDWARE_ACCELERATED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+      fitSides=}
+    Requested w=0 h=0 mLayoutSeq=1812
+    mBaseLayer=21000 mSubLayer=0    mToken=ActivityRecord{9b9ebbd u0 com.supernote.document/.smartoffice.DocEditorActivity t17}
+    mActivityRecord=ActivityRecord{9b9ebbd u0 com.supernote.document/.smartoffice.DocEditorActivity t17}
+    mAppDied=false    drawnStateEvaluated=true    mightAffectAllDrawn=false
+    mViewVisibility=0x8 mHaveFrame=true mObscured=true
+    mSeq=0 mSystemUiVisibility=0x0
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.643}
+    mLastReportedConfiguration={0.0 ?mcc?mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mWindowingMode=undefined mDisplayWindowingMode=undefined mActivityType=undefined mAlwaysOnTop=undefined mRotation=undefined}}
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    Frames: containing=[0,0][1920,2560] parent=[0,0][1920,2560]
+        display=[0,0][1920,2560]
+        content=[0,0][1920,2560] visible=[0,0][1920,2560]
+        decor=[0,0][1920,2560]
+    mFrame=[0,0][1920,2560] last=[0,0][1920,2560]
+     cutout=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}} last=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}}
+    Cur insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]    Lst insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]
+     surface=[0,0][0,0]
+    WindowStateAnimator{1c4faf8 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}:
+      mDrawState=NO_SURFACE       mLastHidden=true
+      mEnterAnimationPending=false      mSystemDecorRect=[0,0][0,0] mLastClipRect=[0,0][0,0]
+      mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=false
+    isVisible=false
+    mRequestedInsetsState: InsetsState: {mDisplayFrame=Rect(0, 0 - 0, 0), mSources= {  }
+  Window #15 Window{35b1a74 u0 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}:
+    mDisplayId=0 rootTaskId=17 mSession=Session{4119029 1990:1000} mClient=android.os.BinderProxy@6859247
+    mOwnerUid=1000 showForAllUsers=false package=com.supernote.document appop=NONE
+    mAttrs={(0,0)(fillxfill) gr=CENTER sim={adjust=pan forwardNavigation} ty=APPLICATION wanim=0x10302ff
+      fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR ALT_FOCUSABLE_IM SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=FORCE_HARDWARE_ACCELERATED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+      fitSides=}
+    Requested w=0 h=0 mLayoutSeq=1809
+    mBaseLayer=21000 mSubLayer=0    mToken=ActivityRecord{9b9ebbd u0 com.supernote.document/.smartoffice.DocEditorActivity t17}
+    mActivityRecord=ActivityRecord{9b9ebbd u0 com.supernote.document/.smartoffice.DocEditorActivity t17}
+    mAppDied=false    drawnStateEvaluated=true    mightAffectAllDrawn=false
+    mViewVisibility=0x8 mHaveFrame=true mObscured=true
+    mSeq=0 mSystemUiVisibility=0x0
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.643}
+    mLastReportedConfiguration={0.0 ?mcc?mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mWindowingMode=undefined mDisplayWindowingMode=undefined mActivityType=undefined mAlwaysOnTop=undefined mRotation=undefined}}
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    Frames: containing=[0,0][1920,2560] parent=[0,0][1920,2560]
+        display=[0,0][1920,2560]
+        content=[0,0][1920,2560] visible=[0,0][1920,2560]
+        decor=[0,0][1920,2560]
+    mFrame=[0,0][1920,2560] last=[0,0][1920,2560]
+     cutout=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}} last=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}}
+    Cur insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]    Lst insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]
+     surface=[0,0][0,0]
+    WindowStateAnimator{ec8525b com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}:
+      mDrawState=NO_SURFACE       mLastHidden=true
+      mEnterAnimationPending=false      mSystemDecorRect=[0,0][0,0] mLastClipRect=[0,0][0,0]
+      mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=false
+    isVisible=false
+    mRequestedInsetsState: InsetsState: {mDisplayFrame=Rect(0, 0 - 0, 0), mSources= {  }
+  Window #16 Window{15230dc u0 com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}:
+    mDisplayId=0 rootTaskId=17 mSession=Session{4119029 1990:1000} mClient=android.os.BinderProxy@bbae14f
+    mOwnerUid=1000 showForAllUsers=false package=com.supernote.document appop=NONE
+    mAttrs={(0,0)(fillxfill) sim={adjust=resize forwardNavigation} ty=BASE_APPLICATION wanim=0x10302ff
+      fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=FORCE_HARDWARE_ACCELERATED FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+      fitSides=}
+    Requested w=1920 h=2560 mLayoutSeq=1980
+    mBaseLayer=21000 mSubLayer=0    mToken=ActivityRecord{9b9ebbd u0 com.supernote.document/.smartoffice.DocEditorActivity t17}
+    mActivityRecord=ActivityRecord{9b9ebbd u0 com.supernote.document/.smartoffice.DocEditorActivity t17}
+    mAppDied=false    drawnStateEvaluated=true    mightAffectAllDrawn=true
+    mViewVisibility=0x8 mHaveFrame=true mObscured=true
+    mSeq=0 mSystemUiVisibility=0x0
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mFullConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.643}
+    mLastReportedConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.643}
+    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
+    Frames: containing=[0,0][1920,2560] parent=[0,0][1920,2560]
+        display=[0,0][1920,2560]
+        content=[0,0][1920,2560] visible=[0,0][1920,2560]
+        decor=[0,0][1920,2560]
+    mFrame=[0,0][1920,2560] last=[0,0][1920,2560]
+     cutout=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}} last=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]}}
+    Cur insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]    Lst insets: content=[0,0][0,0] visible=[0,0][0,0] stable=[0,45][0,0]
+     surface=[0,0][0,0]
+    WindowStateAnimator{2dcad6a com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity}:
+      mDrawState=NO_SURFACE       mLastHidden=true
+      mEnterAnimationPending=false      mSystemDecorRect=[0,0][1920,2560] mLastClipRect=[0,0][1920,2560]
+    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null finishedFrameNumber=0
+    isOnScreen=false
+    isVisible=false
+    mRequestedInsetsState: InsetsState: {mDisplayFrame=Rect(0, 0 - 0, 0), mSources= { InsetsSource: {mType=ITYPE_STATUS_BAR, mFrame=[0,0][0,0], mVisible=true}, InsetsSource: {mType=ITYPE_IME, mFrame=[0,0][0,0], mVisible=false} }
+
+  mGlobalConfiguration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1341dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.6857}
+  mHasPermanentDpad=false
+  mTopFocusedDisplayId=0
+  mInputMethodTarget in display# 0 Window{a9833ae u0 com.inkwriter.fromteacher/com.inkwriter.fromteacher.MainActivity}
+  mInputMethodInputTarget in display# 0 Window{a9833ae u0 com.inkwriter.fromteacher/com.inkwriter.fromteacher.MainActivity}
+  inputMethodControlTarget in display# 0 Window{a9833ae u0 com.inkwriter.fromteacher/com.inkwriter.fromteacher.MainActivity}
+  mHtScreenLockWindow=null
+  mInTouchMode=true
+  mLastDisplayFreezeDuration=0 due to Window{ff7f61b u0 Toast}
+  mLastWakeLockHoldingWindow=null mLastWakeLockObscuringWindow=Window{a9833ae u0 com.inkwriter.fromteacher/com.inkwriter.fromteacher.MainActivity}
+  mHighResTaskSnapshotScale=1.0
+  SnapshotCache
+    Entry taskId=42
+      topApp=ActivityRecord{60c2480 u0 com.inkwriter.fromteacher/.MainActivity t42}
+      snapshot=TaskSnapshot{ mId=1758467670393 mTopActivityComponent=com.inkwriter.fromteacher/.MainActivity mSnapshot=android.graphics.GraphicBuffer@965b5c3 (1920x2560) mColorSpace=sRGB IEC61966-2.1 (id=0, model=RGB) mOrientation=1 mRotation=0 mTaskSize=Point(1920, 2560) mContentInsets=[0,0][0,0] mIsLowResolution=false mIsRealSnapshot=true mWindowingMode=1 mSystemUiVisibility=0 mIsTranslucent=false
+    Entry taskId=36
+      topApp=ActivityRecord{5cdfb12 u0 com.ratta.supernote.browser/.BrowserMainActivity t36}
+      snapshot=TaskSnapshot{ mId=1758402271100 mTopActivityComponent=com.ratta.supernote.browser/.BrowserMainActivity mSnapshot=android.graphics.GraphicBuffer@581fe40 (1920x2560) mColorSpace=sRGB IEC61966-2.1 (id=0, model=RGB) mOrientation=1 mRotation=0 mTaskSize=Point(1920, 2560) mContentInsets=[0,0][0,0] mIsLowResolution=false mIsRealSnapshot=true mWindowingMode=1 mSystemUiVisibility=0 mIsTranslucent=false
+    Entry taskId=17
+      topApp=ActivityRecord{9b9ebbd u0 com.supernote.document/.smartoffice.DocEditorActivity t17}
+      snapshot=TaskSnapshot{ mId=1758398403842 mTopActivityComponent=com.supernote.document/.smartoffice.DocEditorActivity mSnapshot=android.graphics.GraphicBuffer@950f179 (1920x2560) mColorSpace=sRGB IEC61966-2.1 (id=0, model=RGB) mOrientation=1 mRotation=0 mTaskSize=Point(1920, 2560) mContentInsets=[0,0][0,0] mIsLowResolution=false mIsRealSnapshot=true mWindowingMode=1 mSystemUiVisibility=0 mIsTranslucent=false
+    Entry taskId=16
+      topApp=ActivityRecord{fa88baf u0 com.ratta.supernote.inbox/com.ratta.supernote.explorer.FileManagerMainActivity t16}
+      snapshot=TaskSnapshot{ mId=1758407496171 mTopActivityComponent=com.ratta.supernote.inbox/com.ratta.supernote.explorer.FileManagerMainActivity mSnapshot=android.graphics.GraphicBuffer@d9fdebe (1920x2560) mColorSpace=sRGB IEC61966-2.1 (id=0, model=RGB) mOrientation=1 mRotation=0 mTaskSize=Point(1920, 2560) mContentInsets=[0,0][0,0] mIsLowResolution=false mIsRealSnapshot=true mWindowingMode=1 mSystemUiVisibility=0 mIsTranslucent=false
+  mInputMethodWindow=Window{1b70567 u0 InputMethod}
+  mTraversalScheduled=false
+  mHoldScreenWindow=null
+  mObscuringWindow=Window{a9833ae u0 com.inkwriter.fromteacher/com.inkwriter.fromteacher.MainActivity}
+  mSystemBooted=true mDisplayEnabled=true
+  mTransactionSequence=4776
+  mDisplayFrozen=false windows=0 client=false apps=0  mRotation=0  mLastOrientation=-1
+ waitingForConfig=false
+  Animation settings: disabled=true window=0.0 transition=0.0 a
+
+[TRUNCATED - Full dump available in dumpsys_all.txt]

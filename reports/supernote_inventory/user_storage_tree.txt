@@ -1,0 +1,501 @@
+/sdcard/:
+total 571
+drwx------ 10 u0_a87   u0_a87    3452 2025-09-20 16:11 .data
+drwx------  3 u0_a87   u0_a87    3452 2025-09-18 11:48 .documentCache
+drwx------  3 u0_a87   u0_a87    3452 2025-09-19 13:41 .document_ink
+drwx------  2 u0_a87   u0_a87    3452 2025-09-18 11:49 .guide
+drwx------  2 u0_a87   u0_a87    3452 2025-09-18 11:48 .input
+drwx------  2 u0_a87   u0_a87    3452 2025-09-18 11:49 .noteCache
+drwx------  2 u0_a87   u0_a87    3452 2025-09-18 11:49 .style
+drwx------  2 u0_a87   u0_a87    3452 2025-09-18 11:48 Alarms
+drwxrws--x  5 media_rw media_rw  3452 2025-09-18 11:48 Android
+drwx------  2 u0_a87   u0_a87    3452 2025-09-18 11:48 Audiobooks
+drwx------  2 u0_a87   u0_a87    3452 2025-09-18 11:48 Calendar
+drwx------  2 u0_a87   u0_a87    3452 2025-09-18 11:48 DCIM
+drwx------  3 u0_a87   u0_a87    3452 2025-09-20 17:00 Document
+drwx------  3 u0_a87   u0_a87    3452 2025-09-20 16:57 Documents
+drwx------  4 u0_a87   u0_a87    3452 2025-09-20 17:00 Download
+drwx------  2 u0_a87   u0_a87    3452 2025-09-18 11:48 EXPORT
+drwx------  2 u0_a87   u0_a87    3452 2025-09-20 16:50 FromTeacher
+drwx------  2 u0_a87   u0_a87    3452 2025-09-18 11:48 INBOX
+drwx------  3 u0_a87   u0_a87    3452 2025-09-18 11:48 Logs
+drwx------  3 u0_a87   u0_a87    3452 2025-09-18 11:48 Movies
+drwx------  3 u0_a87   u0_a87    3452 2025-09-18 11:48 Music
+drwx------  2 u0_a87   u0_a87    3452 2025-09-18 11:48 MyStyle
+drwx------  2 u0_a87   u0_a87    3452 2025-09-19 13:40 Note
+drwx------  2 u0_a87   u0_a87    3452 2025-09-18 11:48 Notifications
+drwx------  3 u0_a87   u0_a87    3452 2025-09-18 11:48 Pictures
+drwx------  2 u0_a87   u0_a87    3452 2025-09-18 11:48 Podcasts
+drwx------  2 u0_a87   u0_a87    3452 2025-09-18 11:49 Recent
+drwx------  2 u0_a87   u0_a87    3452 2025-09-18 11:48 Ringtones
+drwx------  2 u0_a87   u0_a87    3452 2025-09-18 11:48 SCREENSHOT
+-rw-------  1 u0_a87   u0_a87   44111 2025-09-20 16:28 app_current.png
+-rw-------  1 u0_a87   u0_a87   42175 2025-09-20 16:08 app_current_state.png
+-rw-------  1 u0_a87   u0_a87   42175 2025-09-20 16:30 app_fresh.png
+-rw-------  1 u0_a87   u0_a87   42175 2025-09-20 16:00 app_screenshot.png
+-rw-------  1 u0_a87   u0_a87   48298 2025-09-20 16:49 app_state.png
+-rw-------  1 u0_a87   u0_a87   48431 2025-09-20 17:02 debug_state.png
+-rw-------  1 u0_a87   u0_a87   24922 2025-09-20 18:06 download_manager_test.png
+-rw-------  1 u0_a87   u0_a87   48079 2025-09-20 18:32 download_test.png
+-rw-------  1 u0_a87   u0_a87   54330 2025-09-20 16:42 refresh_button.png
+-rw-------  1 u0_a87   u0_a87   24922 2025-09-18 12:29 screenshot.png
+-rw-------  1 u0_a87   u0_a87   52457 2025-09-20 17:04 ui_feedback.png
+
+/sdcard/.data:
+total 24
+drwx------ 2 u0_a87 u0_a87 3452 2025-09-18 11:48 .defrag
+drwx------ 3 u0_a87 u0_a87 3452 2025-09-18 11:48 Document
+drwx------ 2 u0_a87 u0_a87 3452 2025-09-18 11:48 Knowledge
+drwx------ 2 u0_a87 u0_a87 3452 2025-09-18 11:48 SyncTemp
+-rw------- 1 u0_a87 u0_a87   21 2025-09-18 11:48 deviceName
+drwx------ 5 u0_a87 u0_a87 3452 2025-09-18 11:48 dictionary
+drwx------ 2 u0_a87 u0_a87 3452 2025-09-20 16:11 fonts
+drwx------ 3 u0_a87 u0_a87 3452 2025-09-20 16:11 myscript
+drwx------ 2 u0_a87 u0_a87 3452 2025-09-18 11:49 penData
+
+/sdcard/.data/.defrag:
+total 0
+-rw------- 1 u0_a87 u0_a87 0 2025-09-18 11:48 document_defrag
+-rw------- 1 u0_a87 u0_a87 0 2025-09-20 16:11 note_defrag
+
+/sdcard/.data/Document:
+total 3
+drwx------ 2 u0_a87 u0_a87 3452 2025-09-18 11:48 DIGEST
+
+/sdcard/.data/Document/DIGEST:
+total 16
+-rw------- 1 u0_a87 u0_a87 16384 2025-09-18 11:48 digest.db
+-rw------- 1 u0_a87 u0_a87     0 2025-09-18 11:48 digest.db-journal
+
+/sdcard/.data/Knowledge:
+total 0
+-rw------- 1 u0_a87 u0_a87 11 2025-09-18 11:48 migration_state.json
+
+/sdcard/.data/SyncTemp:
+total 0
+
+/sdcard/.data/dictionary:
+total 9
+drwx------ 2 u0_a87 u0_a87 3452 2025-09-18 11:48 conf
+drwx------ 2 u0_a87 u0_a87 3452 2025-09-18 11:48 default
+drwx------ 9 u0_a87 u0_a87 3452 2025-09-18 11:48 resources
+-rw------- 1 u0_a87 u0_a87    0 2025-09-18 11:48 version_2
+
+/sdcard/.data/dictionary/conf:
+total 3
+-rw------- 1 u0_a87 u0_a87 291 2025-09-18 11:48 diagram.conf
+-rw------- 1 u0_a87 u0_a87 495 2025-09-18 11:48 en_US.conf
+-rw------- 1 u0_a87 u0_a87 662 2025-09-18 11:48 ja_JP.conf
+-rw------- 1 u0_a87 u0_a87 351 2025-09-18 11:48 raw-content.conf
+-rw------- 1 u0_a87 u0_a87 659 2025-09-18 11:48 zh_CN.conf
+-rw------- 1 u0_a87 u0_a87 659 2025-09-18 11:48 zh_TW.conf
+
+/sdcard/.data/dictionary/default:
+total 0
+-rw------- 1 u0_a87 u0_a87 0 2025-09-18 11:48 en_US
+
+/sdcard/.data/dictionary/resources:
+total 21
+drwx------ 2 u0_a87 u0_a87 3452 2025-09-18 11:48 analyzer
+drwx------ 2 u0_a87 u0_a87 3452 2025-09-18 11:48 en_US
+drwx------ 2 u0_a87 u0_a87 3452 2025-09-18 11:48 ja_JP
+drwx------ 2 u0_a87 u0_a87 3452 2025-09-18 11:48 mul
+drwx------ 2 u0_a87 u0_a87 3452 2025-09-18 11:48 shape
+drwx------ 2 u0_a87 u0_a87 3452 2025-09-18 11:48 zh_CN
+drwx------ 2 u0_a87 u0_a87 3452 2025-09-18 11:48 zh_TW
+
+/sdcard/.data/dictionary/resources/analyzer:
+total 356
+-rw------- 1 u0_a87 u0_a87 178024 2025-09-18 11:48 ank-diagram.res
+-rw------- 1 u0_a87 u0_a87 182722 2025-09-18 11:48 ank-raw-content.res
+
+/sdcard/.data/dictionary/resources/en_US:
+total 3828
+-rw------- 1 u0_a87 u0_a87  515913 2025-09-18 11:48 en_US-ak-cur.res
+-rw------- 1 u0_a87 u0_a87 3402172 2025-09-18 11:48 en_US-lk-text.res
+
+/sdcard/.data/dictionary/resources/ja_JP:
+total 14284
+-rw------- 1 u0_a87 u0_a87 5977492 2025-09-18 11:48 ja_JP-ak-cur.res
+-rw------- 1 u0_a87 u0_a87 8631632 2025-09-18 11:48 ja_JP-lk-text.res
+
+/sdcard/.data/dictionary/resources/mul:
+total 1180
+-rw------- 1 u0_a87 u0_a87 1204636 2025-09-18 11:48 mul-lk-english_secondary_2.res
+
+/sdcard/.data/dictionary/resources/shape:
+total 192
+-rw------- 1 u0_a87 u0_a87 193172 2025-09-18 11:48 shk-diagram.res
+
+/sdcard/.data/dictionary/resources/zh_CN:
+total 16728
+-rw------- 1 u0_a87 u0_a87 12047037 2025-09-18 11:48 zh_CN-ak-cur.res
+-rw------- 1 u0_a87 u0_a87  5056000 2025-09-18 11:48 zh_CN-lk-text.res
+
+/sdcard/.data/dictionary/resources/zh_TW:
+total 16948
+-rw------- 1 u0_a87 u0_a87 12268330 2025-09-18 11:48 zh_TW-ak-cur.res
+-rw------- 1 u0_a87 u0_a87  5059588 2025-09-18 11:48 zh_TW-lk-text.res
+
+/sdcard/.data/fonts:
+total 28288
+-rw------- 1 u0_a87 u0_a87 28588168 2025-09-20 16:11 851tegakizatsu.ttf
+-rw------- 1 u0_a87 u0_a87   291764 2025-09-20 16:11 Dolce.otf
+-rw------- 1 u0_a87 u0_a87    46944 2025-09-20 16:11 Satisfy.ttf
+
+/sdcard/.data/myscript:
+total 3
+drwx------ 2 u0_a87 u0_a87 3452 2025-09-20 16:11 iink_tmp
+
+/sdcard/.data/myscript/iink_tmp:
+total 0
+
+/sdcard/.data/penData:
+total 0
+-rw------- 1 u0_a87 u0_a87 111 2025-09-18 11:49 notependata.xml
+
+/sdcard/.documentCache:
+total 3
+drwx------ 3 u0_a87 u0_a87 3452 2025-09-18 11:48 Document
+
+/sdcard/.documentCache/Document:
+total 3
+drwx------ 3 u0_a87 u0_a87 3452 2025-09-18 11:48 fonts
+
+/sdcard/.documentCache/Document/fonts:
+total 23139
+drwx------ 2 u0_a87 u0_a87     3452 2025-09-18 11:48 AlibabaSans
+-rw------- 1 u0_a87 u0_a87 11785184 2025-09-18 11:48 KaiTi.ttf
+-rw------- 1 u0_a87 u0_a87   175332 2025-09-18 11:48 STIX-Italic.otf
+-rw------- 1 u0_a87 u0_a87   332652 2025-09-18 11:48 STIXGeneral.ttf
+-rw------- 1 u0_a87 u0_a87 11373656 2025-09-18 11:48 SourceHanSerifCN-Medium.otf
+
+/sdcard/.documentCache/Document/fonts/AlibabaSans:
+total 944
+-rw------- 1 u0_a87 u0_a87 96232 2025-09-18 11:48 AlibabaSans-Black.otf
+-rw------- 1 u0_a87 u0_a87 96648 2025-09-18 11:48 AlibabaSans-BoldItalic.otf
+-rw------- 1 u0_a87 u0_a87 98108 2025-09-18 11:48 AlibabaSans-Heavy.otf
+-rw------- 1 u0_a87 u0_a87 93992 2025-09-18 11:48 AlibabaSans-HeavyItalic.otf
+-rw------- 1 u0_a87 u0_a87 95596 2025-09-18 11:48 AlibabaSans-Italic.otf
+-rw------- 1 u0_a87 u0_a87 92148 2025-09-18 11:48 AlibabaSans-Light.otf
+-rw------- 1 u0_a87 u0_a87 87720 2025-09-18 11:48 AlibabaSans-LightItalic.otf
+-rw------- 1 u0_a87 u0_a87 97728 2025-09-18 11:48 AlibabaSans-Medium.otf
+-rw------- 1 u0_a87 u0_a87 96152 2025-09-18 11:48 AlibabaSans-MediumItalic.otf
+-rw------- 1 u0_a87 u0_a87 96176 2025-09-18 11:48 AlibabaSans-Regular.otf
+
+/sdcard/.document_ink:
+total 3
+drwx------ 2 u0_a87 u0_a87 3452 2025-09-19 13:41 tmp
+
+/sdcard/.document_ink/tmp:
+total 0
+
+/sdcard/.guide:
+total 0
+-rw------- 1 u0_a87 u0_a87 0 2025-09-18 11:49 toolbarGuide
+
+/sdcard/.input:
+total 0
+-rw------- 1 u0_a87 u0_a87 383 2025-09-18 11:48 event
+
+/sdcard/.noteCache:
+total 0
+-rw------- 1 u0_a87 u0_a87 205 2025-09-19 13:40 noteLastFile.xml
+
+/sdcard/.style:
+total 1
+-rw------- 1 u0_a87 u0_a87 875 2025-09-19 13:40 CreateNoteStyle.xml
+
+/sdcard/Alarms:
+total 0
+
+/sdcard/Android:
+total 9
+drwxrws--x 9 media_rw ext_data_rw 3452 2025-09-20 18:29 data
+drwxrws--x 7 media_rw media_rw    3452 2025-09-18 11:48 media
+drwxrws--x 2 media_rw ext_obb_rw  3452 2025-09-18 11:48 obb
+
+/sdcard/Android/data:
+total 27
+drwxrws--x 9 media_rw ext_data_rw 3452 2025-09-20 18:29 .
+drwxrws--x 5 media_rw media_rw    3452 2025-09-18 11:48 ..
+-rw------- 1 u0_a87   ext_data_rw    0 2025-09-18 11:48 .nomedia
+drwxrws--- 3 system   ext_data_rw 3452 2025-09-18 11:48 com.htfyun.mmitest
+drwxrws--- 3 u0_a92   ext_data_rw 3452 2025-09-20 18:29 com.inkwriter.fromteacher
+drwxrws--- 4 system   ext_data_rw 3452 2025-09-18 11:48 com.ratta.settings
+drwxrws--- 4 system   ext_data_rw 3452 2025-09-18 11:48 com.ratta.supernote.calendar
+drwxrws--- 4 system   ext_data_rw 3452 2025-09-18 11:48 com.ratta.supernote.launcher
+drwxrws--- 4 system   ext_data_rw 3452 2025-09-18 11:48 com.ratta.supernote.note
+drwxrws--- 4 system   ext_data_rw 3452 2025-09-18 11:48 com.ratta.supernote.task
+
+/sdcard/Android/data/com.htfyun.mmitest:
+total 9
+drwxrws--- 3 system   ext_data_rw 3452 2025-09-18 11:48 .
+drwxrws--x 9 media_rw ext_data_rw 3452 2025-09-20 18:29 ..
+drwxrws--- 2 system   ext_data_rw 3452 2025-09-18 11:48 files
+
+/sdcard/Android/data/com.htfyun.mmitest/files:
+total 6
+drwxrws--- 2 system ext_data_rw 3452 2025-09-18 11:48 .
+drwxrws--- 3 system ext_data_rw 3452 2025-09-18 11:48 ..
+-rw-rw---- 1 system ext_data_rw   64 2025-09-18 11:48 Aging+MMI2.ini
+
+/sdcard/Android/data/com.inkwriter.fromteacher:
+total 9
+drwxrws--- 3 u0_a92   ext_data_rw 3452 2025-09-20 18:29 .
+drwxrws--x 9 media_rw ext_data_rw 3452 2025-09-20 18:29 ..
+drwxrws--- 3 u0_a92   ext_data_rw 3452 2025-09-20 18:29 files
+
+/sdcard/Android/data/com.inkwriter.fromteacher/files:
+total 9
+drwxrws--- 3 u0_a92 ext_data_rw 3452 2025-09-20 18:29 .
+drwxrws--- 3 u0_a92 ext_data_rw 3452 2025-09-20 18:29 ..
+drwxrws--- 2 u0_a92 ext_data_rw 3452 2025-09-20 18:29 Download
+
+/sdcard/Android/data/com.inkwriter.fromteacher/files/Download:
+total 114
+drwxrws--- 2 u0_a92 ext_data_rw   3452 2025-09-20 18:29 .
+drwxrws--- 3 u0_a92 ext_data_rw   3452 2025-09-20 18:29 ..
+-rwxrwx--- 1 u0_a92 ext_data_rw 106908 2025-09-20 18:29 Topic 30_ The Fourth Commandment, the Family - Opus Dei.pdf
+
+/sdcard/Android/data/com.ratta.settings:
+total 12
+drwxrws--- 4 system   ext_data_rw 3452 2025-09-18 11:48 .
+drwxrws--x 9 media_rw ext_data_rw 3452 2025-09-20 18:29 ..
+drwxrws--- 2 system   ext_data_rw 3452 2025-09-18 11:48 cache
+drwx--S--- 2 u0_a87   ext_data_rw 3452 2025-09-18 11:48 files
+
+/sdcard/Android/data/com.ratta.settings/cache:
+total 6
+drwxrws--- 2 system ext_data_rw 3452 2025-09-18 11:48 .
+drwxrws--- 4 system ext_data_rw 3452 2025-09-18 11:48 ..
+
+/sdcard/Android/data/com.ratta.supernote.calendar:
+total 12
+drwxrws--- 4 system   ext_data_rw 3452 2025-09-18 11:48 .
+drwxrws--x 9 media_rw ext_data_rw 3452 2025-09-20 18:29 ..
+drwxrws--- 2 system   ext_data_rw 3452 2025-09-18 11:48 cache
+drwxrws--- 2 system   ext_data_rw 3452 2025-09-18 11:48 files
+
+/sdcard/Android/data/com.ratta.supernote.calendar/cache:
+total 6
+drwxrws--- 2 system ext_data_rw 3452 2025-09-18 11:48 .
+drwxrws--- 4 system ext_data_rw 3452 2025-09-18 11:48 ..
+
+/sdcard/Android/data/com.ratta.supernote.calendar/files:
+total 6
+drwxrws--- 2 system ext_data_rw 3452 2025-09-18 11:48 .
+drwxrws--- 4 system ext_data_rw 3452 2025-09-18 11:48 ..
+
+/sdcard/Android/data/com.ratta.supernote.launcher:
+total 12
+drwxrws--- 4 system   ext_data_rw 3452 2025-09-18 11:48 .
+drwxrws--x 9 media_rw ext_data_rw 3452 2025-09-20 18:29 ..
+drwxrws--- 3 system   ext_data_rw 3452 2025-09-18 11:48 cache
+drwx--S--- 2 u0_a87   ext_data_rw 3452 2025-09-18 11:48 files
+
+/sdcard/Android/data/com.ratta.supernote.launcher/cache:
+total 9
+drwxrws--- 3 system ext_data_rw 3452 2025-09-18 11:48 .
+drwxrws--- 4 system ext_data_rw 3452 2025-09-18 11:48 ..
+drwxrws--- 2 system ext_data_rw 3452 2025-09-18 11:48 NetCache
+
+/sdcard/Android/data/com.ratta.supernote.launcher/cache/NetCache:
+total 6
+drwxrws--- 2 system ext_data_rw 3452 2025-09-18 11:48 .
+drwxrws--- 3 system ext_data_rw 3452 2025-09-18 11:48 ..
+-rw-rw---- 1 system ext_data_rw   36 2025-09-18 11:48 journal
+
+/sdcard/Android/data/com.ratta.supernote.note:
+total 12
+drwxrws--- 4 system   ext_data_rw 3452 2025-09-18 11:48 .
+drwxrws--x 9 media_rw ext_data_rw 3452 2025-09-20 18:29 ..
+drwxrws--- 2 system   ext_data_rw 3452 2025-09-18 11:48 cache
+drwxrws--- 2 system   ext_data_rw 3452 2025-09-18 11:48 files
+
+/sdcard/Android/data/com.ratta.supernote.note/cache:
+total 6
+drwxrws--- 2 system ext_data_rw 3452 2025-09-18 11:48 .
+drwxrws--- 4 system ext_data_rw 3452 2025-09-18 11:48 ..
+
+/sdcard/Android/data/com.ratta.supernote.note/files:
+total 6
+drwxrws--- 2 system ext_data_rw 3452 2025-09-18 11:48 .
+drwxrws--- 4 system ext_data_rw 3452 2025-09-18 11:48 ..
+
+/sdcard/Android/data/com.ratta.supernote.task:
+total 12
+drwxrws--- 4 system   ext_data_rw 3452 2025-09-18 11:48 .
+drwxrws--x 9 media_rw ext_data_rw 3452 2025-09-20 18:29 ..
+drwxrws--- 2 system   ext_data_rw 3452 2025-09-18 11:48 cache
+drwxrws--- 2 system   ext_data_rw 3452 2025-09-18 11:48 files
+
+/sdcard/Android/data/com.ratta.supernote.task/cache:
+total 6
+drwxrws--- 2 system ext_data_rw 3452 2025-09-18 11:48 .
+drwxrws--- 4 system ext_data_rw 3452 2025-09-18 11:48 ..
+
+/sdcard/Android/data/com.ratta.supernote.task/files:
+total 6
+drwxrws--- 2 system ext_data_rw 3452 2025-09-18 11:48 .
+drwxrws--- 4 system ext_data_rw 3452 2025-09-18 11:48 ..
+
+/sdcard/Android/media:
+total 15
+drwx--S--- 2 u0_a87 media_rw 3452 2025-09-18 11:48 com.ratta.settings
+drwx--S--- 2 u0_a87 media_rw 3452 2025-09-18 11:48 com.ratta.supernote.calendar
+drwx--S--- 2 u0_a87 media_rw 3452 2025-09-18 11:48 com.ratta.supernote.launcher
+drwx--S--- 2 u0_a87 media_rw 3452 2025-09-18 11:48 com.ratta.supernote.note
+drwx--S--- 2 u0_a87 media_rw 3452 2025-09-18 11:48 com.ratta.supernote.task
+
+/sdcard/Android/media/com.ratta.settings:
+total 0
+
+/sdcard/Android/media/com.ratta.supernote.calendar:
+total 0
+
+/sdcard/Android/media/com.ratta.supernote.launcher:
+total 0
+
+/sdcard/Android/media/com.ratta.supernote.note:
+total 0
+
+/sdcard/Android/media/com.ratta.supernote.task:
+total 0
+
+/sdcard/Android/obb:
+total 6
+drwxrws--x 2 media_rw ext_obb_rw 3452 2025-09-18 11:48 .
+drwxrws--x 5 media_rw media_rw   3452 2025-09-18 11:48 ..
+-rw-rw---- 1 u0_a87   ext_obb_rw    0 2025-09-18 11:48 .nomedia
+
+/sdcard/Audiobooks:
+total 0
+
+/sdcard/Calendar:
+total 0
+
+/sdcard/DCIM:
+total 0
+
+/sdcard/Document:
+total 15
+-rw------- 1 u0_a87 u0_a87 9728 2025-09-19 13:41 20250919_134103.doc
+drwx------ 2 u0_a87 u0_a87 3452 2025-09-20 17:02 FromTeacher
+
+/sdcard/Document/FromTeacher:
+total 1
+-rw------- 1 u0_a87 u0_a87 699 2025-09-20 17:02 science-homework.pdf
+
+/sdcard/Documents:
+total 3
+drwx------ 2 u0_a87 u0_a87 3452 2025-09-20 16:57 FromTeacher
+
+/sdcard/Documents/FromTeacher:
+total 108
+-rw------- 1 u0_a87 u0_a87 106908 2025-09-20 16:58 Topic 30_ The Fourth Commandment, the Family - Opus Dei.pdf
+
+/sdcard/Download:
+total 3146
+drwx------ 2 u0_a87 u0_a87    3452 2025-09-20 17:00 FromTeacher
+drwx------ 3 u0_a87 u0_a87    3452 2025-09-19 13:41 Secure
+-rw------- 1 u0_a87 u0_a87 3214490 2025-09-18 11:49 disclaimer.pdf
+
+/sdcard/Download/FromTeacher:
+total 0
+
+/sdcard/Download/Secure:
+total 3
+drwx------ 6 u0_a87 u0_a87 3452 2025-09-19 13:41 tmp
+
+/sdcard/Download/Secure/tmp:
+total 12
+drwx------ 2 u0_a87 u0_a87 3452 2025-09-19 13:41 .thumbs
+drwx------ 2 u0_a87 u0_a87 3452 2025-09-19 13:41 .tmpint
+drwx------ 2 u0_a87 u0_a87 3452 2025-09-19 13:41 dataleak
+drwx------ 2 u0_a87 u0_a87 3452 2025-09-19 13:41 tmp
+
+/sdcard/Download/Secure/tmp/.thumbs:
+total 0
+
+/sdcard/Download/Secure/tmp/.tmpint:
+total 12
+-rw------- 1 u0_a87 u0_a87 9728 2025-09-19 13:41 21b2f66e-d40d-406c-a913-d0d5ea004006.doc
+
+/sdcard/Download/Secure/tmp/dataleak:
+total 0
+
+/sdcard/Download/Secure/tmp/tmp:
+total 0
+
+/sdcard/EXPORT:
+total 0
+
+/sdcard/FromTeacher:
+total 0
+-rw------- 1 u0_a87 u0_a87 18 2025-09-20 16:50 test-manual.txt
+
+/sdcard/INBOX:
+total 0
+
+/sdcard/Logs:
+total 3
+drwx------ 3 u0_a87 u0_a87 3452 2025-09-18 11:48 25-09-18
+
+/sdcard/Logs/25-09-18:
+total 3
+drwx------ 2 u0_a87 u0_a87 3452 2025-09-18 11:48 15-48-19
+
+/sdcard/Logs/25-09-18/15-48-19:
+total 18016
+-rw------- 1 u0_a87 u0_a87   160757 2025-09-18 11:48 assist_boot.log
+-rw------- 1 u0_a87 u0_a87 13704942 2025-09-20 16:08 log_android.txt
+-rw------- 1 u0_a87 u0_a87  4555016 2025-09-20 16:08 log_kernel.txt
+
+/sdcard/Movies:
+total 3
+drwx------ 2 u0_a87 u0_a87 3452 2025-09-20 17:53 .thumbnails
+
+/sdcard/Movies/.thumbnails:
+total 0
+-rw------- 1 u0_a87 u0_a87 36 2025-09-18 11:48 .database_uuid
+
+/sdcard/Music:
+total 3
+drwx------ 2 u0_a87 u0_a87 3452 2025-09-20 17:53 .thumbnails
+
+/sdcard/Music/.thumbnails:
+total 0
+-rw------- 1 u0_a87 u0_a87 36 2025-09-18 11:48 .database_uuid
+
+/sdcard/MyStyle:
+total 0
+
+/sdcard/Note:
+total 7
+-rw------- 1 u0_a87 u0_a87 3110 2025-09-18 11:49 20250918_154915.note
+-rw------- 1 u0_a87 u0_a87 4082 2025-09-19 13:40 20250919_134014.note
+
+/sdcard/Notifications:
+total 0
+
+/sdcard/Pictures:
+total 3
+drwx------ 2 u0_a87 u0_a87 3452 2025-09-20 17:53 .thumbnails
+
+/sdcard/Pictures/.thumbnails:
+total 0
+-rw------- 1 u0_a87 u0_a87 36 2025-09-18 11:48 .database_uuid
+
+/sdcard/Podcasts:
+total 0
+
+/sdcard/Recent:
+total 0
+-rw------- 1 u0_a87 u0_a87 144 2025-09-20 17:02 Recent.txt
+
+/sdcard/Ringtones:
+total 0
+
+/sdcard/SCREENSHOT:
+total 0

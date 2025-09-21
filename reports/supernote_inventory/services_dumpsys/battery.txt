@@ -1,0 +1,24 @@
+Service: battery
+==================================================
+
+Current Battery Service state:
+  AC powered: false
+  USB powered: true
+  Wireless powered: false
+  Max charging current: 1500
+  Max charging voltage: 4400
+  Charge counter: 127
+  status: 2
+  health: 2
+  present: true
+  level: 97
+  scale: 100
+  voltage: 4397
+  current: 324000
+  temperature: 220
+  technology: 
+  mWarnTemp: 500
+  mShutdownTemp: 590
+  mLowWarnLevel: 10
+--------- 0.001s was the duration of dumpsys battery, ending at: 2025-09-21 13:31:49
+-------------------------------------------------------------------------------

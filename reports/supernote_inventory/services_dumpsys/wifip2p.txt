@@ -1,0 +1,48 @@
+Service: wifip2p
+==================================================
+
+WifiP2pService:
+ total records=16
+ rec[0]: time=09-18 11:48:14.342 processed=P2pDisabledState org=P2pDisabledState dest=InactiveState what=143376(0x23010)
+ rec[1]: time=09-18 12:54:41.875 processed=P2pEnabledState org=InactiveState dest=P2pDisablingState what=143377(0x23011)
+ rec[2]: time=09-18 12:54:41.875 processed=P2pDisablingState org=P2pDisablingState dest=P2pDisabledState what=147458(0x24002)
+ rec[3]: time=09-18 16:21:51.662 processed=P2pDisabledState org=P2pDisabledState dest=InactiveState what=143376(0x23010)
+ rec[4]: time=09-18 16:29:54.785 processed=P2pEnabledState org=InactiveState dest=P2pDisablingState what=143377(0x23011)
+ rec[5]: time=09-18 16:29:54.785 processed=P2pDisablingState org=P2pDisablingState dest=P2pDisabledState what=147458(0x24002)
+ rec[6]: time=09-18 16:51:18.683 processed=P2pDisabledState org=P2pDisabledState dest=InactiveState what=143376(0x23010)
+ rec[7]: time=09-18 16:59:22.876 processed=P2pEnabledState org=InactiveState dest=P2pDisablingState what=143377(0x23011)
+ rec[8]: time=09-18 16:59:22.876 processed=P2pDisablingState org=P2pDisablingState dest=P2pDisabledState what=147458(0x24002)
+ rec[9]: time=09-19 13:39:22.491 processed=P2pDisabledState org=P2pDisabledState dest=InactiveState what=143376(0x23010)
+ rec[10]: time=09-19 14:19:21.836 processed=P2pEnabledState org=InactiveState dest=P2pDisablingState what=143377(0x23011)
+ rec[11]: time=09-19 14:19:21.836 processed=P2pDisablingState org=P2pDisablingState dest=P2pDisabledState what=147458(0x24002)
+ rec[12]: time=09-20 15:53:57.677 processed=P2pDisabledState org=P2pDisabledState dest=InactiveState what=143376(0x23010)
+ rec[13]: time=09-21 11:17:30.953 processed=P2pEnabledState org=InactiveState dest=P2pDisablingState what=143377(0x23011)
+ rec[14]: time=09-21 11:17:30.953 processed=P2pDisablingState org=P2pDisablingState dest=P2pDisabledState what=147458(0x24002)
+ rec[15]: time=09-21 13:27:17.881 processed=P2pDisabledState org=P2pDisabledState dest=InactiveState what=143376(0x23010)
+curState=InactiveState
+mWifiP2pInfo groupFormed: false isGroupOwner: false groupOwnerAddress: null
+mGroup null
+mSavedPeerConfig 
+ address: 
+ wps:  setup: 0
+ BSSID: null
+ pin: null
+
+ groupOwnerIntent: -1
+ persist: -2
+ networkName: 
+ passphrase: <empty>
+ groupOwnerBand: 0
+mGroups
+
+mAutonomousGroup false
+mJoinExistingGroup false
+mDiscoveryStarted false
+mDetailedState IDLE
+mTemporarilyDisconnectedWifi false
+mServiceDiscReqId null
+mDeathDataByBinder {android.os.Binder@ea1ff19=deathRecipient=com.android.server.wifi.p2p.-$$Lambda$WifiP2pServiceImpl$LwceCrSRIRY_Lp9TjCEZZ62j-ls@568595e, messenger=android.os.Messenger@55ce13f}
+mClientInfoList 1
+
+--------- 0.005s was the duration of dumpsys wifip2p, ending at: 2025-09-21 13:32:10
+-------------------------------------------------------------------------------

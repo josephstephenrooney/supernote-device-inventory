@@ -1,0 +1,1686 @@
+Service: package
+==================================================
+
+Database versions:
+  Internal:
+    sdkVersion=30 databaseVersion=3 
+    fingerprint=Supernote/Supernote/Supernote:11/RQ2A.210505.003/eng.supern.20250821.231147:user/release-keys 
+  External:
+    sdkVersion=30 databaseVersion=3 
+    fingerprint=Supernote/Supernote/Supernote:11/RQ2A.210505.003/eng.supern.20250821.231147:user/release-keys 
+
+Verifiers:
+  Required: null (uid=-1)
+
+Intent Filter Verifier:
+  Using: com.android.statementservice (uid=10068)
+
+Libraries:
+  android.test.base ->  (jar) /system/framework/android.test.base.jar
+  android.test.mock ->  (jar) /system/framework/android.test.mock.jar
+  android.hidl.manager-V1.0-java ->  (jar) /system/framework/android.hidl.manager-V1.0-java.jar
+  android.hidl.base-V1.0-java ->  (jar) /system/framework/android.hidl.base-V1.0-java.jar
+  com.android.location.provider ->  (jar) /system/framework/com.android.location.provider.jar
+  android.net.ipsec.ike ->  (jar) /apex/com.android.ipsec/javalib/android.net.ipsec.ike.jar
+  com.android.future.usb.accessory ->  (jar) /system/framework/com.android.future.usb.accessory.jar
+  android.ext.shared ->  (apk) android.ext.shared
+  javax.obex ->  (jar) /system/framework/javax.obex.jar
+  android.test.runner ->  (jar) /system/framework/android.test.runner.jar
+  org.apache.http.legacy ->  (jar) /system/framework/org.apache.http.legacy.jar
+  com.android.media.remotedisplay ->  (jar) /system/framework/com.android.media.remotedisplay.jar
+  com.android.mediadrm.signer ->  (jar) /system/framework/com.android.mediadrm.signer.jar
+
+Features:
+  android.hardware.sensor.accelerometer
+  android.software.controls
+  android.hardware.usb.accessory
+  android.software.backup
+  android.hardware.touchscreen
+  android.hardware.touchscreen.multitouch
+  android.software.print
+  android.software.hteink
+  android.software.activities_on_secondary_displays
+  android.software.voice_recognizers
+  android.software.vulkan.deqp.level version=132383489
+  android.software.cant_save_state
+  android.hardware.opengles.aep
+  android.hardware.bluetooth
+  android.software.incremental_delivery
+  android.hardware.usb.host
+  android.hardware.audio.output
+  android.hardware.screen.portrait
+  android.software.home_screen
+  android.hardware.microphone
+  android.software.autofill
+  android.hardware.bluetooth_le
+  android.software.app_widgets
+  android.software.input_methods
+  android.hardware.vulkan.version version=4198400
+  android.software.companion_device_setup
+  android.software.device_admin
+  android.hardware.wifi.passpoint
+  android.hardware.screen.landscape
+  android.hardware.ram.normal
+  android.software.managed_users
+  android.software.webview
+  android.hardware.vulkan.compute
+  android.hardware.touchscreen.multitouch.distinct
+  android.hardware.location.network
+  android.software.cts
+  android.software.app_enumeration
+  android.hardware.wifi.direct
+  android.software.ipsec_tunnels
+  android.software.eink
+  android.hardware.wifi
+  android.hardware.location
+  android.hardware.vulkan.level version=1
+  android.software.secure_lock_screen
+
+Activity Resolver Table:
+  Full MIME Types:
+      application/pkix-cert:
+        b08f29c com.android.certinstaller/.CertInstallerMain
+      x-mixmedia/*:
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+      application/x-x509-ca-cert:
+        b08f29c com.android.certinstaller/.CertInstallerMain
+      application/x-hwp:
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+      application/vnd.wap.xhtml+xml:
+        8f474a0 com.android.htmlviewer/.HTMLViewerActivity
+      application/pdf:
+        a4cde43 com.android.bips/.PdfPrintActivity
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+      application/zip:
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+      text/html:
+        8f474a0 com.android.htmlviewer/.HTMLViewerActivity
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+      application/vnd.openxmlformats-officedocument.presentationml.presentation:
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+      application/vnd.ms-powerpoint:
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+      application/vnd.openxmlformats-officedocument.wordprocessingml.document:
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+      text/xml:
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+      text/calendar:
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+      audio/*:
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+      application/vnd.ms-excel:
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+      application/x-pem-file:
+        b08f29c com.android.certinstaller/.CertInstallerMain
+      vnd.android.cursor.item/telephony-carrier:
+        8297427 com.android.settings/.Settings$ApnEditorActivity
+      */*:
+        e4e267e com.android.documentsui/.picker.PickActivity
+        e4e267e com.android.documentsui/.picker.PickActivity
+        46ca5ca com.android.providers.downloads.ui/.TrampolineActivity
+        e4e267e com.android.documentsui/.picker.PickActivity
+      application/vnd.android.package-archive:
+        e8a0851 com.android.packageinstaller/.InstallStart
+      application/x-x509-server-cert:
+        b08f29c com.android.certinstaller/.CertInstallerMain
+      text/x-vcalendar:
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+      vnd.android.document/directory:
+        ec4fd71 com.android.documentsui/.files.FilesActivity
+      vnd.android.document/root:
+        ec4fd71 com.android.documentsui/.files.FilesActivity
+        c63c141 com.android.settings/.Settings$PublicVolumeSettingsActivity
+      video/*:
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+      text/x-vcard:
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+      application/xhtml+xml:
+        8f474a0 com.android.htmlviewer/.HTMLViewerActivity
+      vnd.android.cursor.dir/telephony-carrier:
+        8297427 com.android.settings/.Settings$ApnEditorActivity
+      text/plain:
+        8f474a0 com.android.htmlviewer/.HTMLViewerActivity
+        9887184 com.ratta.supernote.browser/.BrowserMainActivity
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+      application/msword:
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+      vnd.android.cursor.item/vnd.android.btopp:
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+      application/x-pkcs12:
+        b08f29c com.android.certinstaller/.CertInstallerMain
+      image/*:
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+        cfafefd com.android.bips/.ImagePrintActivity
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+      vnd.android.cursor.item/sim-contact:
+        ed1de33 com.android.phone/.settings.fdn.FdnList
+        3eea16d com.android.phone/.SimContacts
+      application/vnd.openxmlformats-officedocument.spreadsheetml.sheet:
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+      application/x-x509-user-cert:
+        b08f29c com.android.certinstaller/.CertInstallerMain
+      application/com.android.managedprovisioning:
+        a185b82 com.android.managedprovisioning/.PreProvisioningActivityViaNfc
+      application/x-wifi-config:
+        b08f29c com.android.certinstaller/.CertInstallerMain
+
+  Base MIME Types:
+      vnd.android.document:
+        ec4fd71 com.android.documentsui/.files.FilesActivity
+        c63c141 com.android.settings/.Settings$PublicVolumeSettingsActivity
+        ec4fd71 com.android.documentsui/.files.FilesActivity
+      vnd.android.cursor.dir:
+        8297427 com.android.settings/.Settings$ApnEditorActivity
+      vnd.android.cursor.item:
+        8297427 com.android.settings/.Settings$ApnEditorActivity
+        ed1de33 com.android.phone/.settings.fdn.FdnList
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+        3eea16d com.android.phone/.SimContacts
+      text:
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+        8f474a0 com.android.htmlviewer/.HTMLViewerActivity (2 filters)
+        9887184 com.ratta.supernote.browser/.BrowserMainActivity
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity (6 filters)
+      application:
+        b08f29c com.android.certinstaller/.CertInstallerMain (7 filters)
+        e8a0851 com.android.packageinstaller/.InstallStart
+        a4cde43 com.android.bips/.PdfPrintActivity
+        8f474a0 com.android.htmlviewer/.HTMLViewerActivity (2 filters)
+        a185b82 com.android.managedprovisioning/.PreProvisioningActivityViaNfc
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity (9 filters)
+
+  Wild MIME Types:
+      *:
+        e4e267e com.android.documentsui/.picker.PickActivity
+        e4e267e com.android.documentsui/.picker.PickActivity
+        46ca5ca com.android.providers.downloads.ui/.TrampolineActivity
+        e4e267e com.android.documentsui/.picker.PickActivity
+      audio:
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+      image:
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+        cfafefd com.android.bips/.ImagePrintActivity
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+      video:
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+      x-mixmedia:
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+
+  Schemes:
+      printjob:
+        9a876ca com.android.settings/.Settings$PrintJobSettingsActivity
+      msauth:
+        38bd981 com.ratta.supernote.email/com.microsoft.identity.client.BrowserTabActivity
+      package:
+        ad3b5c6 com.android.settings/.applications.autofill.AutofillPickerTrampolineActivity
+        6a22c65 com.android.settings/.Settings$ZenAccessDetailSettingsActivity
+        61c03cf com.android.settings/.Settings$AppInteractAcrossProfilesSettingsActivity
+        29c8dec com.android.settings/.Settings$ManageAppExternalSourcesActivity
+        2f54c69 com.android.settings/.fuelgauge.AdvancedPowerUsageDetailActivity
+        3822cc1 com.android.settings/.Settings$OverlaySettingsActivity
+        3afd5c0 com.android.settings/.Settings$AppWriteSettingsActivity
+        5288854 com.android.settings/.Settings$AppDrawOverlaySettingsActivity
+        e8a0851 com.android.packageinstaller/.InstallStart
+        8805eab com.android.settings/.datausage.AppDataUsageActivity
+        b705b16 com.android.settings/.Settings$AppManageExternalStorageActivity
+        31b4ddd com.android.settings/.applications.InstalledAppDetails
+        795d88d com.android.packageinstaller/.UninstallerActivity
+        9a4a373 com.android.settings/.Settings$AppPictureInPictureSettingsActivity
+        bcc4e98 com.android.settings/.Settings$AppUsageAccessSettingsActivity
+        6bff823 com.android.settings/.applications.InstalledAppOpenByDefaultActivity
+        7abc8a1 com.android.settings/.fuelgauge.RequestIgnoreBatteryOptimizations
+      DPP:
+        f3b4277 com.android.settings/.wifi.dpp.WifiDppConfiguratorActivity
+      tel:
+        b5e3d8 com.android.phone/.EmergencyDialer
+        b5e3d8 com.android.phone/.EmergencyDialer
+      http:
+        9887184 com.ratta.supernote.browser/.BrowserMainActivity
+      https:
+        9887184 com.ratta.supernote.browser/.BrowserMainActivity
+      content:
+        e8a0851 com.android.packageinstaller/.InstallStart
+        46ca5ca com.android.providers.downloads.ui/.TrampolineActivity
+        e8a0851 com.android.packageinstaller/.InstallStart
+        8f474a0 com.android.htmlviewer/.HTMLViewerActivity
+        c63c141 com.android.settings/.Settings$PublicVolumeSettingsActivity
+      settings:
+        7e43a87 com.android.settings/.slices.SliceDeepLinkSpringBoard
+
+  Non-Data Actions:
+      android.settings.FINGERPRINT_SETUP:
+        1d96436 com.android.settings/.biometrics.fingerprint.SetupFingerprintEnrollIntroduction
+      android.net.wifi.PICK_WIFI_NETWORK:
+        1bdcf59 com.android.settings/.wifi.WifiPickerActivity
+      android.hardware.usb.action.USB_DEVICE_ATTACHED:
+        54afb67 com.android.mtp/.ReceiverActivity
+      android.settings.SHOW_REGULATORY_INFO:
+        c486b7 com.android.settings/.RegulatoryInfoDisplayActivity
+      android.settings.MANAGE_ALL_FILES_ACCESS_PERMISSION:
+        8ba9cd8 com.android.settings/.Settings$ManageExternalStorageActivity
+      com.android.settings.action.SUPPORT_SETTINGS:
+        9faec08 com.android.settings/.support.SupportDashboardActivity
+      android.settings.SHOW_MANUAL:
+        e644d51 com.android.settings/.ManualDisplayActivity
+      android.settings.NETWORK_OPERATOR_SETTINGS:
+        2a5ea96 com.android.settings/.network.telephony.MobileNetworkActivity
+      android.os.storage.action.OPEN_EXTERNAL_DIRECTORY:
+        1f70673 com.android.documentsui/.ScopedAccessActivity
+      com.android.settings.action.SETTINGS:
+        4b72794 com.android.settings/.Settings$UserSettingsActivity
+        4aaeb72 com.android.settings/.Settings$DevelopmentSettingsDashboardActivity
+      android.app.action.PROVISION_MANAGED_DEVICE_FROM_TRUSTED_SOURCE:
+        af1d464 com.android.managedprovisioning/.PreProvisioningActivityViaTrustedApp
+      android.net.wifi.action.REQUEST_ENABLE:
+        b4f6d8d com.android.settings/.wifi.RequestToggleWiFiActivity
+      android.content.pm.action.CONFIRM_INSTALL:
+        e8a0851 com.android.packageinstaller/.InstallStart
+      android.settings.ACTION_NOTIFICATION_LISTENER_SETTINGS:
+        af7d52c com.android.settings/.Settings$NotificationAccessSettingsActivity
+      android.settings.USER_SETTINGS:
+        4b72794 com.android.settings/.Settings$UserSettingsActivity
+      com.android.settings.USER_DICTIONARY_INSERT:
+        460768c com.android.settings/.inputmethod.UserDictionaryAddWordActivity
+      android.media.action.IMAGE_CAPTURE:
+        fffa0f6 com.android.camera2/com.android.camera.CaptureActivity
+      android.settings.HOME_SETTINGS:
+        3d39317 com.android.permissioncontroller/.role.ui.HomeSettingsActivity
+      android.settings.DISPLAY_SETTINGS:
+        7fb8554 com.android.settings/.Settings$DisplaySettingsActivity
+      android.settings.DATA_SAVER_SETTINGS:
+        cc4dac4 com.android.settings/.Settings$DataSaverSummaryActivity
+      android.telephony.euicc.action.RENAME_SUBSCRIPTION_PRIVILEGED:
+        b28ee11 com.android.phone/.euicc.EuiccPrivilegedActionUiDispatcherActivity
+      com.android.phone.CallFeaturesSetting.ADD_VOICEMAIL:
+        e888605 com.android.phone/.settings.VoicemailSettingsActivity
+      com.android.settings.BLUETOOTH_DEVICE_DETAIL_SETTINGS:
+        c29723 com.android.settings/.Settings$BluetoothDeviceDetailActivity
+      android.settings.SCREENSHOT_SETTINGS:
+        275575a com.android.settings/.Settings$ScreenshotSettingsActivity
+      android.os.action.CREATE_USER:
+        74adf42 android/com.android.internal.app.ConfirmUserCreationActivity
+      android.telecom.action.CHANGE_PHONE_ACCOUNTS:
+        a081c6f com.android.phone/.settings.PhoneAccountSettingsActivity
+      android.settings.LOCATION_SOURCE_SETTINGS:
+        7b0684d com.android.settings/.Settings$LocationSettingsActivity
+      android.telephony.euicc.action.DELETE_SUBSCRIPTION_PRIVILEGED:
+        b28ee11 com.android.phone/.euicc.EuiccPrivilegedActionUiDispatcherActivity
+      android.settings.BLUETOOTH_SETTINGS:
+        b02610f com.android.settings/.Settings$ConnectedDeviceDashboardActivity
+      android.app.action.PROVISION_FINALIZATION_INSIDE_SUW:
+        4a14bfc com.android.managedprovisioning/.finalization.FinalizationInsideSuwActivity
+      android.telephony.ims.action.SHOW_CAPABILITY_DISCOVERY_OPT_IN:
+        2a5ea96 com.android.settings/.network.telephony.MobileNetworkActivity
+      com.android.credentials.INSTALL:
+        6903cb2 com.android.settings/.security.CredentialStorage
+      android.settings.APPLICATION_DEVELOPMENT_SETTINGS:
+        4aaeb72 com.android.settings/.Settings$DevelopmentSettingsDashboardActivity
+        f6e5779 com.android.settings/.development.DevelopmentSettingsDisabledActivity
+      android.provider.Telephony.ACTION_CHANGE_DEFAULT:
+        83adf1f com.android.permissioncontroller/.role.ui.RequestRoleActivity
+      android.settings.SETTINGS:
+        f9ddbca com.android.settings/.homepage.SettingsHomepageActivity
+        30be4af com.ratta.settings/.SettingsActivity
+      android.media.action.IMAGE_CAPTURE_SECURE:
+        f8f2193 com.android.camera2/com.android.camera.SecureCameraActivity
+      com.android.settings.SETUP_LOCK_SCREEN:
+        bcf8dc2 com.android.settings/.password.SetupChooseLockGeneric
+      android.settings.HARD_KEYBOARD_SETTINGS:
+        cb8806 com.android.settings/.Settings$PhysicalKeyboardActivity
+      android.settings.VR_LISTENER_SETTINGS:
+        c6f6856 com.android.settings/.Settings$VrListenersSettingsActivity
+      com.android.settings.sim.SIM_SUB_INFO_SETTINGS:
+        64e1a22 com.android.settings/.Settings$NetworkDashboardActivity
+      android.settings.ADD_ACCOUNT_SETTINGS:
+        ba2abcd com.android.settings/.accounts.AddAccountSettings
+      android.intent.action.CHOOSER:
+        18fe309 com.android.systemui/.chooser.ChooserActivity
+        f942bf android/com.android.internal.app.ChooserActivity
+      android.settings.MANAGED_PROFILE_SETTINGS:
+        d8f8af7 com.android.settings/.Settings$ManagedProfileSettingsActivity
+      com.android.settings.action.EXTRA_SETTINGS:
+        45e60e3 com.android.systemui/.tuner.TunerActivity
+      android.settings.USAGE_ACCESS_SETTINGS:
+        e3eb00a com.android.settings/.Settings$UsageAccessSettingsActivity
+      android.bluetooth.device.action.CONNECTION_ACCESS_CANCEL:
+        c3389c com.android.settings/.bluetooth.BluetoothPermissionActivity
+      com.android.settings.TRUSTED_CREDENTIALS_USER:
+        ffa8e8b com.android.settings/.Settings$TrustedCredentialsSettingsActivity
+      android.settings.BIOMETRIC_ENROLL:
+        74efb6a com.android.settings/.biometrics.BiometricEnrollActivity
+      android.app.action.CONFIRM_FRP_CREDENTIAL:
+        593fc12 com.android.settings/.password.ConfirmDeviceCredentialActivity
+      android.app.action.ADD_DEVICE_ADMIN:
+        c4171fe com.android.settings/.applications.specialaccess.deviceadmin.DeviceAdminAdd
+      android.bluetooth.device.action.CONNECTION_ACCESS_REQUEST:
+        c3389c com.android.settings/.bluetooth.BluetoothPermissionActivity
+      com.android.settings.GLOBAL_ACTIONS_PANEL_SETTINGS:
+        f78067c com.android.settings/.Settings$GlobalActionsPanelSettingsActivity
+      com.android.settings.WIFI_TETHER_SETTINGS:
+        67dfc7e com.android.settings/.Settings$WifiTetherSettingsActivity
+      android.settings.LICENSE:
+        1511016 com.android.settings/.SettingsLicenseActivity
+      android.nfc.cardemulation.action.ACTION_CHANGE_DEFAULT:
+        5e7e77e com.android.settings/.nfc.PaymentDefaultDialog
+      android.settings.NOTIFICATION_ASSISTANT_SETTINGS:
+        aa31818 com.android.settings/.Settings$NotificationAssistantSettingsActivity
+      android.intent.action.OPEN_DOCUMENT_TREE:
+        e4e267e com.android.documentsui/.picker.PickActivity
+      android.settings.ACTION_OTHER_SOUND_SETTINGS:
+        69d2760 com.android.settings/.Settings$SoundSettingsActivity
+      android.settings.ACCOUNT_SYNC_SETTINGS:
+        af42791 com.android.settings/.Settings$AccountSyncSettingsActivity
+      android.settings.LOCATION_SCANNING_SETTINGS:
+        ef7250 com.android.settings/.Settings$ScanningSettingsActivity
+      android.intent.action.MAIN:
+        881c145 com.android.settings/.Settings$WifiCallingSettingsActivity
+        3ead9 com.android.settings/.Settings$RunningServicesActivity
+        e19f600 com.android.settings/.Settings$TetherSettingsActivity
+        4bd9dc4 com.android.settings/.Settings$PictureInPictureSettingsActivity
+        d7d383 com.android.settings/.Settings$PaymentSettingsActivity
+        9887184 com.ratta.supernote.browser/.BrowserMainActivity
+        cef70b8 com.ratta.supernote.knowledge/.activity.KnowledgeActivity
+        25e1c4f com.android.settings/.FontSizeSettingsForSetupWizardActivity
+        b29d2d0 com.android.managedprovisioning/.preprovisioning.PostEncryptionActivity
+        3b68785 com.android.settings/.Settings$DataUsageSummaryActivity
+        5463c8c com.ratta.supernote.screencast/.test.MainActivity
+        3f85eb5 com.android.settings/.Settings$NightDisplaySuggestionActivity
+        29744f9 com.android.traceur/.MainTvActivity
+        54ec11f com.android.settings/.Settings$PrintSettingsActivity
+        ba8ae84 com.android.settings/.backup.UserBackupSettingsActivity
+        cc823e1 com.inkwriter.fromteacher/.MainActivity
+        66a995 com.ratta.supernote.inbox/.InBoxMainActivity
+        679568 com.android.phone/.settings.RadioInfo
+        8162b71 com.android.settings/.Settings$VpnSettingsActivity
+        c3b37c9 com.android.settings/.FallbackHome
+        d954fd2 com.android.settings/.Settings$WifiSettings2Activity
+        84617a2 com.android.settings/.Settings$ManageApplicationsActivity
+        5c0e0ab com.android.phone/.GsmUmtsCallBarringOptions
+        7b0684d com.android.settings/.Settings$LocationSettingsActivity
+        b8e29e1 com.android.settings/.Settings$ConfigureNotificationSettingsActivity
+        e4ec3c com.android.settings/.biometrics.fingerprint.FingerprintEnrollSuggestionActivity
+        9715cfe com.android.settings/.Settings$HdmiSettingsActivity
+        639acae com.ratta.search/.MainActivity
+        234e720 com.ratta.supernote.setupwizard/.language.DefaultActivity
+        c2845 com.ratta.settings/.SettingsActivity
+        74eba23 com.android.phone/.ChangeIccPinScreen
+        df130fb com.android.settings/.Settings$WifiP2pSettingsActivity
+        a453fa com.android.settings/.Settings$SystemDashboardActivity
+        701ddcb com.android.settings/.wifi.calling.WifiCallingSuggestionActivity
+        43bb8e2 com.android.settings/.Settings$DateTimeSettingsActivity
+        bbdaa0 com.android.settings/.UsageStatsActivity
+        6e1978f com.android.settings/.Settings$AccountDashboardActivity
+        275575a com.android.settings/.Settings$ScreenshotSettingsActivity
+        64e1a22 com.android.settings/.Settings$NetworkDashboardActivity
+        dd5131a com.android.settings/.Settings$StorageDashboardActivity
+        5aadc87 com.android.phone/.settings.fdn.FdnSetting
+        51745fd com.android.traceur/.MainActivity
+        ec22a8f com.android.phone/.CdmaCallOptions
+        3995923 com.htfyun.mmitest/.MmiNewPCBAActivity
+        f282e8e com.android.settings/.wallpaper.WallpaperSuggestionActivity
+        e1f94aa com.android.settings/.Settings$NotificationStationActivity
+        1c3abff com.android.settings/.Settings$ConfigureWifiSettingsActivity
+        8a39ecb com.android.settings/.Settings$ZenModeScheduleRuleSettingsActivity
+        e1fc2d6 com.android.settings/.Settings$IccLockSettingsActivity
+        ce17d2b com.ratta.drawpath/.MainActivity
+        5eb6307 com.android.settings/.Settings$WifiSettingsActivity
+        9e0e769 com.android.phone/.GsmUmtsCallOptions
+        bc71c43 com.android.settings/.Settings$NightDisplaySettingsActivity
+        cec9675 com.ratta.supernote.launcher/com.ratta.supernote.PowerOff
+        2094ab8 com.android.settings/.Settings$WifiInfoActivity
+        7c8d57f com.android.phone/.settings.AccessibilitySettingsActivity
+        387e776 com.ratta.supernote.note/.view.NoteInsidePagesActivity
+        ff37f com.android.settings/.Settings$StorageUseActivity
+        8f276a1 com.ratta.supernote.unlock/.UnlockActivity
+        cc795af com.android.settings/.sim.SimDialogActivity
+        69d2760 com.android.settings/.Settings$SoundSettingsActivity
+        d76d01f com.ratta.supernote.task/.TaskActivity
+        7fb8554 com.android.settings/.Settings$DisplaySettingsActivity
+        56c7e4f com.android.vpndialogs/.ConfirmDialog
+        5562b81 com.android.settings/.Settings$PrivacySettingsActivity
+        63dd0bb com.android.settings/.Settings$MyDeviceInfoActivity
+        5b32fb com.android.documentsui/.LauncherActivity
+        8bfeb6 com.android.settings/.notification.zen.ZenSuggestionActivity
+        43573e com.android.settings/.Settings$DarkThemeSettingsActivity
+        8724e49 com.android.phone/com.android.services.telephony.sip.SipSettings
+        9551aa1 com.android.phone/.GsmUmtsAdditionalCallOptions
+        bf35a45 com.android.settings/.wallpaper.StyleSuggestionActivity
+        8d386dd com.htfyun.mmitest/.mmi.pcba.MmiPCBAActivity
+        442be5c com.android.settings/.Settings$LanguageAndInputSettingsActivity
+        5645a64 com.android.settings/.Settings$WifiAPITestActivity
+        720e037 com.android.systemui/.Somnambulator
+        f457cd9 com.android.phone/.CallFeaturesSetting
+        776194e com.android.settings/.Settings$SecurityDashboardActivity
+        351e550 com.android.settings/.Settings$WifiCallingDisclaimerActivity
+        881e92 com.android.settings/.inputmethod.InputMethodAndSubtypeEnablerActivity
+        ba6c058 com.android.settings/.Settings
+        9576115 com.android.camera2/com.android.camera.CameraActivity
+        b07bfdd com.android.phone/.EnableIccPinScreen
+        ec4fd71 com.android.documentsui/.files.FilesActivity
+        27aaca4 com.android.settings/.SetupFingerprintSuggestionActivity
+        17b38e5 com.android.settings/.Settings$AccessibilityDaltonizerSettingsActivity
+        567ac6b com.ratta.supernote.calendar/.MainActivity
+        62c0f80 com.android.settings/.Settings$DeviceAdminSettingsActivity
+        afefd19 com.android.settings/.Settings$UserDictionarySettingsActivity
+        3722e7b com.ratta.supernote.launcher/.MainActivity
+        183bc44 com.android.settings/.Settings$AccessibilitySettingsActivity
+        6724224 android/com.android.internal.app.SystemUserHomeActivity
+        5d25438 com.android.settings/.notification.history.NotificationHistoryActivity
+        6a7df93 com.android.settings/.CryptKeeper
+        fb6eba5 com.android.settings/.Settings$BluetoothSettingsActivity
+        4e080e1 com.supernote.document/.MainActivity
+        ec7e55 com.android.systemui/.DessertCase
+        34977d6 com.android.provision/.DefaultActivity
+        f282e8e com.android.settings/.wallpaper.WallpaperSuggestionActivity
+        67dfc7e com.android.settings/.Settings$WifiTetherSettingsActivity
+        d8a6d1c com.ratta.supernote.supernotefactorytest/.MainActivity
+        3b1c75e com.android.settings/.SetupRedactionInterstitial
+        ee0acb5 com.android.inputmethod.keyboard/.SettingsActivity
+        5a592ef com.android.settings/.Settings$ApnSettingsActivity
+        9ec45bd com.android.settings/.Settings$GestureNavigationSettingsActivity
+        5763d2f com.ratta.supernote.background/.MainActivity
+        4a5095b com.android.systemui/.egg.MLandActivity
+        1c10c8b com.ratta.supernote.email/.login.LoginTypeSelectActivity
+        b86b3d9 com.htfyun.mmitest/com.htfyun.testa2recorder.MmiMultiMicActivity
+        45837b8 com.android.camera2/com.android.camera.CameraLauncher
+        d0a34f5 com.android.settings/.Settings$EthernetSettingsActivity
+        b979125 com.android.phone/.GsmUmtsCallForwardOptions
+        8bfeb6 com.android.settings/.notification.zen.ZenSuggestionActivity
+        90e6bf6 com.android.settings/.wifi.WifiConfigInfo
+        6f67cf4 com.android.settings/.Settings$SpellCheckersSettingsActivity
+        75dd7a9 com.android.settings/.Settings$LocalePickerActivity
+        6d4e9a9 com.android.documentsui/.selection.demo.SelectionDemoActivity
+        354edea com.android.settings/.Settings$ZenModeSettingsActivity
+        3ad5182 com.android.settings/.wifi.WifiStatusTest
+        bad021e com.android.settings/.Settings$PowerUsageSummaryActivity
+        a08ee26 com.android.phone/.settings.BandMode
+        50cc40e com.android.settings/.password.ScreenLockSuggestionActivity
+      android.intent.action.SEND:
+        658edc3 com.android.cts.ctsshim/.InstallPriority
+      android.intent.action.VIEW:
+        ce17d2b com.ratta.drawpath/.MainActivity
+        f457cd9 com.android.phone/.CallFeaturesSetting
+        658edc3 com.android.cts.ctsshim/.InstallPriority
+      android.settings.TETHER_SETTINGS:
+        e19f600 com.android.settings/.Settings$TetherSettingsActivity
+      android.intent.action.MANAGE_PERMISSION_APPS:
+        ef76f41 com.android.permissioncontroller/.permission.ui.ManagePermissionsActivity
+      android.settings.NOTIFICATION_POLICY_ACCESS_SETTINGS:
+        cff0deb com.android.settings/.Settings$ZenAccessSettingsActivity
+      android.intent.action.MANAGE_PACKAGE_STORAGE:
+        ff37f com.android.settings/.Settings$StorageUseActivity
+      android.settings.ZEN_MODE_ONBOARDING:
+        7eae68d com.android.settings/.notification.zen.ZenOnboardingActivity
+      android.settings.INTERNAL_STORAGE_SETTINGS:
+        dd5131a com.android.settings/.Settings$StorageDashboardActivity
+      android.settings.WIFI_ADD_NETWORKS:
+        1503311 com.android.settings/.wifi.addappnetworks.AddAppNetworksActivity
+      android.settings.MANAGE_APPLICATIONS_SETTINGS:
+        84617a2 com.android.settings/.Settings$ManageApplicationsActivity
+      android.settings.SHOW_REMOTE_BUGREPORT_DIALOG:
+        36f616e com.android.settings/.RemoteBugreportActivity
+      android.settings.SYNC_SETTINGS:
+        6e1978f com.android.settings/.Settings$AccountDashboardActivity
+      android.app.action.PROVISION_MANAGED_DEVICE:
+        bd324b8 com.android.managedprovisioning/.preprovisioning.PreProvisioningActivity
+      com.android.settings.GESTURE_NAVIGATION_SETTINGS:
+        9ec45bd com.android.settings/.Settings$GestureNavigationSettingsActivity
+      android.os.image.action.START_INSTALL:
+        4738c57 com.android.dynsystem/.VerificationActivity
+      android.intent.action.MANAGE_SPECIAL_APP_ACCESSES:
+        ead40ed com.android.permissioncontroller/.role.ui.SpecialAppAccessListActivity
+      android.app.action.SET_PROFILE_OWNER:
+        802a3ac com.android.settings/.applications.specialaccess.deviceadmin.ProfileOwnerAdd
+      android.settings.WEBVIEW_SETTINGS:
+        13e5358 com.android.settings/.WebViewImplementation
+      android.app.role.action.REQUEST_ROLE:
+        83adf1f com.android.permissioncontroller/.role.ui.RequestRoleActivity
+      android.settings.NFC_PAYMENT_SETTINGS:
+        d7d383 com.android.settings/.Settings$PaymentSettingsActivity
+      com.android.settings.TTS_SETTINGS:
+        f0c8d86 com.android.settings/.Settings$TextToSpeechSettingsActivity
+      com.android.managedprovisioning.action.RESUME_PROVISIONING:
+        dfcd5f6 com.android.managedprovisioning/.PreProvisioningActivityAfterEncryption
+      sc_history:
+        9887184 com.ratta.supernote.browser/.BrowserMainActivity
+      sc_bookmark:
+        9887184 com.ratta.supernote.browser/.BrowserMainActivity
+      android.settings.ACTION_APP_NOTIFICATION_REDACTION:
+        f31680c com.android.settings/.notification.RedactionSettingsStandalone
+      android.settings.MEMORY_CARD_SETTINGS:
+        dd5131a com.android.settings/.Settings$StorageDashboardActivity
+      android.settings.ACCESSIBILITY_SETTINGS:
+        183bc44 com.android.settings/.Settings$AccessibilitySettingsActivity
+      com.android.webview.SHOW_DEV_UI:
+        a72dc80 com.android.webview/org.chromium.android_webview.devui.MainActivity
+      android.settings.WIFI_CALLING_SETTINGS:
+        881c145 com.android.settings/.Settings$WifiCallingSettingsActivity
+      android.telephony.action.SHOW_NOTICE_ECM_BLOCK_OTHERS:
+        49d5a4d com.android.phone/.EmergencyCallbackModeExitDialog
+      android.app.action.PROVISION_MANAGED_USER:
+        bd324b8 com.android.managedprovisioning/.preprovisioning.PreProvisioningActivity
+      android.content.pm.action.REQUEST_PERMISSIONS:
+        b1bbc4b com.android.permissioncontroller/.permission.ui.GrantPermissionsActivity
+      android.settings.DARK_THEME_SETTINGS:
+        43573e com.android.settings/.Settings$DarkThemeSettingsActivity
+      android.bluetooth.adapter.action.REQUEST_ENABLE:
+        db11522 com.android.settings/.bluetooth.RequestPermissionActivity
+      android.settings.MOBILE_NETWORK_LIST:
+        a0799e9 com.android.settings/.Settings$MobileNetworkListActivity
+      android.settings.PRIVACY_SETTINGS:
+        4018867 com.android.settings/.Settings$PrivacyDashboardActivity
+      com.android.settings.ADVANCED_CONNECTED_DEVICE_SETTINGS:
+        356c0b4 com.android.settings/.Settings$AdvancedConnectedDeviceActivity
+      android.settings.ALL_APPS_NOTIFICATION_SETTINGS:
+        6eb7ebf com.android.settings/.Settings$NotificationAppListActivity
+      android.intent.action.APPLICATION_PREFERENCES:
+        6b817c4 com.android.bluetooth/.BluetoothPrefs
+      com.android.settings.action.SETTINGS_SEARCH:
+        1b6c07c com.android.settings.intelligence/.search.SearchActivity
+      com.android.settings.MONITORING_CERT_INFO:
+        32f5405 com.android.settings/.MonitoringCertInfoActivity
+      com.android.intent.action.SHOW_BRIGHTNESS_DIALOG:
+        807230d com.android.systemui/.settings.BrightnessDialog
+      android.os.storage.action.MANAGE_STORAGE:
+        2451c29 com.android.storagemanager/.deletionhelper.DeletionHelperActivity
+      android.settings.MMS_MESSAGE_SETTING:
+        2a5ea96 com.android.settings/.network.telephony.MobileNetworkActivity
+      com.android.settings.action.DEMO_MODE:
+        a806199 com.android.systemui/.DemoMode
+      android.settings.MOBILE_DATA_USAGE:
+        e88a4e8 com.android.settings/.Settings$MobileDataUsageListActivity
+      android.telephony.euicc.action.MANAGE_EMBEDDED_SUBSCRIPTIONS:
+        e080d95 com.android.phone/.euicc.EuiccUiDispatcherActivity
+      android.app.action.PROVISION_MANAGED_PROFILE:
+        bd324b8 com.android.managedprovisioning/.preprovisioning.PreProvisioningActivity
+      android.settings.NOTIFICATION_HISTORY:
+        5d25438 com.android.settings/.notification.history.NotificationHistoryActivity
+      android.settings.WIFI_SETTINGS2:
+        d954fd2 com.android.settings/.Settings$WifiSettings2Activity
+      android.telephony.euicc.action.PROVISION_EMBEDDED_SUBSCRIPTION:
+        e080d95 com.android.phone/.euicc.EuiccUiDispatcherActivity
+      android.settings.USER_DICTIONARY_SETTINGS:
+        afefd19 com.android.settings/.Settings$UserDictionarySettingsActivity
+      android.telephony.euicc.action.TOGGLE_SUBSCRIPTION_PRIVILEGED:
+        b28ee11 com.android.phone/.euicc.EuiccPrivilegedActionUiDispatcherActivity
+      android.settings.FOREGROUND_SERVICES_SETTINGS:
+        21948d3 com.android.systemui/.ForegroundServicesDialog
+      android.settings.NOTIFICATION_LISTENER_DETAIL_SETTINGS:
+        796fd8a com.android.settings/.Settings$NotificationAccessDetailsActivity
+      android.settings.WIFI_IP_SETTINGS:
+        1c3abff com.android.settings/.Settings$ConfigureWifiSettingsActivity
+      android.settings.APPLICATION_SETTINGS:
+        84617a2 com.android.settings/.Settings$ManageApplicationsActivity
+      android.net.conn.PROMPT_LOST_VALIDATION:
+        13eb8d0 com.android.settings/.wifi.WifiNoInternetDialog
+      android.bluetooth.device.action.PAIRING_REQUEST:
+        af14d04 com.android.settings/.bluetooth.BluetoothPairingDialog
+      android.service.quicksettings.action.QS_TILE_PREFERENCES:
+        4aaeb72 com.android.settings/.Settings$DevelopmentSettingsDashboardActivity
+        51745fd com.android.traceur/.MainActivity
+      android.settings.WEBVIEW_LICENSE:
+        e9d86fe com.android.webview/org.chromium.android_webview.nonembedded.LicenseActivity
+      android.settings.ACTION_DEVICE_CONTROLS_SETTINGS:
+        1cbb767 com.android.settings/.Settings$DeviceControlsSettingsActivity
+      com.android.settings.TRUSTED_CREDENTIALS:
+        ffa8e8b com.android.settings/.Settings$TrustedCredentialsSettingsActivity
+      android.credentials.UNLOCK:
+        776194e com.android.settings/.Settings$SecurityDashboardActivity
+      android.intent.action.REVIEW_PERMISSION_USAGE:
+        ef76f41 com.android.permissioncontroller/.permission.ui.ManagePermissionsActivity
+      android.telecom.action.CONFIGURE_PHONE_ACCOUNT:
+        f727213 com.android.phone/com.android.services.telephony.sip.SipPhoneAccountSettingsActivity
+      android.settings.ZEN_MODE_PRIORITY_SETTINGS:
+        354edea com.android.settings/.Settings$ZenModeSettingsActivity
+      android.intent.action.QUICK_CLOCK:
+        43bb8e2 com.android.settings/.Settings$DateTimeSettingsActivity
+      android.credentials.INSTALL_AS_USER:
+        cae402b com.android.certinstaller/.InstallCertAsUser
+      android.net.vpn.SETTINGS:
+        8162b71 com.android.settings/.Settings$VpnSettingsActivity
+      android.intent.action.SEND_MULTIPLE:
+        658edc3 com.android.cts.ctsshim/.InstallPriority
+      android.settings.ZEN_MODE_AUTOMATION_SETTINGS:
+        11f7853 com.android.settings/.Settings$ZenModeAutomationSettingsActivity
+      android.settings.DEVICE_INFO_SETTINGS:
+        63dd0bb com.android.settings/.Settings$MyDeviceInfoActivity
+      android.settings.FINGERPRINT_SETTINGS:
+        a07bea6 com.android.settings/.Settings$FingerprintSettingsActivity
+      android.intent.action.DIAL_EMERGENCY:
+        b5e3d8 com.android.phone/.EmergencyDialer
+      com.android.permissioncontroller.settingssearch.action.REVIEW_PERMISSION_USAGE:
+        967d227 com.android.permissioncontroller/.permission.ui.ManagePermissionsActivityTrampoline
+      com.android.credentials.RESET:
+        6903cb2 com.android.settings/.security.CredentialStorage
+      android.net.wifi.action.REQUEST_SCAN_ALWAYS_AVAILABLE:
+        bb83570 com.android.settings/.wifi.WifiScanModeActivity
+      android.settings.SECURITY_SETTINGS:
+        776194e com.android.settings/.Settings$SecurityDashboardActivity
+      android.intent.action.POWER_USAGE_SUMMARY:
+        bad021e com.android.settings/.Settings$PowerUsageSummaryActivity
+      android.settings.panel.action.NFC:
+        cbd21d9 com.android.settings/.panel.SettingsPanelActivity
+      android.settings.SHOW_ADMIN_SUPPORT_DETAILS:
+        aca444a com.android.settings/.enterprise.ActionDisabledByAdminDialog
+      com.android.internal.intent.action.REQUEST_SHUTDOWN:
+        363f151 android/com.android.internal.app.ShutdownActivity
+      android.settings.ZEN_MODE_SETTINGS:
+        354edea com.android.settings/.Settings$ZenModeSettingsActivity
+      android.settings.VPN_SETTINGS:
+        8162b71 com.android.settings/.Settings$VpnSettingsActivity
+      android.intent.action.PICK_ACTIVITY:
+        eb4267a com.android.settings/.ActivityPicker
+      com.android.permissioncontroller.settingssearch.action.MANAGE_DEFAULT_APP:
+        1f449b3 com.android.permissioncontroller/.role.ui.RoleSearchTrampolineActivity
+      android.os.storage.action.CLEAR_APP_CACHE:
+        2832e0c com.android.providers.media.module/com.android.providers.media.CacheClearingActivity
+      android.settings.BUGREPORT_HANDLER_SETTINGS:
+        23f3596 com.android.settings/.Settings$BugReportHandlerPickerActivity
+      android.intent.action.MANAGE_DEFAULT_APP:
+        d9aab1 com.android.permissioncontroller/.role.ui.DefaultAppActivity
+      android.net.wifi.action.REQUEST_DISABLE:
+        b4f6d8d com.android.settings/.wifi.RequestToggleWiFiActivity
+      android.settings.CONVERSATION_SETTINGS:
+        c25fff4 com.android.settings/.Settings$ConversationListSettingsActivity
+      android.settings.MANAGE_ALL_APPLICATIONS_SETTINGS:
+        84617a2 com.android.settings/.Settings$ManageApplicationsActivity
+      android.settings.WIFI_DPP_CONFIGURATOR_QR_CODE_GENERATOR:
+        f3b4277 com.android.settings/.wifi.dpp.WifiDppConfiguratorActivity
+      android.settings.REQUEST_ENABLE_CONTENT_CAPTURE:
+        4018867 com.android.settings/.Settings$PrivacyDashboardActivity
+      android.settings.ASSIST_GESTURE_SETTINGS:
+        baf8eda com.android.settings/.Settings$AssistGestureSettingsActivity
+      android.settings.ENTERPRISE_PRIVACY_SETTINGS:
+        7f0be74 com.android.settings/.Settings$EnterprisePrivacySettingsActivity
+      android.settings.WIFI_SETTINGS:
+        5eb6307 com.android.settings/.Settings$WifiSettingsActivity
+      android.bluetooth.adapter.action.REQUEST_DISCOVERABLE:
+        db11522 com.android.settings/.bluetooth.RequestPermissionActivity
+      android.settings.APP_NOTIFICATION_SETTINGS:
+        78ff8d5 com.android.settings/.Settings$AppNotificationSettingsActivity
+      android.settings.MANAGE_UNKNOWN_APP_SOURCES:
+        110423e com.android.settings/.Settings$ManageExternalSourcesActivity
+      android.net.conn.PROMPT_UNVALIDATED:
+        13eb8d0 com.android.settings/.wifi.WifiNoInternetDialog
+      android.media.action.STILL_IMAGE_CAMERA:
+        9576115 com.android.camera2/com.android.camera.CameraActivity
+      android.settings.panel.action.INTERNET_CONNECTIVITY:
+        cbd21d9 com.android.settings/.panel.SettingsPanelActivity
+      android.settings.MODULE_LICENSES:
+        bb4eb84 com.android.settings/.Settings$ModuleLicensesActivity
+      android.media.action.STILL_IMAGE_CAMERA_SECURE:
+        f8f2193 com.android.camera2/com.android.camera.SecureCameraActivity
+      android.settings.SOUND_SETTINGS:
+        69d2760 com.android.settings/.Settings$SoundSettingsActivity
+      android.settings.VOICE_CONTROL_DO_NOT_DISTURB_MODE:
+        9ead377 com.android.settings/.notification.zen.ZenModeVoiceActivity
+      android.settings.VOICE_INPUT_SETTINGS:
+        96b6448 com.android.settings/.Settings$ManageAssistActivity
+      android.settings.MANAGE_DOMAIN_URLS:
+        407d569 com.android.settings/.Settings$ManageDomainUrlsActivity
+      android.telecom.action.CHANGE_DEFAULT_DIALER:
+        83adf1f com.android.permissioncontroller/.role.ui.RequestRoleActivity
+      android.settings.APP_MEMORY_USAGE:
+        fe5c88f com.android.settings/.Settings$AppMemoryUsageActivity
+      android.settings.action.MANAGE_OVERLAY_PERMISSION:
+        3822cc1 com.android.settings/.Settings$OverlaySettingsActivity
+      android.settings.WIFI_SAVED_NETWORK_SETTINGS:
+        42f072a com.android.settings/.Settings$SavedAccessPointsSettingsActivity
+      android.app.action.PROVISION_MANAGED_SHAREABLE_DEVICE:
+        bd324b8 com.android.managedprovisioning/.preprovisioning.PreProvisioningActivity
+      com.android.settings.panel.action.MEDIA_OUTPUT_GROUP:
+        4b9afaa com.android.settings/.MediaOutputSlice
+      android.settings.VOICE_CONTROL_AIRPLANE_MODE:
+        80dff2b com.android.settings/.AirplaneModeVoiceActivity
+      android.settings.DATA_ROAMING_SETTINGS:
+        2a5ea96 com.android.settings/.network.telephony.MobileNetworkActivity
+      android.media.action.VIDEO_CAPTURE:
+        2351764 com.android.camera2/com.android.camera.VideoCamera
+      android.settings.NFCSHARING_SETTINGS:
+        8194288 com.android.settings/.Settings$AndroidBeamSettingsActivity
+      android.intent.action.REVIEW_ONGOING_PERMISSION_USAGE:
+        67569c3 com.android.permissioncontroller/.permission.ui.ReviewOngoingUsageActivity
+      android.telecom.action.SHOW_CALL_ACCESSIBILITY_SETTINGS:
+        7c8d57f com.android.phone/.settings.AccessibilitySettingsActivity
+      android.settings.ZEN_MODE_SCHEDULE_RULE_SETTINGS:
+        8a39ecb com.android.settings/.Settings$ZenModeScheduleRuleSettingsActivity
+      sc_startPage:
+        9887184 com.ratta.supernote.browser/.BrowserMainActivity
+      com.android.permissioncontroller.settingssearch.action.MANAGE_SPECIAL_APP_ACCESS:
+        1f449b3 com.android.permissioncontroller/.role.ui.RoleSearchTrampolineActivity
+      android.settings.MANAGE_CROSS_PROFILE_ACCESS:
+        77c4ea9 com.android.settings/.Settings$InteractAcrossProfilesSettingsActivity
+      android.settings.NIGHT_DISPLAY_SETTINGS:
+        bc71c43 com.android.settings/.Settings$NightDisplaySettingsActivity
+      android.settings.ACCESSIBILITY_SETTINGS_FOR_SUW:
+        9c59329 com.android.settings/.accessibility.AccessibilitySettingsForSetupWizardActivity
+      android.telecom.action.SHOW_CALL_SETTINGS:
+        f457cd9 com.android.phone/.CallFeaturesSetting
+      android.settings.ACTION_POWER_MENU_SETTINGS:
+        7130281 com.android.settings/.Settings$PowerMenuSettingsActivity
+      android.app.action.CONFIRM_DEVICE_CREDENTIAL:
+        593fc12 com.android.settings/.password.ConfirmDeviceCredentialActivity
+      android.settings.NOTIFICATION_SETTINGS:
+        b8e29e1 com.android.settings/.Settings$ConfigureNotificationSettingsActivity
+      android.settings.DATA_USAGE_SETTINGS:
+        3b68785 com.android.settings/.Settings$DataUsageSummaryActivity
+      android.settings.DREAM_SETTINGS:
+        7eb49a6 com.android.settings/.Settings$DreamSettingsActivity
+      com.android.settings.wifi.action.NETWORK_REQUEST:
+        5525589 com.android.settings/.wifi.NetworkRequestDialogActivity
+      android.settings.action.MANAGE_WRITE_SETTINGS:
+        a688f2 com.android.settings/.Settings$WriteSettingsActivity
+      android.telephony.euicc.action.START_EUICC_ACTIVATION:
+        f9df577 com.android.phone/.euicc.EuiccPublicActionUiDispatcherActivity
+      android.telephony.action.CONFIGURE_VOICEMAIL:
+        e888605 com.android.phone/.settings.VoicemailSettingsActivity
+      android.bluetooth.adapter.action.REQUEST_DISABLE:
+        db11522 com.android.settings/.bluetooth.RequestPermissionActivity
+      android.media.action.VIDEO_CAMERA:
+        2351764 com.android.camera2/com.android.camera.VideoCamera
+      com.android.bluetooth.action.TransferHistory:
+        ac2d256 com.android.bluetooth/.opp.BluetoothOppTransferHistory
+      android.settings.INPUT_METHOD_SUBTYPE_SETTINGS:
+        881e92 com.android.settings/.inputmethod.InputMethodAndSubtypeEnablerActivity
+      android.settings.CAST_SETTINGS:
+        24e3046 com.android.settings/.Settings$WifiDisplaySettingsActivity
+      com.android.settings.ACCESSIBILITY_COLOR_SPACE_SETTINGS:
+        17b38e5 com.android.settings/.Settings$AccessibilityDaltonizerSettingsActivity
+      android.settings.panel.action.VOLUME:
+        cbd21d9 com.android.settings/.panel.SettingsPanelActivity
+      com.android.settings.APPLICATION_DEVELOPMENT_SETTINGS:
+        4aaeb72 com.android.settings/.Settings$DevelopmentSettingsDashboardActivity
+        f6e5779 com.android.settings/.development.DevelopmentSettingsDisabledActivity
+      com.android.settings.WIFI_DIALOG:
+        c90d753 com.android.settings/.wifi.WifiDialogActivity
+      com.android.keychain.CHOOSER:
+        b139583 com.android.keychain/.KeyChainActivity
+      android.settings.MANAGE_DEFAULT_APPS_SETTINGS:
+        3b84e3b com.android.permissioncontroller/.role.ui.DefaultAppListActivity
+      com.android.settings.BATTERY_SAVER_SCHEDULE_SETTINGS:
+        105444e com.android.settings/.Settings$BatterySaverScheduleSettingsActivity
+      android.settings.ACTION_PRINT_SETTINGS:
+        54ec11f com.android.settings/.Settings$PrintSettingsActivity
+      android.app.action.PROVISION_FINANCED_DEVICE:
+        af1d464 com.android.managedprovisioning/.PreProvisioningActivityViaTrustedApp
+      mmitest.mmi3.main.ACTION:
+        6398b87 com.htfyun.mmitest/.Mmi3MainActivity
+      android.app.action.START_ENCRYPTION:
+        6e6e1ef com.android.settings/.Settings$CryptKeeperSettingsActivity
+      android.settings.WIFI_DPP_CONFIGURATOR_QR_CODE_SCANNER:
+        f3b4277 com.android.settings/.wifi.dpp.WifiDppConfiguratorActivity
+      android.intent.action.VIEW_DOWNLOADS:
+        9daffad com.android.documentsui/.ViewDownloadsActivity
+      android.app.action.PROVISION_FINALIZATION:
+        874adce com.android.managedprovisioning/.finalization.FinalizationPostSuwActivity
+      android.net.wifi.action.PASSPOINT_LAUNCH_OSU_VIEW:
+        bda9b2c com.android.hotspot2.osulogin/.OsuLoginActivity
+      android.intent.action.REVIEW_ACCESSIBILITY_SERVICES:
+        f09c579 com.android.permissioncontroller/.permission.ui.ReviewAccessibilityServicesActivity
+      android.companiondevice.START_DISCOVERY:
+        b71e9d3 com.android.companiondevicemanager/.DeviceChooserActivity
+      android.settings.INPUT_METHOD_SETTINGS:
+        7f7823a com.android.settings/.Settings$AvailableVirtualKeyboardActivity
+      android.intent.action.MANAGE_APP_PERMISSION:
+        ef76f41 com.android.permissioncontroller/.permission.ui.ManagePermissionsActivity
+      com.android.settings.DISPLAY_SETTINGS:
+        7fb8554 com.android.settings/.Settings$DisplaySettingsActivity
+      android.settings.LOCALE_SETTINGS:
+        75dd7a9 com.android.settings/.Settings$LocalePickerActivity
+      android.credentials.INSTALL:
+        b08f29c com.android.certinstaller/.CertInstallerMain
+      com.android.intent.action.REQUEST_SLICE_PERMISSION:
+        20c283f com.android.systemui/.SlicePermissionActivity
+      android.app.action.SET_NEW_PASSWORD:
+        7ef10 com.android.settings/.password.SetNewPasswordActivity
+      android.appwidget.action.APPWIDGET_BIND:
+        d2d0ad2 com.android.settings/.AllowBindAppWidgetActivity
+      android.appwidget.action.APPWIDGET_PICK:
+        743ff34 com.android.settings/.AppWidgetPickActivity
+      android.settings.IGNORE_BATTERY_OPTIMIZATION_SETTINGS:
+        c3f5f25 com.android.settings/.Settings$HighPowerApplicationsActivity
+      android.settings.TETHER_PROVISIONING_UI:
+        4611f32 com.android.settings/.network.TetherProvisioningActivity
+      android.intent.action.MANAGE_APP_PERMISSIONS:
+        ef76f41 com.android.permissioncontroller/.permission.ui.ManagePermissionsActivity
+      android.intent.action.REVIEW_PERMISSIONS:
+        e8abe7d com.android.permissioncontroller/.permission.ui.ReviewPermissionsActivity
+      com.android.server.wifi.intent.action.SERVICE_WIFI_RESOURCES_APK:
+        de1b03d com.android.wifi.resources/android.app.Activity
+      com.android.permissioncontroller.settingssearch.action.MANAGE_PERMISSION_APPS:
+        967d227 com.android.permissioncontroller/.permission.ui.ManagePermissionsActivityTrampoline
+      android.settings.APN_SETTINGS:
+        5a592ef com.android.settings/.Settings$ApnSettingsActivity
+      com.android.settings.action.IA_SETTINGS:
+        51745fd com.android.traceur/.MainActivity
+        ba8ae84 com.android.settings/.backup.UserBackupSettingsActivity
+      com.android.settings.panel.action.MEDIA_OUTPUT:
+        4b9afaa com.android.settings/.MediaOutputSlice
+      android.intent.action.MANAGE_PERMISSIONS:
+        ef76f41 com.android.permissioncontroller/.permission.ui.ManagePermissionsActivity
+      android.app.action.CONFIRM_DEVICE_CREDENTIAL_WITH_USER:
+        a954de0 com.android.settings/.password.ConfirmDeviceCredentialActivity$InternalActivity
+        4c3aad1 com.android.systemui/.keyguard.WorkLockActivity
+      com.android.internal.intent.action.CHOOSE_ACCESSIBILITY_BUTTON:
+        1894bdb android/com.android.internal.accessibility.dialog.AccessibilityButtonChooserActivity
+        71d5cd5 android/com.android.internal.accessibility.dialog.AccessibilityShortcutChooserActivity
+      com.android.settings.SEARCH_RESULT_TRAMPOLINE:
+        c4f9d21 com.android.settings/.search.SearchResultTrampoline
+      com.android.settings.SOUND_SETTINGS:
+        69d2760 com.android.settings/.Settings$SoundSettingsActivity
+      android.settings.CAPTIONING_SETTINGS:
+        8bc8dc8 com.android.settings/.Settings$CaptioningSettingsActivity
+      android.intent.action.WEB_SEARCH:
+        9887184 com.ratta.supernote.browser/.BrowserMainActivity
+      android.settings.ZEN_MODE_EVENT_RULE_SETTINGS:
+        46f8166 com.android.settings/.Settings$ZenModeEventRuleSettingsActivity
+      android.settings.APP_SEARCH_SETTINGS:
+        1b6c07c com.android.settings.intelligence/.search.SearchActivity
+      android.settings.FACE_SETTINGS:
+        4c0d1e8 com.android.settings/.Settings$FaceSettingsActivity
+      android.intent.action.CREATE_SHORTCUT:
+        7f38a04 com.android.settings/.Settings$CreateShortcutActivity
+      com.android.phone.action.ACTION_SHOW_ECM_EXIT_DIALOG:
+        49d5a4d com.android.phone/.EmergencyCallbackModeExitDialog
+      android.net.sip.NOTIFY:
+        8724e49 com.android.phone/com.android.services.telephony.sip.SipSettings
+      android.settings.CHANNEL_NOTIFICATION_SETTINGS:
+        a6347db com.android.settings/.Settings$ChannelNotificationSettingsActivity
+      android.settings.ACTION_CONDITION_PROVIDER_SETTINGS:
+        11f7853 com.android.settings/.Settings$ZenModeAutomationSettingsActivity
+      android.telephony.euicc.action.RESOLVE_ERROR:
+        f9f4a9b com.android.phone/.euicc.EuiccResolutionUiDispatcherActivity
+      android.settings.FINGERPRINT_ENROLL:
+        392f8f8 com.android.settings/.biometrics.fingerprint.FingerprintEnrollIntroduction
+      android.settings.DEVICE_NAME:
+        63dd0bb com.android.settings/.Settings$MyDeviceInfoActivity
+      android.intent.action.REBOOT:
+        363f151 android/com.android.internal.app.ShutdownActivity
+      android.bluetooth.devicepicker.action.LAUNCH:
+        ac52494 com.android.settings/.bluetooth.DevicePickerActivity
+      android.settings.ACCESSIBILITY_DETAILS_SETTINGS:
+        49e33f3 com.android.settings/.Settings$AccessibilityDetailsSettingsActivity
+      com.android.phone.EmergencyDialer.DIAL:
+        b5e3d8 com.android.phone/.EmergencyDialer
+      android.settings.DATE_SETTINGS:
+        43bb8e2 com.android.settings/.Settings$DateTimeSettingsActivity
+      android.settings.panel.action.WIFI:
+        cbd21d9 com.android.settings/.panel.SettingsPanelActivity
+      android.net.conn.CAPTIVE_PORTAL:
+        e3033a6 com.android.captiveportallogin/.CaptivePortalLoginActivity
+        9887184 com.ratta.supernote.browser/.BrowserMainActivity
+      android.intent.action.SEARCH:
+        658edc3 com.android.cts.ctsshim/.InstallPriority
+      android.intent.action.SENDTO:
+        658edc3 com.android.cts.ctsshim/.InstallPriority
+      android.app.action.SET_NEW_PARENT_PROFILE_PASSWORD:
+        7ef10 com.android.settings/.password.SetNewPasswordActivity
+      android.settings.VOICE_CONTROL_BATTERY_SAVER_MODE:
+        d5a881b com.android.settings/.fuelgauge.BatterySaverModeVoiceActivity
+      android.settings.WIFI_DPP_ENROLLEE_QR_CODE_SCANNER:
+        4d48a02 com.android.settings/.wifi.dpp.WifiDppEnrolleeActivity
+      android.settings.BATTERY_SAVER_SETTINGS:
+        e8aaf15 com.android.settings/.Settings$BatterySaverSettingsActivity
+      android.settings.PICTURE_IN_PICTURE_SETTINGS:
+        4bd9dc4 com.android.settings/.Settings$PictureInPictureSettingsActivity
+      android.settings.ACTION_MEDIA_CONTROLS_SETTINGS:
+        b914280 com.android.settings/.Settings$MediaControlsSettingsActivity
+      android.settings.NFC_SETTINGS:
+        356c0b4 com.android.settings/.Settings$AdvancedConnectedDeviceActivity
+      android.settings.STORAGE_MANAGER_SETTINGS:
+        be47b33 com.android.settings/.Settings$AutomaticStorageManagerSettingsActivity
+      android.settings.APP_NOTIFICATION_BUBBLE_SETTINGS:
+        bd2d992 com.android.settings/.Settings$AppBubbleNotificationSettingsActivity
+
+  MIME Typed Actions:
+      android.btopp.intent.action.OPEN:
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+      android.intent.action.INSTALL_PACKAGE:
+        e8a0851 com.android.packageinstaller/.InstallStart
+      android.intent.action.EDIT:
+        8297427 com.android.settings/.Settings$ApnEditorActivity
+      android.intent.action.SEND:
+        a4cde43 com.android.bips/.PdfPrintActivity
+        9887184 com.ratta.supernote.browser/.BrowserMainActivity
+        cfafefd com.android.bips/.ImagePrintActivity
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+      android.intent.action.VIEW:
+        8297427 com.android.settings/.Settings$ApnEditorActivity
+        b08f29c com.android.certinstaller/.CertInstallerMain
+        e8a0851 com.android.packageinstaller/.InstallStart
+        ed1de33 com.android.phone/.settings.fdn.FdnList
+        8f474a0 com.android.htmlviewer/.HTMLViewerActivity
+        ec4fd71 com.android.documentsui/.files.FilesActivity
+        3eea16d com.android.phone/.SimContacts
+        ec4fd71 com.android.documentsui/.files.FilesActivity
+      android.intent.action.CREATE_DOCUMENT:
+        e4e267e com.android.documentsui/.picker.PickActivity
+      android.provider.action.DOCUMENT_ROOT_SETTINGS:
+        c63c141 com.android.settings/.Settings$PublicVolumeSettingsActivity
+      android.intent.action.GET_CONTENT:
+        e4e267e com.android.documentsui/.picker.PickActivity
+      android.intent.action.OPEN_DOCUMENT:
+        e4e267e com.android.documentsui/.picker.PickActivity
+      android.intent.action.SEND_MULTIPLE:
+        4a7c78a com.android.bluetooth/.opp.BluetoothOppLauncherActivity
+      android.provider.action.MANAGE_DOCUMENT:
+        46ca5ca com.android.providers.downloads.ui/.TrampolineActivity
+      android.intent.action.INSERT:
+        8297427 com.android.settings/.Settings$ApnEditorActivity
+      android.nfc.action.NDEF_DISCOVERED:
+        a185b82 com.android.managedprovisioning/.PreProvisioningActivityViaNfc
+
+Receiver Resolver Table:
+  Full MIME Types:
+      */*:
+        300ec30 com.android.bluetooth/.opp.BluetoothOppHandoverReceiver
+        c5d9cf2 android/com.android.server.updates.CertificateTransparencyLogInstallReceiver
+        1fc7c54 android/com.android.server.updates.CarrierProvisioningUrlsInstallReceiver
+        300ec30 com.android.bluetooth/.opp.BluetoothOppHandoverReceiver
+        f7b01ec android/com.android.server.updates.ConversationActionsInstallReceiver
+        bcfd84a android/com.android.server.updates.CarrierIdInstallReceiver
+        39149a android/com.android.server.updates.SmsShortCodesInstallReceiver
+        f1e2da8 android/com.android.server.updates.NetworkWatchlistInstallReceiver
+        e89b1bc android/com.android.server.updates.IntentFirewallInstallReceiver
+        303e066 android/com.android.server.updates.ApnDbInstallReceiver
+        70c50d8 android/com.android.server.updates.EmergencyNumberDbInstallReceiver
+        eabad8e android/com.android.server.updates.CertPinInstallReceiver
+        bcf09c0 android/com.android.server.updates.LangIdInstallReceiver
+        324963e android/com.android.server.updates.SmartSelectionInstallReceiver
+      application/vnd.android.package-archive:
+        1ed00a8 com.android.statementservice/.IntentFilterVerificationReceiver
+      vnd.android.cursor.item/calendar-alert:
+        d7d24f1 com.ratta.supernote.launcher/.broadcastReceiver.ShutdownReceiver
+
+  Base MIME Types:
+      vnd.android.cursor.item:
+        d7d24f1 com.ratta.supernote.launcher/.broadcastReceiver.ShutdownReceiver
+      application:
+        1ed00a8 com.android.statementservice/.IntentFilterVerificationReceiver
+
+  Wild MIME Types:
+      *:
+        300ec30 com.android.bluetooth/.opp.BluetoothOppHandoverReceiver
+        c5d9cf2 android/com.android.server.updates.CertificateTransparencyLogInstallReceiver
+        1fc7c54 android/com.android.server.updates.CarrierProvisioningUrlsInstallReceiver
+        300ec30 com.android.bluetooth/.opp.BluetoothOppHandoverReceiver
+        f7b01ec android/com.android.server.updates.ConversationActionsInstallReceiver
+        bcfd84a android/com.android.server.updates.CarrierIdInstallReceiver
+        39149a android/com.android.server.updates.SmsShortCodesInstallReceiver
+        f1e2da8 android/com.android.server.updates.NetworkWatchlistInstallReceiver
+        e89b1bc android/com.android.server.updates.IntentFirewallInstallReceiver
+        303e066 android/com.android.server.updates.ApnDbInstallReceiver
+        70c50d8 android/com.android.server.updates.EmergencyNumberDbInstallReceiver
+        eabad8e android/com.android.server.updates.CertPinInstallReceiver
+        bcf09c0 android/com.android.server.updates.LangIdInstallReceiver
+        324963e android/com.android.server.updates.SmartSelectionInstallReceiver
+
+  Schemes:
+      android_secret_code:
+        dd179aa com.htfyun.mmitest/.receiver.EMStartReceiver
+        e020dd6 com.android.settings/.TestingSettingsBroadcastReceiver
+      package:
+        2caa6c5 com.android.systemui/.SysuiRestartReceiver
+        c9aa0a5 com.android.permissioncontroller/.permission.service.LocationAccessCheck$PackageResetHandler
+        3ca8c45 com.android.packageinstaller/.PackageInstalledReceiver
+        6553c2b com.android.permissioncontroller/.role.service.ClearUserDeniedReceiver
+        4b196cf com.android.documentsui/.PackageReceiver
+        13b1ef8 com.android.providers.media.module/com.android.providers.media.MediaReceiver
+      file:
+        13b1ef8 com.android.providers.media.module/com.android.providers.media.MediaReceiver
+        13b1ef8 com.android.providers.media.module/com.android.providers.media.MediaReceiver
+        6a68ad3 com.android.providers.downloads/.DownloadReceiver
+      content:
+        c5d9cf2 android/com.android.server.updates.CertificateTransparencyLogInstallReceiver
+        1fc7c54 android/com.android.server.updates.CarrierProvisioningUrlsInstallReceiver
+        f7b01ec android/com.android.server.updates.ConversationActionsInstallReceiver
+        bcfd84a android/com.android.server.updates.CarrierIdInstallReceiver
+        39149a android/com.android.server.updates.SmsShortCodesInstallReceiver
+        f1e2da8 android/com.android.server.updates.NetworkWatchlistInstallReceiver
+        e89b1bc android/com.android.server.updates.IntentFirewallInstallReceiver
+        303e066 android/com.android.server.updates.ApnDbInstallReceiver
+        70c50d8 android/com.android.server.updates.EmergencyNumberDbInstallReceiver
+        eabad8e android/com.android.server.updates.CertPinInstallReceiver
+        bcf09c0 android/com.android.server.updates.LangIdInstallReceiver
+        324963e android/com.android.server.updates.SmartSelectionInstallReceiver
+
+  Non-Data Actions:
+      com.android.storagemanager.automatic.SHOW_NOTIFICATION:
+        cea51e5 com.android.storagemanager/.automatic.NotificationController
+      android.hardware.usb.action.USB_DEVICE_ATTACHED:
+        729bd com.android.mtp/.UsbIntentReceiver
+      com.ratta.supernote.note.action.INSTALL_PLUGIN:
+        f030502 com.ratta.supernote.note/.plugin.core.PluginReceiver
+      android.telephony.action.PRIMARY_SUBSCRIPTION_LIST_CHANGED:
+        aba4bb0 com.android.settings/.sim.SimSelectNotification
+      com.ratta.drawpath.testRelease:
+        cda4b21 com.ratta.drawpath/.BootReceiver
+      android.intent.action.BATTERY_OKAY:
+        ec21d1d com.inkwriter.fromteacher/androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy
+        c724782 com.ratta.supernote.knowledge/androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy
+      android.intent.action.ACTION_POWER_DISCONNECTED:
+        dea27c7 com.inkwriter.fromteacher/androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy
+        f86e064 com.ratta.supernote.knowledge/androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy
+      com.android.storagemanager.automatic.SHOW_SETTINGS:
+        cea51e5 com.android.storagemanager/.automatic.NotificationController
+      com.android.intent.action.DISMISS_KEYBOARD_SHORTCUTS:
+        8344527 com.android.systemui/.statusbar.KeyboardShortcutsReceiver
+      android.intent.action.UID_REMOVED:
+        6a68ad3 com.android.providers.downloads/.DownloadReceiver
+      android.settings.ENABLE_MMS_DATA_REQUEST:
+        aba4bb0 com.android.settings/.sim.SimSelectNotification
+      com.android.packageinstaller.ACTION_INSTALL_COMMIT:
+        7147089 com.android.packageinstaller/.InstallEventReceiver
+      android.hardware.usb.action.USB_DEVICE_DETACHED:
+        729bd com.android.mtp/.UsbIntentReceiver
+      android.bluetooth.device.action.CONNECTION_ACCESS_CANCEL:
+        c44e198 com.android.settings/.bluetooth.BluetoothPermissionRequest
+      android.os.storage.action.VOLUME_STATE_CHANGED:
+        60e79ba com.android.externalstorage/.MountReceiver
+      android.bluetooth.device.action.CONNECTION_ACCESS_REQUEST:
+        c44e198 com.android.settings/.bluetooth.BluetoothPermissionRequest
+      androidx.profileinstaller.action.SAVE_PROFILE:
+        7dad4a6 com.ratta.supernote.knowledge/androidx.profileinstaller.ProfileInstallReceiver
+        710c751 com.inkwriter.fromteacher/androidx.profileinstaller.ProfileInstallReceiver
+        eb1e667 com.ratta.supernote.email/androidx.profileinstaller.ProfileInstallReceiver
+      android.intent.action.DEVICE_STORAGE_LOW:
+        d577963 com.inkwriter.fromteacher/androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy
+        2039ed0 com.ratta.supernote.knowledge/androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy
+      android.net.conn.CONNECTIVITY_CHANGE:
+        48159ce com.ratta.supernote.knowledge/androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy
+        2686e19 com.inkwriter.fromteacher/androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy
+      android.telephony.action.CARRIER_CONFIG_CHANGED:
+        859bfe com.android.phone/.vvm.VvmSimStateTracker
+        d4a014 com.android.phone/.otasp.OtaspSimStateReceiver
+      com.android.storagemanager.automatic.DEBUG_SHOW_NOTIFICATION:
+        cea51e5 com.android.storagemanager/.automatic.NotificationController
+      com.android.systemui.action.DISMISS_MEDIA_OUTPUT_DIALOG:
+        393e97d com.android.systemui/.media.dialog.MediaOutputDialogReceiver
+      com.android.storagemanager.automatic.DISMISS:
+        cea51e5 com.android.storagemanager/.automatic.NotificationController
+      com.android.internal.intent.action.BUGREPORT_REQUESTED:
+        2bc83e5 com.android.shell/.BugreportRequestedReceiver
+      android.intent.action.DEVICE_STORAGE_OK:
+        d577963 com.inkwriter.fromteacher/androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy
+        2039ed0 com.ratta.supernote.knowledge/androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy
+      android.app.action.PROVISION_MANAGED_DEVICE_SILENTLY:
+        f31d8da com.android.managedprovisioning/.provisioning.SilentDeviceOwnerProvisioningReceiver
+      android.intent.action.DEVICE_CUSTOMIZATION_READY:
+        f61a284 android/com.android.server.WallpaperUpdateReceiver
+      android.app.action.MANAGED_USER_CREATED:
+        3a51e94 com.android.managedprovisioning/.manageduser.ManagedUserCreationListener
+      android.hardware.usb.action.USB_STATE:
+        981e703 com.android.mtp/.MtpReceiver
+      com.android.systemui.screenshot.SHOW_ERROR:
+        4259f2f com.android.systemui/.screenshot.ScreenshotServiceErrorReceiver
+      android.intent.action.USER_INITIALIZE:
+        a0806ac com.android.settings/.SettingsInitialize
+      android.hardware.input.action.QUERY_KEYBOARD_LAYOUTS:
+        92ab7ea com.android.inputdevices/.InputDeviceReceiver
+      android.intent.action.SIM_STATE_CHANGED:
+        859bfe com.android.phone/.vvm.VvmSimStateTracker
+      android.bluetooth.device.action.PAIRING_REQUEST:
+        6024b0a com.android.settings/.bluetooth.BluetoothPairingRequest
+      android.intent.action.MASTER_CLEAR:
+        93b2f16 android/com.android.server.MasterClearReceiver
+      com.android.storagemanager.automatic.ACTIVATE:
+        cea51e5 com.android.storagemanager/.automatic.NotificationController
+      android.provider.Contacts.PROFILE_CHANGED:
+        693162 com.android.settings/.users.ProfileUpdateReceiver
+      com.android.intent.action.SHOW_KEYBOARD_SHORTCUTS:
+        8344527 com.android.systemui/.statusbar.KeyboardShortcutsReceiver
+      android.intent.action.LOCALE_CHANGED:
+        13b1ef8 com.android.providers.media.module/com.android.providers.media.MediaReceiver
+      com.android.shell.action.DELETE_HEAP_DUMP:
+        b6ff16b com.android.shell/.HeapDumpReceiver
+      lenovo.wifi.bt.ACTION:
+        dd179aa com.htfyun.mmitest/.receiver.EMStartReceiver
+      androidx.profileinstaller.action.INSTALL_PROFILE:
+        7dad4a6 com.ratta.supernote.knowledge/androidx.profileinstaller.ProfileInstallReceiver
+        eb1e667 com.ratta.supernote.email/androidx.profileinstaller.ProfileInstallReceiver
+        710c751 com.inkwriter.fromteacher/androidx.profileinstaller.ProfileInstallReceiver
+      com.google.android.c2dm.intent.RECEIVE:
+        93b2f16 android/com.android.server.MasterClearReceiver
+      android.intent.action.BATTERY_LOW:
+        ec21d1d com.inkwriter.fromteacher/androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy
+        c724782 com.ratta.supernote.knowledge/androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy
+      android.intent.action.TIMEZONE_CHANGED:
+        d4bd7fc com.ratta.supernote.knowledge/androidx.work.impl.background.systemalarm.RescheduleReceiver
+        f424f3b com.ratta.supernote.task/.broadcast.TimeZoneBroadcast
+        be48bf com.inkwriter.fromteacher/androidx.work.impl.background.systemalarm.RescheduleReceiver
+        552a447 com.ratta.supernote.calendar/.broadcast.TimeZoneBroadcast
+      android.intent.action.TIME_SET:
+        d4bd7fc com.ratta.supernote.knowledge/androidx.work.impl.background.systemalarm.RescheduleReceiver
+        be48bf com.inkwriter.fromteacher/androidx.work.impl.background.systemalarm.RescheduleReceiver
+      androidx.profileinstaller.action.SKIP_FILE:
+        710c751 com.inkwriter.fromteacher/androidx.profileinstaller.ProfileInstallReceiver
+        eb1e667 com.ratta.supernote.email/androidx.profileinstaller.ProfileInstallReceiver
+        7dad4a6 com.ratta.supernote.knowledge/androidx.profileinstaller.ProfileInstallReceiver
+      android.bluetooth.intent.DISCOVERABLE_TIMEOUT:
+        c727f44 com.android.settings/com.android.settingslib.bluetooth.BluetoothDiscoverableTimeoutReceiver
+      com.android.internal.intent.action.HEAP_DUMP_FINISHED:
+        b6ff16b com.android.shell/.HeapDumpReceiver
+      android.service.controls.action.ADD_CONTROL:
+        3f6ff4b com.android.systemui/.controls.management.ControlsRequestReceiver
+      android.btopp.intent.action.WHITELIST_DEVICE:
+        300ec30 com.android.bluetooth/.opp.BluetoothOppHandoverReceiver
+      android.app.action.DATA_SHARING_RESTRICTION_CHANGED:
+        8a2a932 com.android.managedprovisioning/.task.CrossProfileIntentFiltersSetter$RestrictionChangedReceiver
+      android.intent.action.USER_FOREGROUND:
+        af72a9f com.android.traceur/.Receiver
+      androidx.profileinstaller.action.BENCHMARK_OPERATION:
+        eb1e667 com.ratta.supernote.email/androidx.profileinstaller.ProfileInstallReceiver
+        710c751 com.inkwriter.fromteacher/androidx.profileinstaller.ProfileInstallReceiver
+        7dad4a6 com.ratta.supernote.knowledge/androidx.profileinstaller.ProfileInstallReceiver
+      android.intent.action.PRE_BOOT_COMPLETED:
+        adad0eb com.android.documentsui/.PreBootReceiver
+        464a8a6 com.android.managedprovisioning/.ota.PreBootListener
+        a0806ac com.android.settings/.SettingsInitialize
+        f5316a com.android.providers.media.module/com.android.providers.media.MediaUpgradeReceiver
+      android.intent.action.BOOT_COMPLETED:
+        12d01ae com.android.settings/.fuelgauge.batterytip.AnomalyConfigReceiver
+        859bfe com.android.phone/.vvm.VvmSimStateTracker
+        d4bd7fc com.ratta.supernote.knowledge/androidx.work.impl.background.systemalarm.RescheduleReceiver
+        6a68ad3 com.android.providers.downloads/.DownloadReceiver
+        2697765 com.android.documentsui/.roots.BootReceiver
+        c8301e4 com.ratta.supernote.note/.receiver.BootReceiver
+        13b1ef8 com.android.providers.media.module/com.android.providers.media.MediaReceiver
+        cda4b21 com.ratta.drawpath/.BootReceiver
+        79e647f com.htfyun.mmitest/.BootCompletedReceiver
+        ea9fee9 com.android.permissioncontroller/.permission.service.LocationAccessCheck$SetupPeriodicBackgroundLocationAccessCheck
+        b6ff16b com.android.shell/.HeapDumpReceiver
+        ad02c61 com.ratta.supernote.calendar/.broadcast.AutoStartBroadcast
+        1da4cc7 com.supernote.document/.services.BootReceiver
+        8af041c com.engineer.corelogger/.BootBoardcastReceiver
+        ebc1ccb com.ratta.settings/.BootBroadcastReceiver
+        c5fce0f com.android.permissioncontroller/.permission.service.AutoRevokeOnBootReceiver
+        6bafc2d com.android.dynsystem/.BootCompletedReceiver
+        7a35c90 android/com.android.server.BootReceiver
+        981e703 com.android.mtp/.MtpReceiver
+        af72a9f com.android.traceur/.Receiver
+        9b52be8 com.android.managedprovisioning/.BootReminder
+        9174d4f com.android.storagemanager/.automatic.AutomaticStorageBroadcastReceiver
+        97a0511 com.htfyun.mmitest/com.goodix.gftest.utils.MemoryManagerSettingsReceiver
+        7d0ba53 com.android.packageinstaller/.TemporaryFileManager
+        8a5d8ce com.android.camera2/com.android.camera.DisableCameraReceiver
+        5001f6 com.ratta.supernote.knowledge/.service.BootReceiver
+        be48bf com.inkwriter.fromteacher/androidx.work.impl.background.systemalarm.RescheduleReceiver
+        79e647f com.htfyun.mmitest/.BootCompletedReceiver
+        4681935 com.ratta.supernote.task/.broadcast.AutoStartBroadcast
+      com.android.settings.action.LAUNCH_BLUETOOTH_PAIRING:
+        e7072dc com.android.settings/.media.BluetoothPairingReceiver
+      com.android.packageinstaller.ACTION_UNINSTALL_COMMIT:
+        fa2a8af com.android.packageinstaller/.UninstallEventReceiver
+      android.intent.action.ACTION_POWER_CONNECTED:
+        dea27c7 com.inkwriter.fromteacher/androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy
+        f86e064 com.ratta.supernote.knowledge/androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy
+      com.android.internal.provider.action.VOICEMAIL_SMS_RECEIVED:
+        865a980 com.android.phone/.vvm.VvmSmsReceiver
+      com.android.storagemanager.automatic.NO_THANKS:
+        cea51e5 com.android.storagemanager/.automatic.NotificationController
+      android.intent.action.PENDING_INCIDENT_REPORTS_CHANGED:
+        c39a221 com.android.permissioncontroller/.incident.ConfirmationReceiver
+      action.home.started:
+        79e647f com.htfyun.mmitest/.BootCompletedReceiver
+      android.net.sip.action.SIP_INCOMING_CALL:
+        805c6b2 com.android.phone/com.android.services.telephony.sip.SipIncomingCallReceiver
+      android.intent.action.FACTORY_RESET:
+        93b2f16 android/com.android.server.MasterClearReceiver
+      android.btopp.intent.action.OPEN_RECEIVED_FILES:
+        5b1bde2 com.android.bluetooth/.opp.BluetoothOppReceiver
+      com.android.systemui.action.LAUNCH_MEDIA_OUTPUT_DIALOG:
+        393e97d com.android.systemui/.media.dialog.MediaOutputDialogReceiver
+      androidx.work.diagnostics.REQUEST_DIAGNOSTICS:
+        7c77e8 com.ratta.supernote.knowledge/androidx.work.impl.diagnostics.DiagnosticsReceiver
+        f98b1db com.inkwriter.fromteacher/androidx.work.impl.diagnostics.DiagnosticsReceiver
+      com.android.systemui.action.CLEAR_TUNER:
+        d33ea41 com.android.systemui/.tuner.TunerService$ClearReceiver
+      android.app.action.STATSD_STARTED:
+        12d01ae com.android.settings/.fuelgauge.batterytip.AnomalyConfigReceiver
+      android.btopp.intent.action.STOP_HANDOVER_TRANSFER:
+        300ec30 com.android.bluetooth/.opp.BluetoothOppHandoverReceiver
+      androidx.work.impl.background.systemalarm.UpdateProxies:
+        88d2d5 com.inkwriter.fromteacher/androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver
+        d5d44da com.ratta.supernote.knowledge/androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver
+
+  MIME Typed Actions:
+      android.intent.action.UPDATE_PINS:
+        eabad8e android/com.android.server.updates.CertPinInstallReceiver
+      android.nfc.handover.intent.action.HANDOVER_SEND_MULTIPLE:
+        300ec30 com.android.bluetooth/.opp.BluetoothOppHandoverReceiver
+      android.intent.action.UPDATE_SMART_SELECTION:
+        324963e android/com.android.server.updates.SmartSelectionInstallReceiver
+      com.android.internal.intent.action.UPDATE_APN_DB:
+        303e066 android/com.android.server.updates.ApnDbInstallReceiver
+      android.intent.action.UPDATE_CT_LOGS:
+        c5d9cf2 android/com.android.server.updates.CertificateTransparencyLogInstallReceiver
+      android.os.action.UPDATE_EMERGENCY_NUMBER_DB:
+        70c50d8 android/com.android.server.updates.EmergencyNumberDbInstallReceiver
+      android.os.action.UPDATE_CARRIER_ID_DB:
+        bcfd84a android/com.android.server.updates.CarrierIdInstallReceiver
+      android.intent.action.UPDATE_SMS_SHORT_CODES:
+        39149a android/com.android.server.updates.SmsShortCodesInstallReceiver
+      android.intent.action.UPDATE_CONVERSATION_ACTIONS:
+        f7b01ec android/com.android.server.updates.ConversationActionsInstallReceiver
+      android.intent.action.UPDATE_INTENT_FIREWALL:
+        e89b1bc android/com.android.server.updates.IntentFirewallInstallReceiver
+      android.intent.action.UPDATE_NETWORK_WATCHLIST:
+        f1e2da8 android/com.android.server.updates.NetworkWatchlistInstallReceiver
+      android.intent.action.UPDATE_CARRIER_PROVISIONING_URLS:
+        1fc7c54 android/com.android.server.updates.CarrierProvisioningUrlsInstallReceiver
+      android.nfc.handover.intent.action.HANDOVER_SEND:
+        300ec30 com.android.bluetooth/.opp.BluetoothOppHandoverReceiver
+      android.intent.action.INTENT_FILTER_NEEDS_VERIFICATION:
+        1ed00a8 com.android.statementservice/.IntentFilterVerificationReceiver
+      android.intent.action.UPDATE_LANG_ID:
+        bcf09c0 android/com.android.server.updates.LangIdInstallReceiver
+      com.ratta.supernote.shutdown:
+        d7d24f1 com.ratta.supernote.launcher/.broadcastReceiver.ShutdownReceiver
+
+Service Resolver Table:
+  Non-Data Actions:
+      com.ratta.supernote.action.SOCKET:
+        6af23ea com.ratta.supernote.screencast/.socketio.SocketService
+      android.service.autofill.AutofillFieldClassificationService:
+        86811d0 android.ext.services/.autofill.AutofillFieldClassificationServiceImpl
+      android.printservice.recommendation.RecommendationService:
+        ddd24ed com.android.printservice.recommendation/.RecommendationServiceImpl
+      top.oply.opuslib.action.OPUSSERVICE:
+        4b66477 com.htfyun.mmitest/top.oply.opuslib.OpusService
+      android.se.omapi.ISecureElementService:
+        5b7300b com.android.se/.SecureElementService
+      com.ratta.supernote.filesync.service.FileMigrationService:
+        6eb3757 com.ratta.supernote.launcher/com.ratta.supernote.filesync.service.FileMigrationService
+      com.ratta.supernote.recognition.exportservice:
+        c605850 com.ratta.supernote.note/.service.RecognitionExportService
+      com.android.bips.render.PdfRenderService:
+        7551b9f com.android.bips/.render.PdfRenderService
+      android.bluetooth.IBluetoothHeadsetClient:
+        bc8038e com.android.bluetooth/.hfpclient.HeadsetClientService
+      android.bluetooth.IBluetoothHearingAid:
+        8e7d3a8 com.android.bluetooth/.hearingaid.HearingAidService
+      android.bluetooth.IBluetooth:
+        7c09b5c com.android.bluetooth/.btservice.AdapterService
+      android.printservice.PrintService:
+        77d8df9 com.android.bips/.BuiltInPrintService
+      android.bluetooth.IBluetoothA2dpSink:
+        58f938c com.android.bluetooth/.a2dpsink.A2dpSinkService
+      com.ratta.supernote.knowledge.KNOWLEDGE_DETAIL_SERVICE:
+        703f283 com.ratta.supernote.knowledge/.service.KnowledgeDetailService
+      android.service.simActivation.SimActivationService:
+        d3bddac com.android.phone/.otasp.OtaspActivationService
+      com.ratta.supernote.task.messenger:
+        30e13b1 com.ratta.supernote.task/com.blankj.utilcode.util.MessengerUtils$ServerService
+      com.htfyun.mmitest.messenger:
+        c68e14d com.htfyun.mmitest/com.blankj.utilcode.util.MessengerUtils$ServerService
+      android.service.quicksettings.action.QS_TILE:
+        5d10bf8 com.android.settings/.development.qstile.DevelopmentTiles$WirelessDebugging
+        944b712 com.android.settings/.development.qstile.DevelopmentTiles$GPUProfiling
+        2fc166a com.android.settings/.development.qstile.DevelopmentTiles$SensorsOff
+        9a44b0c com.android.settings/.development.qstile.DevelopmentTiles$WinscopeTrace
+        9964174 com.android.settings/.development.qstile.DevelopmentTiles$ShowLayout
+        9a79a31 com.android.traceur/.QsService
+        49000e0 com.android.settings/.development.qstile.DevelopmentTiles$ForceRTL
+        133325e com.android.settings/.development.qstile.DevelopmentTiles$AnimationSpeed
+      android.service.watchdog.ExplicitHealthCheckService:
+        6e284ce android.ext.services/.watchdog.ExplicitHealthCheckServiceImpl
+      android.service.notification.NotificationAssistantService:
+        286c282 android.ext.services/.notification.Assistant
+      android.btmap.intent.action.SHOW_MAPS_SETTINGS:
+        36a1148 com.android.bluetooth/.map.BluetoothMapService
+      android.bluetooth.IBluetoothMap:
+        36a1148 com.android.bluetooth/.map.BluetoothMapService
+      android.bluetooth.IBluetoothPan:
+        ab64290 com.android.bluetooth/.pan.PanService
+      android.bluetooth.IBluetoothSap:
+        6b2f9f4 com.android.bluetooth/.sap.SapService
+      android.telephony.data.DataService:
+        4f672b0 com.android.phone/com.android.internal.telephony.dataconnection.CellularDataService
+      android.bluetooth.IBluetoothPbapClient:
+        1c4ca9a com.android.bluetooth/.pbapclient.PbapClientService
+      android.service.resolver.ResolverRankerService:
+        67a2364 android.ext.services/.resolver.LRResolverRankerService
+      android.bluetooth.IBluetoothHeadset:
+        5ffc160 com.android.bluetooth/.hfp.HeadsetService
+      com.ratta.supernote.calendar.messenger:
+        c822d9d com.ratta.supernote.calendar/com.blankj.utilcode.util.MessengerUtils$ServerService
+      android.bluetooth.IBluetoothHidHost:
+        a02c824 com.android.bluetooth/.hid.HidHostService
+      android.intent.action.LOAD_DATA:
+        e3326a2 android/com.android.server.pm.PackageManagerShellCommandDataLoader
+      com.ratta.settings.messenger:
+        6cc03c1 com.ratta.settings/com.blankj.utilcode.util.MessengerUtils$ServerService
+      com.ratta.supernote.knowledge.FileMigrationService:
+        1435c39 com.ratta.supernote.knowledge/.worker.FileMigrationService
+      com.android.statementservice.aosp.service.CHECK_ACTION:
+        ac66b66 com.android.statementservice/.DirectStatementService
+      android.bluetooth.IBluetoothHidDevice:
+        a2dd542 com.android.bluetooth/.hid.HidDeviceService
+      com.ratta.supernote.launcher.messenger:
+        cae1f2d com.ratta.supernote.launcher/com.blankj.utilcode.util.MessengerUtils$ServerService
+      com.ratta.DrawService:
+        778c107 com.ratta.drawpath/.DrawService
+      android.telecom.ConnectionService:
+        96a3644 com.android.phone/com.android.services.telephony.TelephonyConnectionService
+        45f2898 com.android.phone/com.android.services.telephony.sip.SipConnectionService
+        6e4f7bc com.android.bluetooth/.hfpclient.connserv.HfpClientConnectionService
+      android.view.InputMethod:
+        a71cebb com.android.inputmethod.keyboard/.PinyinIME
+      android.bluetooth.IBluetoothAvrcpController:
+        63a33b6 com.android.bluetooth/.avrcpcontroller.AvrcpControllerService
+      android.os.image.action.NOTIFY_IF_IN_USE:
+        ba96f3 com.android.dynsystem/.DynamicSystemInstallationService
+      android.service.dreams.DreamService:
+        1160cc3 com.android.systemui/.DessertCaseDream
+      com.android.phone.TelephonyDebugService:
+        39b7a0a com.android.phone/.TelephonyDebugService
+      android.net.sip.action.START_SIP:
+        d7f2cd6 com.android.phone/com.android.services.telephony.sip.components.TelephonySipService
+      com.ratta.supernote.note.messenger:
+        f206f4e com.ratta.supernote.note/com.blankj.molihuan.utilcode.util.MessengerUtils$ServerService
+      android.bluetooth.IBluetoothA2dp:
+        2d626de com.android.bluetooth/.a2dp.A2dpService
+      android.bluetooth.IBluetoothGatt:
+        2096392 com.android.bluetooth/.gatt.GattService
+      android.bluetooth.IBluetoothPbap:
+        789273a com.android.bluetooth/.pbap.BluetoothPbapService
+      android.bluetooth.IBluetoothAvrcp:
+        c685c78 com.android.bluetooth/.avrcp.AvrcpTargetService
+      android.backup.TRANSPORT_HOST:
+        4c26820 com.android.localtransport/.LocalTransportService
+      android.security.IKeyChainService:
+        9bb3739 com.android.keychain/.KeyChainService
+      android.bluetooth.IBluetoothMapClient:
+        8527d06 com.android.bluetooth/.mapclient.MapClientService
+      android.net.ITetheringConnector:
+        58422ad com.android.networkstack.tethering/.TetheringService
+      android.app.role.RoleControllerService:
+        fd658ff com.android.permissioncontroller/.role.service.RoleControllerServiceImpl
+      android.net.INetworkStackConnector:
+        75e8f19 com.android.networkstack/com.android.server.NetworkStackService
+      android.app.usage.CacheQuotaService:
+        e82ccf6 android.ext.services/.storage.CacheQuotaServiceImpl
+      android.telephony.NetworkService:
+        4194062 com.android.phone/com.android.internal.telephony.CellularNetworkService
+      android.service.autofill.InlineSuggestionRenderService:
+        c261fda android.ext.services/.autofill.InlineSuggestionRenderServiceImpl
+      android.accounts.AccountAuthenticator:
+        94f666 com.android.bluetooth/.pbapclient.AuthenticationService
+      com.ratta.supernote.unlock.messenger:
+        e8d9887 com.ratta.supernote.unlock/com.blankj.utilcode.util.MessengerUtils$ServerService
+      android.service.storage.ExternalStorageService:
+        9ced510 com.android.providers.media.module/com.android.providers.media.fuse.ExternalStorageServiceImpl
+      android.service.textclassifier.TextClassifierService:
+        1047afc android.ext.services/com.android.textclassifier.DefaultTextClassifierService
+      com.android.bluetooth.map.USER_CONFIRM_TIMEOUT:
+        36a1148 com.android.bluetooth/.map.BluetoothMapService
+      com.android.location.service.FusedLocationProvider:
+        660bf0c com.android.location.fused/.FusedLocationService
+      android.media.browse.MediaBrowserService:
+        119d2ea com.android.bluetooth/.avrcpcontroller.BluetoothMediaBrowserService
+      android.permission.PermissionControllerService:
+        3a305a3 com.android.permissioncontroller/.permission.service.PermissionControllerServiceImpl
+      android.permissionpresenterservice.RuntimePermissionPresenterService:
+        a437459 com.android.permissioncontroller/.permission.service.RuntimePermissionPresenterServiceLegacyImpl
+      com.ratta.supernote.action.EMAIL_SHARE:
+        aa27580 com.ratta.supernote.email/.share.ShareService
+
+Provider Resolver Table:
+  Non-Data Actions:
+      android.content.action.SETTINGS_HOMEPAGE_DATA:
+        d979886 com.android.settings/.homepage.contextualcards.SettingsContextualCardProvider
+      com.android.settings.action.SUGGESTION_STATE_PROVIDER:
+        dffe0c8 com.android.settings/.dashboard.suggestions.SuggestionStateProvider
+      android.content.action.DOCUMENTS_PROVIDER:
+        14683c2 com.android.providers.media.module/com.android.providers.media.MediaDocumentsProvider
+        b9e7c8 com.android.externalstorage/.ExternalStorageProvider
+        1be430e com.android.providers.downloads/.DownloadStorageProvider
+        97e37b5 com.android.traceur/.StorageProvider
+        7b67961 com.android.shell/.BugreportStorageProvider
+        3ff24e1 com.android.documentsui/.archives.ArchivesProvider
+        1f9b0fe com.android.mtp/.MtpDocumentsProvider
+        21a7786 com.android.externalstorage/.TestDocumentsProvider
+      android.content.action.SEARCH_INDEXABLES_PROVIDER:
+        add1bb com.android.traceur/.SearchProvider
+        de97007 com.android.permissioncontroller/.permission.service.PermissionSearchIndexablesProvider
+        86d3f5d com.android.permissioncontroller/.role.service.RoleSearchIndexablesProvider
+        c4b8aba com.android.settings/.search.SettingsSearchIndexablesProvider
+
+Preferred Activities User 0:
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        f81f47d com.ratta.supernote.background/.MainActivity
+         mMatch=0x100000 mAlways=true
+          Selected from:
+            com.ratta.supernote.background/.MainActivity
+            com.android.settings/.FallbackHome
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.HOME"
+          Category: "android.intent.category.DEFAULT"
+
+App verification status:
+
+  No app verification established.
+
+App linkages for user 0:
+
+  No configured app linkages.
+
+
+Permissions:
+  Permission [android.permission.REAL_GET_TASKS] (ec5552b):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature|privileged
+    perm=Permission{43a8d88 android.permission.REAL_GET_TASKS}
+  Permission [android.permission.ACCESS_CACHE_FILESYSTEM] (33de321):
+    sourcePackage=android
+    uid=1000 gids=[2001] type=1 prot=signature|privileged
+    perm=Permission{913f346 android.permission.ACCESS_CACHE_FILESYSTEM}
+  Permission [android.permission.REMOTE_AUDIO_PLAYBACK] (fc21907):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{baefa34 android.permission.REMOTE_AUDIO_PLAYBACK}
+  Permission [android.permission.DOWNLOAD_WITHOUT_NOTIFICATION] (646d9f1):
+    sourcePackage=com.android.providers.downloads
+    uid=10063 gids=null type=0 prot=normal
+    perm=Permission{3f869d6 android.permission.DOWNLOAD_WITHOUT_NOTIFICATION}
+  Permission [android.permission.NFC_PREFERRED_PAYMENT_INFO] (1f4905d):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=normal
+    perm=Permission{e0bfdd2 android.permission.NFC_PREFERRED_PAYMENT_INFO}
+  Permission [android.permission.MANAGE_APPOPS] (4dd3ea3):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{5b85a0 android.permission.MANAGE_APPOPS}
+  Permission [android.permission.REGISTER_WINDOW_MANAGER_LISTENERS] (36ed559):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{708251e android.permission.REGISTER_WINDOW_MANAGER_LISTENERS}
+  Permission [android.permission.INTENT_FILTER_VERIFICATION_AGENT] (cfb21ff):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature|privileged
+    perm=Permission{5835bcc android.permission.INTENT_FILTER_VERIFICATION_AGENT}
+  Permission [android.permission.BIND_INCALL_SERVICE] (aae6e15):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature|privileged
+    perm=Permission{b0d752a android.permission.BIND_INCALL_SERVICE}
+  Permission [android.permission.PROVIDE_RESOLVER_RANKER_SERVICE] (6e9df1b):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature|privileged
+    perm=Permission{d7068b8 android.permission.PROVIDE_RESOLVER_RANKER_SERVICE}
+  Permission [android.permission.WRITE_SETTINGS] (f14d691):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature|appop|pre23|preinstalled
+    perm=Permission{a65b9f6 android.permission.WRITE_SETTINGS}
+  Permission [com.android.permission.INSTALL_EXISTING_PACKAGES] (63d51f7):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature|privileged
+    perm=Permission{31f5864 com.android.permission.INSTALL_EXISTING_PACKAGES}
+  Permission [android.permission.MANAGE_TEST_NETWORKS] (29f4acd):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{e2b7f82 android.permission.MANAGE_TEST_NETWORKS}
+  Permission [android.permission.READ_SMS] (9eb1693):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=dangerous
+    perm=Permission{2ab96d0 android.permission.READ_SMS}
+  Permission [android.permission.CONTROL_KEYGUARD] (fe2c6c9):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{49611ce android.permission.CONTROL_KEYGUARD}
+  Permission [android.permission.MANAGE_CAMERA] (a688ef):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{c7b4ffc android.permission.MANAGE_CAMERA}
+  Permission [android.permission.READ_WALLPAPER_INTERNAL] (bc80685):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature|privileged
+    perm=Permission{6057cda android.permission.READ_WALLPAPER_INTERNAL}
+  Permission [android.permission.MANAGE_CRATES] (6fcc50b):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{f2b6fe8 android.permission.MANAGE_CRATES}
+  Permission [android.permission.CONFIGURE_WIFI_DISPLAY] (7078601):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{ece8ca6 android.permission.CONFIGURE_WIFI_DISPLAY}
+  Permission [android.permission.CONFIGURE_DISPLAY_COLOR_MODE] (b30a6e7):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{43ba294 android.permission.CONFIGURE_DISPLAY_COLOR_MODE}
+  Permission [android.permission.SET_INPUT_CALIBRATION] (b65813d):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{9c6cd32 android.permission.SET_INPUT_CALIBRATION}
+  Permission [android.permission.RECOVERY] (2d6ca83):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature|privileged
+    perm=Permission{b7a5400 android.permission.RECOVERY}
+  Permission [android.permission.CONTROL_DISPLAY_COLOR_TRANSFORMS] (adf439):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature|privileged
+    perm=Permission{7908a7e android.permission.CONTROL_DISPLAY_COLOR_TRANSFORMS}
+  Permission [android.permission.TEMPORARY_ENABLE_ACCESSIBILITY] (e318bdf):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{130b02c android.permission.TEMPORARY_ENABLE_ACCESSIBILITY}
+  Permission [android.permission.SET_PROCESS_LIMIT] (5709af5):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature|privileged|development
+    perm=Permission{ea6d08a android.permission.SET_PROCESS_LIMIT}
+  Permission [android.permission.READ_LOWPAN_CREDENTIAL] (54d06fb):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature|privileged
+    perm=Permission{b0ea318 android.permission.READ_LOWPAN_CREDENTIAL}
+  Permission [android.permission.FRAME_STATS] (77cf171):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{296b56 android.permission.FRAME_STATS}
+  Permission [android.permission.GRANT_PROFILE_OWNER_DEVICE_IDS_ACCESS] (adb17d7):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{7d6d8c4 android.permission.GRANT_PROFILE_OWNER_DEVICE_IDS_ACCESS}
+  Permission [android.permission.READ_CALENDAR] (81e33ad):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=dangerous
+    perm=Permission{d68e6e2 android.permission.READ_CALENDAR}
+  Permission [android.permission.BRICK] (cf5a73):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{dcabd30 android.permission.BRICK}
+  Permission [android.permission.READ_CALL_LOG] (8175da9):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=dangerous
+    perm=Permission{a328f2e android.permission.READ_CALL_LOG}
+  Permission [android.permission.BIND_ATTENTION_SERVICE] (abb2acf):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{3d67c5c android.permission.BIND_ATTENTION_SERVICE}
+  Permission [android.permission.BIND_PRINT_RECOMMENDATION_SERVICE] (75f2b65):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{7dc703a android.permission.BIND_PRINT_RECOMMENDATION_SERVICE}
+  Permission [android.permission.ACCESS_FINE_LOCATION] (9e9a4eb):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=dangerous|instant
+    perm=Permission{17d0248 android.permission.ACCESS_FINE_LOCATION}
+  Permission [android.permission.RESTART_PACKAGES] (49c18e1):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=normal
+    perm=Permission{5115606 android.permission.RESTART_PACKAGES}
+  Permission [android.permission.STORAGE_INTERNAL] (f3ba4c7):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{183faf4 android.permission.STORAGE_INTERNAL}
+  Permission [android.permission.USE_CREDENTIALS] (860621d):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=normal
+    perm=Permission{e5ccc92 android.permission.USE_CREDENTIALS}
+    flags=0x40000002
+  Permission [android.permission.TABLET_MODE] (ec3c663):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{35fd260 android.permission.TABLET_MODE}
+  Permission [android.permission.NOTIFICATION_DURING_SETUP] (8260319):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature|privileged
+    perm=Permission{b771fde android.permission.NOTIFICATION_DURING_SETUP}
+  Permission [android.permission.NETWORK_STATS_PROVIDER] (12265bf):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{75fb48c android.permission.NETWORK_STATS_PROVIDER}
+  Permission [android.permission.BIND_KEYGUARD_APPWIDGET] (d0ab7d5):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature|privileged
+    perm=Permission{5515bea android.permission.BIND_KEYGUARD_APPWIDGET}
+  Permission [android.permission.NETWORK_BYPASS_PRIVATE_DNS] (ea19edb):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{1998d78 android.permission.NETWORK_BYPASS_PRIVATE_DNS}
+  Permission [android.permission.MANAGE_FACTORY_RESET_PROTECTION] (a4bfc51):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature|privileged
+    perm=Permission{e14cb6 android.permission.MANAGE_FACTORY_RESET_PROTECTION}
+  Permission [android.permission.READ_SYSTEM_UPDATE_INFO] (114db7):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{f960924 android.permission.READ_SYSTEM_UPDATE_INFO}
+  Permission [android.permission.BIND_DEVICE_ADMIN] (f830c8d):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{aad7e42 android.permission.BIND_DEVICE_ADMIN}
+  Permission [android.permission.MODIFY_AUDIO_SETTINGS] (1630e53):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=normal
+    perm=Permission{cbc9390 android.permission.MODIFY_AUDIO_SETTINGS}
+  Permission [android.permission.MANAGE_EXTERNAL_STORAGE] (2a0e489):
+    sourcePackage=android
+    uid=1000 gids=[1077] type=1 prot=signature|appop|preinstalled
+    perm=Permission{f193c8e android.permission.MANAGE_EXTERNAL_STORAGE}
+  Permission [android.permission.ACCESS_CHECKIN_PROPERTIES] (2063caf):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature|privileged
+    perm=Permission{17f58bc android.permission.ACCESS_CHECKIN_PROPERTIES}
+  Permission [android.permission.KILL_UID] (daa4045):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature|installer
+    perm=Permission{b70939a android.permission.KILL_UID}
+  Permission [com.ratta.supernote.calendar.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION] (f03f4cb):
+    sourcePackage=com.ratta.supernote.calendar
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{94744a8 com.ratta.supernote.calendar.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION}
+  Permission [android.permission.ENTER_CAR_MODE_PRIORITIZED] (c339bc1):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature|privileged
+    perm=Permission{3b44f66 android.permission.ENTER_CAR_MODE_PRIORITIZED}
+  Permission [android.permission.SIGNAL_PERSISTENT_PROCESSES] (2db12a7):
+    sourcePackage=android
+    uid=1000 gids=null type=0 prot=signature|privileged|development
+    perm=Permission{b200354 android.permission.SIGNAL_PERSISTENT_PROCESSES}
+  Permission [android.permission.BIND_PRINT_SERVICE] (49d32fd):
+    sour
+
+[TRUNCATED - Full dump available in dumpsys_all.txt]

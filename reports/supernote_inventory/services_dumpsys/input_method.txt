@@ -1,0 +1,426 @@
+Service: input_method
+==================================================
+
+Current Input Method Manager state:
+  Input Methods: mMethodMapUpdateCount=2
+  InputMethod #0:
+    mId=com.android.inputmethod.keyboard/.PinyinIME mSettingsActivityName=com.android.inputmethod.pinyin.SettingsActivity mIsVrOnly=false mSupportsSwitchingToNextInputMethod=false mInlineSuggestionsEnabled=false
+    mIsDefaultResId=0x7f040002
+    Service:
+      priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+      ServiceInfo:
+        name=com.android.inputmethod.keyboard.PinyinIME
+        packageName=com.android.inputmethod.keyboard
+        labelRes=0x7f0e0044 nonLocalizedLabel=null icon=0x0 banner=0x0
+        enabled=true exported=true directBootAware=false
+        permission=android.permission.BIND_INPUT_METHOD
+        flags=0x0
+        ApplicationInfo:
+          name=com.android.inputmethod.keyboard.KeyboardApplication
+          packageName=com.android.inputmethod.keyboard
+          labelRes=0x7f0e0044 nonLocalizedLabel=null icon=0x7f07004f banner=0x0
+          className=com.android.inputmethod.keyboard.KeyboardApplication
+          processName=com.android.inputmethod.keyboard
+          taskAffinity=com.android.inputmethod.keyboard
+          uid=1000 flags=0x2088be45 privateFlags=0x8c301000 theme=0x103006e
+          requiresSmallestWidthDp=0 compatibleWidthLimitDp=0 largestWidthLimitDp=0
+          sourceDir=/system_ext/app/keyboard/keyboard.apk
+          seinfo=platform:privapp:targetSdkVersion=27
+          seinfoUser=:complete
+          dataDir=/data/user/0/com.android.inputmethod.keyboard
+          deviceProtectedDataDir=/data/user_de/0/com.android.inputmethod.keyboard
+          credentialProtectedDataDir=/data/user/0/com.android.inputmethod.keyboard
+          enabled=true minSdkVersion=27 targetSdkVersion=33 versionCode=100260 targetSandboxVersion=1
+          supportsRtl=false
+          fullBackupContent=true
+          crossProfile=false
+          HiddenApiEnforcementPolicy=0
+          usesNonSdkApi=false
+          allowsPlaybackCapture=true
+  Clients:
+  Client ClientState{2725d9 uid=1000 pid=1371 displayId=0}:
+    client=com.android.internal.view.IInputMethodClient$Stub$Proxy@8b1cc79
+    inputContext=com.android.internal.view.IInputContext$Stub$Proxy@e971dbe
+    sessionRequested=false
+    curSession=SessionState{uid 1000 pid 1371 method 5bbe1f session 5f7956c channel ClientState{2725d9 uid=1000 pid=1371 displayId=0} (server)}
+  Client ClientState{d6db4e3 uid=1000 pid=1990 displayId=0}:
+    client=com.android.internal.view.IInputMethodClient$Stub$Proxy@779b735
+    inputContext=com.android.internal.view.IInputContext$Stub$Proxy@ca357ca
+    sessionRequested=false
+    curSession=SessionState{uid 1000 pid 1990 method 5bbe1f session 6881d3b channel ClientState{d6db4e3 uid=1000 pid=1990 displayId=0} (server)}
+  Client ClientState{18e43e6 uid=10092 pid=6287 displayId=0}:
+    client=com.android.internal.view.IInputMethodClient$Stub$Proxy@77e9c58
+    inputContext=com.android.internal.view.IInputContext$Stub$Proxy@89b91b1
+    sessionRequested=false
+    curSession=SessionState{uid 10092 pid 6287 method 5bbe1f session 872696 channel ClientState{18e43e6 uid=10092 pid=6287 displayId=0} (server)}
+  Client ClientState{5515217 uid=1000 pid=1553 displayId=0}:
+    client=com.android.internal.view.IInputMethodClient$Stub$Proxy@f6d2604
+    inputContext=com.android.internal.view.IInputContext$Stub$Proxy@e2697ed
+    sessionRequested=false
+    curSession=null
+  Client ClientState{7071622 uid=10086 pid=707 displayId=0}:
+    client=com.android.internal.view.IInputMethodClient$Stub$Proxy@70ef8b3
+    inputContext=com.android.internal.view.IInputContext$Stub$Proxy@e989e70
+    sessionRequested=false
+    curSession=null
+  Client ClientState{93ef50d uid=1000 pid=1396 displayId=0}:
+    client=com.android.internal.view.IInputMethodClient$Stub$Proxy@1e1c5e9
+    inputContext=com.android.internal.view.IInputContext$Stub$Proxy@2a4726e
+    sessionRequested=false
+    curSession=SessionState{uid 1000 pid 1396 method 5bbe1f session 9f66d0f channel ClientState{93ef50d uid=1000 pid=1396 displayId=0} (server)}
+  Client ClientState{bc9a2fb uid=1000 pid=5352 displayId=0}:
+    client=com.android.internal.view.IInputMethodClient$Stub$Proxy@bc1319c
+    inputContext=com.android.internal.view.IInputContext$Stub$Proxy@907d7a5
+    sessionRequested=false
+    curSession=SessionState{uid 1000 pid 5352 method 5bbe1f session aa9477a channel ClientState{bc9a2fb uid=1000 pid=5352 displayId=0} (server)}
+  Client ClientState{69a4a4e uid=1000 pid=1284 displayId=0}:
+    client=com.android.internal.view.IInputMethodClient$Stub$Proxy@36cb2b
+    inputContext=com.android.internal.view.IInputContext$Stub$Proxy@77dcb88
+    sessionRequested=false
+    curSession=SessionState{uid 1000 pid 1284 method 5bbe1f session 7c34921 channel ClientState{69a4a4e uid=1000 pid=1284 displayId=0} (server)}
+  Client ClientState{b9af87f uid=1000 pid=2118 displayId=0}:
+    client=com.android.internal.view.IInputMethodClient$Stub$Proxy@ef46146
+    inputContext=com.android.internal.view.IInputContext$Stub$Proxy@5d4ef07
+    sessionRequested=false
+    curSession=SessionState{uid 1000 pid 2118 method 5bbe1f session 2e81834 channel ClientState{b9af87f uid=1000 pid=2118 displayId=0} (server)}
+  Client ClientState{308dd08 uid=1000 pid=2482 displayId=0}:
+    client=com.android.internal.view.IInputMethodClient$Stub$Proxy@6a565d
+    inputContext=com.android.internal.view.IInputContext$Stub$Proxy@c854bd2
+    sessionRequested=false
+    curSession=SessionState{uid 1000 pid 2482 method 5bbe1f session 84774a3 channel ClientState{308dd08 uid=1000 pid=2482 displayId=0} (server)}
+  mCurMethodId=com.android.inputmethod.keyboard/.PinyinIME
+  mCurClient=ClientState{18e43e6 uid=10092 pid=6287 displayId=0} mCurSeq=477
+  mCurPerceptible=true
+  mCurFocusedWindow=android.os.BinderProxy@eb2c429 softInputMode=STATE_UNSPECIFIED|ADJUST_PAN|IS_FORWARD_NAVIGATION client=ClientState{18e43e6 uid=10092 pid=6287 displayId=0}
+  mCurId=com.android.inputmethod.keyboard/.PinyinIME mHaveConnection=true mBoundToMethod=true mVisibleBound=false
+  mCurToken=android.os.Binder@4ad0fd5
+  mCurTokenDisplayId=0
+  mCurHostInputToken=null
+  mCurIntent=Intent { act=android.view.InputMethod cmp=com.android.inputmethod.keyboard/.PinyinIME (has extras) }
+  mCurMethod=com.android.internal.view.IInputMethod$Stub$Proxy@5bbe1f
+  mEnabledSession=SessionState{uid 10092 pid 6287 method 5bbe1f session 872696 channel ClientState{18e43e6 uid=10092 pid=6287 displayId=0} (server)}
+  mShowRequested=false mShowExplicitlyRequested=false mShowForced=false mInputShown=false
+  mInFullscreenMode=false
+  mSystemReady=true mInteractive=true
+  mSettingsObserver=SettingsObserver{mUserId=0 mRegistered=true mLastEnabled=com.android.inputmethod.keyboard/.PinyinIME}
+  mSwitchingController:
+    mSwitchingAwareRotationList:
+    mSwitchingUnawareRotationList:
+      rank=0 item=ImeSubtypeListItem{mImeName=Supernote Keyboard mSubtypeName=null mSubtypeId=-1 mIsSystemLocale=false mIsSystemLanguage=false}
+  mSettings:
+    mCurrentUserId=0
+    mCurrentProfileIds=[0]
+    mCopyOnWrite=false
+    mEnabledInputMethodsStrCache=com.android.inputmethod.keyboard/.PinyinIME
+  mStartInputHistory:
+   StartInput #461:
+    time=2025-09-21 09:28:34.171 (timestamp=70703418) reason=DEACTIVATED_BY_IMMS restarting=false
+    imeToken=android.os.Binder@4ad0fd5 [com.android.inputmethod.keyboard/.PinyinIME] imeUserId=0 imeDisplayId=0
+    targetWin=android.os.BinderProxy@eb2c429 [com.inkwriter.fromteacher] targetUserId=0 targetDisplayId=0 clientBindSeq=462
+    softInputMode=STATE_UNSPECIFIED|ADJUST_PAN
+    inputType=0x0 imeOptions=0x0 fieldId=0xffffffff fieldName=null actionId=0 actionLabel=null
+   StartInput #462:
+    time=2025-09-21 09:39:19.720 (timestamp=71348966) reason=WINDOW_FOCUS_GAIN restarting=false
+    imeToken=android.os.Binder@4ad0fd5 [com.android.inputmethod.keyboard/.PinyinIME] imeUserId=0 imeDisplayId=0
+    targetWin=android.os.BinderProxy@eb2c429 [com.inkwriter.fromteacher] targetUserId=0 targetDisplayId=0 clientBindSeq=463
+    softInputMode=STATE_UNSPECIFIED|ADJUST_PAN|IS_FORWARD_NAVIGATION
+    inputType=0x0 imeOptions=0x0 fieldId=0xffffffff fieldName=null actionId=0 actionLabel=null
+   StartInput #463:
+    time=2025-09-21 09:44:33.814 (timestamp=71663061) reason=DEACTIVATED_BY_IMMS restarting=false
+    imeToken=android.os.Binder@4ad0fd5 [com.android.inputmethod.keyboard/.PinyinIME] imeUserId=0 imeDisplayId=0
+    targetWin=android.os.BinderProxy@eb2c429 [com.inkwriter.fromteacher] targetUserId=0 targetDisplayId=0 clientBindSeq=464
+    softInputMode=STATE_UNSPECIFIED|ADJUST_PAN
+    inputType=0x0 imeOptions=0x0 fieldId=0xffffffff fieldName=null actionId=0 actionLabel=null
+   StartInput #464:
+    time=2025-09-21 09:56:39.836 (timestamp=72389083) reason=WINDOW_FOCUS_GAIN restarting=false
+    imeToken=android.os.Binder@4ad0fd5 [com.android.inputmethod.keyboard/.PinyinIME] imeUserId=0 imeDisplayId=0
+    targetWin=android.os.BinderProxy@eb2c429 [com.inkwriter.fromteacher] targetUserId=0 targetDisplayId=0 clientBindSeq=465
+    softInputMode=STATE_UNSPECIFIED|ADJUST_PAN|IS_FORWARD_NAVIGATION
+    inputType=0x0 imeOptions=0x0 fieldId=0xffffffff fieldName=null actionId=0 actionLabel=null
+   StartInput #465:
+    time=2025-09-21 10:01:53.807 (timestamp=72703053) reason=DEACTIVATED_BY_IMMS restarting=false
+    imeToken=android.os.Binder@4ad0fd5 [com.android.inputmethod.keyboard/.PinyinIME] imeUserId=0 imeDisplayId=0
+    targetWin=android.os.BinderProxy@eb2c429 [com.inkwriter.fromteacher] targetUserId=0 targetDisplayId=0 clientBindSeq=466
+    softInputMode=STATE_UNSPECIFIED|ADJUST_PAN
+    inputType=0x0 imeOptions=0x0 fieldId=0xffffffff fieldName=null actionId=0 actionLabel=null
+   StartInput #466:
+    time=2025-09-21 10:14:00.816 (timestamp=73430063) reason=WINDOW_FOCUS_GAIN restarting=false
+    imeToken=android.os.Binder@4ad0fd5 [com.android.inputmethod.keyboard/.PinyinIME] imeUserId=0 imeDisplayId=0
+    targetWin=android.os.BinderProxy@eb2c429 [com.inkwriter.fromteacher] targetUserId=0 targetDisplayId=0 clientBindSeq=467
+    softInputMode=STATE_UNSPECIFIED|ADJUST_PAN|IS_FORWARD_NAVIGATION
+    inputType=0x0 imeOptions=0x0 fieldId=0xffffffff fieldName=null actionId=0 actionLabel=null
+   StartInput #467:
+    time=2025-09-21 10:19:14.797 (timestamp=73744043) reason=DEACTIVATED_BY_IMMS restarting=false
+    imeToken=android.os.Binder@4ad0fd5 [com.android.inputmethod.keyboard/.PinyinIME] imeUserId=0 imeDisplayId=0
+    targetWin=android.os.BinderProxy@eb2c429 [com.inkwriter.fromteacher] targetUserId=0 targetDisplayId=0 clientBindSeq=468
+    softInputMode=STATE_UNSPECIFIED|ADJUST_PAN
+    inputType=0x0 imeOptions=0x0 fieldId=0xffffffff fieldName=null actionId=0 actionLabel=null
+   StartInput #468:
+    time=2025-09-21 10:24:13.826 (timestamp=74043072) reason=WINDOW_FOCUS_GAIN restarting=false
+    imeToken=android.os.Binder@4ad0fd5 [com.android.inputmethod.keyboard/.PinyinIME] imeUserId=0 imeDisplayId=0
+    targetWin=android.os.BinderProxy@eb2c429 [com.inkwriter.fromteacher] targetUserId=0 targetDisplayId=0 clientBindSeq=469
+    softInputMode=STATE_UNSPECIFIED|ADJUST_PAN|IS_FORWARD_NAVIGATION
+    inputType=0x0 imeOptions=0x0 fieldId=0xffffffff fieldName=null actionId=0 actionLabel=null
+   StartInput #469:
+    time=2025-09-21 10:29:33.631 (timestamp=74362877) reason=DEACTIVATED_BY_IMMS restarting=false
+    imeToken=android.os.Binder@4ad0fd5 [com.android.inputmethod.keyboard/.PinyinIME] imeUserId=0 imeDisplayId=0
+    targetWin=android.os.BinderProxy@eb2c429 [com.inkwriter.fromteacher] targetUserId=0 targetDisplayId=0 clientBindSeq=470
+    softInputMode=STATE_UNSPECIFIED|ADJUST_PAN
+    inputType=0x0 imeOptions=0x0 fieldId=0xffffffff fieldName=null actionId=0 actionLabel=null
+   StartInput #470:
+    time=2025-09-21 10:40:10.858 (timestamp=75000104) reason=WINDOW_FOCUS_GAIN restarting=false
+    imeToken=android.os.Binder@4ad0fd5 [com.android.inputmethod.keyboard/.PinyinIME] imeUserId=0 imeDisplayId=0
+    targetWin=android.os.BinderProxy@eb2c429 [com.inkwriter.fromteacher] targetUserId=0 targetDisplayId=0 clientBindSeq=471
+    softInputMode=STATE_UNSPECIFIED|ADJUST_PAN|IS_FORWARD_NAVIGATION
+    inputType=0x0 imeOptions=0x0 fieldId=0xffffffff fieldName=null actionId=0 actionLabel=null
+   StartInput #471:
+    time=2025-09-21 10:45:24.769 (timestamp=75314016) reason=DEACTIVATED_BY_IMMS restarting=false
+    imeToken=android.os.Binder@4ad0fd5 [com.android.inputmethod.keyboard/.PinyinIME] imeUserId=0 imeDisplayId=0
+    targetWin=android.os.BinderProxy@eb2c429 [com.inkwriter.fromteacher] targetUserId=0 targetDisplayId=0 clientBindSeq=472
+    softInputMode=STATE_UNSPECIFIED|ADJUST_PAN
+    inputType=0x0 imeOptions=0x0 fieldId=0xffffffff fieldName=null actionId=0 actionLabel=null
+   StartInput #472:
+    time=2025-09-21 10:57:17.850 (timestamp=76027097) reason=WINDOW_FOCUS_GAIN restarting=false
+    imeToken=android.os.Binder@4ad0fd5 [com.android.inputmethod.keyboard/.PinyinIME] imeUserId=0 imeDisplayId=0
+    targetWin=android.os.BinderProxy@eb2c429 [com.inkwriter.fromteacher] targetUserId=0 targetDisplayId=0 clientBindSeq=473
+    softInputMode=STATE_UNSPECIFIED|ADJUST_PAN|IS_FORWARD_NAVIGATION
+    inputType=0x0 imeOptions=0x0 fieldId=0xffffffff fieldName=null actionId=0 actionLabel=null
+   StartInput #473:
+    time=2025-09-21 11:02:31.772 (timestamp=76341018) reason=DEACTIVATED_BY_IMMS restarting=false
+    imeToken=android.os.Binder@4ad0fd5 [com.android.inputmethod.keyboard/.PinyinIME] imeUserId=0 imeDisplayId=0
+    targetWin=android.os.BinderProxy@eb2c429 [com.inkwriter.fromteacher] targetUserId=0 targetDisplayId=0 clientBindSeq=474
+    softInputMode=STATE_UNSPECIFIED|ADJUST_PAN
+    inputType=0x0 imeOptions=0x0 fieldId=0xffffffff fieldName=null actionId=0 actionLabel=null
+   StartInput #474:
+    time=2025-09-21 11:08:45.809 (timestamp=76715055) reason=WINDOW_FOCUS_GAIN restarting=false
+    imeToken=android.os.Binder@4ad0fd5 [com.android.inputmethod.keyboard/.PinyinIME] imeUserId=0 imeDisplayId=0
+    targetWin=android.os.BinderProxy@eb2c429 [com.inkwriter.fromteacher] targetUserId=0 targetDisplayId=0 clientBindSeq=475
+    softInputMode=STATE_UNSPECIFIED|ADJUST_PAN|IS_FORWARD_NAVIGATION
+    inputType=0x0 imeOptions=0x0 fieldId=0xffffffff fieldName=null actionId=0 actionLabel=null
+   StartInput #475:
+    time=2025-09-21 11:14:30.261 (timestamp=77059508) reason=DEACTIVATED_BY_IMMS restarting=false
+    imeToken=android.os.Binder@4ad0fd5 [com.android.inputmethod.keyboard/.PinyinIME] imeUserId=0 imeDisplayId=0
+    targetWin=android.os.BinderProxy@eb2c429 [com.inkwriter.fromteacher] targetUserId=0 targetDisplayId=0 clientBindSeq=476
+    softInputMode=STATE_UNSPECIFIED|ADJUST_PAN
+    inputType=0x0 imeOptions=0x0 fieldId=0xffffffff fieldName=null actionId=0 actionLabel=null
+   StartInput #476:
+    time=2025-09-21 13:27:16.680 (timestamp=85025926) reason=WINDOW_FOCUS_GAIN restarting=false
+    imeToken=android.os.Binder@4ad0fd5 [com.android.inputmethod.keyboard/.PinyinIME] imeUserId=0 imeDisplayId=0
+    targetWin=android.os.BinderProxy@eb2c429 [com.inkwriter.fromteacher] targetUserId=0 targetDisplayId=0 clientBindSeq=477
+    softInputMode=STATE_UNSPECIFIED|ADJUST_PAN|IS_FORWARD_NAVIGATION
+    inputType=0x0 imeOptions=0x0 fieldId=0xffffffff fieldName=null actionId=0 actionLabel=null
+  mSoftInputShowHideHistory:
+   SoftInputShowHideHistory #77:
+    time=2025-09-19 13:59:14.388 (timestamp=6219129)
+    reason=ATTACH_NEW_INPUT inFullscreenMode=false
+    requestClient=ClientState{d6db4e3 uid=1000 pid=1990 displayId=0}
+    focusedWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    requestWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeControlTargetName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeTargetNameFromWm=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    editorInfo:  inputType=16385 privateImeOptions=null fieldId (viewId)=-1
+    focusedWindowSoftInputMode=STATE_UNSPECIFIED|ADJUST_RESIZE
+   SoftInputShowHideHistory #78:
+    time=2025-09-19 13:59:32.114 (timestamp=6236854)
+    reason=HIDE_SOFT_INPUT inFullscreenMode=false
+    requestClient=ClientState{d6db4e3 uid=1000 pid=1990 displayId=0}
+    focusedWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    requestWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeControlTargetName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeTargetNameFromWm=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    editorInfo:  inputType=16385 privateImeOptions=null fieldId (viewId)=-1
+    focusedWindowSoftInputMode=STATE_UNSPECIFIED|ADJUST_RESIZE
+   SoftInputShowHideHistory #79:
+    time=2025-09-19 14:00:52.862 (timestamp=6317603)
+    reason=SHOW_MY_SOFT_INPUT inFullscreenMode=false
+    requestClient=ClientState{d6db4e3 uid=1000 pid=1990 displayId=0}
+    focusedWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    requestWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeControlTargetName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeTargetNameFromWm=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    editorInfo:  inputType=16385 privateImeOptions=null fieldId (viewId)=-1
+    focusedWindowSoftInputMode=STATE_UNSPECIFIED|ADJUST_RESIZE
+   SoftInputShowHideHistory #80:
+    time=2025-09-19 14:00:55.232 (timestamp=6319972)
+    reason=ATTACH_NEW_INPUT inFullscreenMode=false
+    requestClient=ClientState{d6db4e3 uid=1000 pid=1990 displayId=0}
+    focusedWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    requestWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeControlTargetName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeTargetNameFromWm=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    editorInfo:  inputType=16385 privateImeOptions=null fieldId (viewId)=-1
+    focusedWindowSoftInputMode=STATE_UNSPECIFIED|ADJUST_RESIZE
+   SoftInputShowHideHistory #81:
+    time=2025-09-19 14:00:55.420 (timestamp=6320161)
+    reason=ATTACH_NEW_INPUT inFullscreenMode=false
+    requestClient=ClientState{d6db4e3 uid=1000 pid=1990 displayId=0}
+    focusedWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    requestWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeControlTargetName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeTargetNameFromWm=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    editorInfo:  inputType=16385 privateImeOptions=null fieldId (viewId)=-1
+    focusedWindowSoftInputMode=STATE_UNSPECIFIED|ADJUST_RESIZE
+   SoftInputShowHideHistory #82:
+    time=2025-09-19 14:00:55.423 (timestamp=6320163)
+    reason=HIDE_SOFT_INPUT inFullscreenMode=false
+    requestClient=ClientState{d6db4e3 uid=1000 pid=1990 displayId=0}
+    focusedWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    requestWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeControlTargetName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeTargetNameFromWm=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    editorInfo:  inputType=16385 privateImeOptions=null fieldId (viewId)=-1
+    focusedWindowSoftInputMode=STATE_UNSPECIFIED|ADJUST_RESIZE
+   SoftInputShowHideHistory #83:
+    time=2025-09-19 14:09:31.749 (timestamp=6726978)
+    reason=SHOW_MY_SOFT_INPUT inFullscreenMode=false
+    requestClient=ClientState{d6db4e3 uid=1000 pid=1990 displayId=0}
+    focusedWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    requestWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeControlTargetName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeTargetNameFromWm=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    editorInfo:  inputType=16385 privateImeOptions=null fieldId (viewId)=-1
+    focusedWindowSoftInputMode=STATE_UNSPECIFIED|ADJUST_RESIZE
+   SoftInputShowHideHistory #84:
+    time=2025-09-19 14:09:40.100 (timestamp=6735328)
+    reason=ATTACH_NEW_INPUT inFullscreenMode=false
+    requestClient=ClientState{d6db4e3 uid=1000 pid=1990 displayId=0}
+    focusedWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    requestWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeControlTargetName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeTargetNameFromWm=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    editorInfo:  inputType=16385 privateImeOptions=null fieldId (viewId)=-1
+    focusedWindowSoftInputMode=STATE_UNSPECIFIED|ADJUST_RESIZE
+   SoftInputShowHideHistory #85:
+    time=2025-09-19 14:09:48.814 (timestamp=6744042)
+    reason=ATTACH_NEW_INPUT inFullscreenMode=false
+    requestClient=ClientState{d6db4e3 uid=1000 pid=1990 displayId=0}
+    focusedWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    requestWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeControlTargetName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeTargetNameFromWm=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    editorInfo:  inputType=16385 privateImeOptions=null fieldId (viewId)=-1
+    focusedWindowSoftInputMode=STATE_UNSPECIFIED|ADJUST_RESIZE
+   SoftInputShowHideHistory #86:
+    time=2025-09-19 14:09:59.392 (timestamp=6754621)
+    reason=ATTACH_NEW_INPUT inFullscreenMode=false
+    requestClient=ClientState{d6db4e3 uid=1000 pid=1990 displayId=0}
+    focusedWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    requestWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeControlTargetName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeTargetNameFromWm=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    editorInfo:  inputType=16385 privateImeOptions=null fieldId (viewId)=-1
+    focusedWindowSoftInputMode=STATE_UNSPECIFIED|ADJUST_RESIZE
+   SoftInputShowHideHistory #87:
+    time=2025-09-19 14:10:26.475 (timestamp=6781703)
+    reason=ATTACH_NEW_INPUT inFullscreenMode=false
+    requestClient=ClientState{d6db4e3 uid=1000 pid=1990 displayId=0}
+    focusedWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    requestWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeControlTargetName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeTargetNameFromWm=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    editorInfo:  inputType=16385 privateImeOptions=null fieldId (viewId)=-1
+    focusedWindowSoftInputMode=STATE_UNSPECIFIED|ADJUST_RESIZE
+   SoftInputShowHideHistory #88:
+    time=2025-09-19 14:16:20.768 (timestamp=7135996)
+    reason=ATTACH_NEW_INPUT inFullscreenMode=false
+    requestClient=ClientState{d6db4e3 uid=1000 pid=1990 displayId=0}
+    focusedWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    requestWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeControlTargetName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeTargetNameFromWm=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    editorInfo:  inputType=16385 privateImeOptions=null fieldId (viewId)=-1
+    focusedWindowSoftInputMode=STATE_UNSPECIFIED|ADJUST_RESIZE
+   SoftInputShowHideHistory #89:
+    time=2025-09-19 14:16:20.973 (timestamp=7136202)
+    reason=ATTACH_NEW_INPUT inFullscreenMode=false
+    requestClient=ClientState{d6db4e3 uid=1000 pid=1990 displayId=0}
+    focusedWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    requestWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeControlTargetName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeTargetNameFromWm=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    editorInfo:  inputType=16385 privateImeOptions=null fieldId (viewId)=-1
+    focusedWindowSoftInputMode=STATE_UNSPECIFIED|ADJUST_RESIZE
+   SoftInputShowHideHistory #90:
+    time=2025-09-19 14:16:20.976 (timestamp=7136204)
+    reason=HIDE_SOFT_INPUT inFullscreenMode=false
+    requestClient=ClientState{d6db4e3 uid=1000 pid=1990 displayId=0}
+    focusedWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    requestWindowName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeControlTargetName=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    imeTargetNameFromWm=15230dc com.supernote.document/com.supernote.document.smartoffice.DocEditorActivity
+    editorInfo:  inputType=16385 privateImeOptions=null fieldId (viewId)=-1
+    focusedWindowSoftInputMode=STATE_UNSPECIFIED|ADJUST_RESIZE
+   SoftInputShowHideHistory #91:
+    time=2025-09-20 16:09:33.867 (timestamp=8365851)
+    reason=SHOW_SOFT_INPUT inFullscreenMode=false
+    requestClient=ClientState{93ef50d uid=1000 pid=1396 displayId=0}
+    focusedWindowName=144d9af com.ratta.settings/com.ratta.settings.SettingsActivity
+    requestWindowName=144d9af com.ratta.settings/com.ratta.settings.SettingsActivity
+    imeControlTargetName=144d9af com.ratta.settings/com.ratta.settings.SettingsActivity
+    imeTargetNameFromWm=144d9af com.ratta.settings/com.ratta.settings.SettingsActivity
+    editorInfo:  inputType=129 privateImeOptions=null fieldId (viewId)=2131230999
+    focusedWindowSoftInputMode=STATE_HIDDEN|ADJUST_NOTHING|IS_FORWARD_NAVIGATION
+   SoftInputShowHideHistory #92:
+    time=2025-09-20 16:09:52.857 (timestamp=8384841)
+    reason=HIDE_SOFT_INPUT inFullscreenMode=false
+    requestClient=ClientState{93ef50d uid=1000 pid=1396 displayId=0}
+    focusedWindowName=144d9af com.ratta.settings/com.ratta.settings.SettingsActivity
+    requestWindowName=144d9af com.ratta.settings/com.ratta.settings.SettingsActivity
+    imeControlTargetName=144d9af com.ratta.settings/com.ratta.settings.SettingsActivity
+    imeTargetNameFromWm=144d9af com.ratta.settings/com.ratta.settings.SettingsActivity
+    editorInfo:  inputType=129 privateImeOptions=null fieldId (viewId)=2131230999
+    focusedWindowSoftInputMode=STATE_HIDDEN|ADJUST_NOTHING|IS_FORWARD_NAVIGATION
+ 
+Input method client state for android.view.inputmethod.InputMethodManager@bbeaa3:
+  mService=com.android.internal.view.IInputMethodManager$Stub$Proxy@e92c1a0
+  mMainLooper=Looper (main, tid 2) {d3b6159}
+  mIInputContext=ControlledInputConnectionWrapper{connection=android.view.inputmethod.BaseInputConnection@dc7c11e finished=false mParentInputMethodManager.mActive=true mServedView=null}
+  mActive=true mRestartOnNextWindowFocus=false mBindSequence=477 mCurId=com.android.inputmethod.keyboard/.PinyinIME
+  mFullscreenMode=false
+  mCurMethod=com.android.internal.view.IInputMethodSession$Stub$Proxy@6188dff
+  mCurRootView=android.view.ViewRootImplEink@bd05c5d
+  mServedView=DecorView@7df2d02[MainActivity]
+  mNextServedView=DecorView@7df2d02[MainActivity]
+  mServedConnecting=false
+  mCurrentTextBoxAttribute:
+    inputType=0x0 imeOptions=0x0 privateImeOptions=null
+    actionLabel=null actionId=0
+    initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0
+    hintText=null label=null
+    packageName=com.inkwriter.fromteacher autofillId=0 fieldId=-1 fieldName=null
+    extras=null
+    hintLocales=null
+    contentMimeTypes=null
+  mServedInputConnectionWrapper=null
+  mCompletions=null
+  mCursorRect=Rect(0, 0 - 0, 0)
+  mCursorSelStart=0 mCursorSelEnd=0 mCursorCandStart=0 mCursorCandEnd=0
+ 
+Input method service state for com.android.inputmethod.keyboard.PinyinIME@db2fa83:
+  mViewsCreated=true
+  mDecorViewVisible=false mDecorViewWasVisible=false mWindowVisible=false mInShowWindow=false
+  Configuration={1.0 ?mcc?mnc [en_US] ldltr sw1024dp w1024dp h1365dp 300dpi xlrg port finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 2560) mAppBounds=Rect(0, 0 - 1920, 2560) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.6872}
+  mToken=android.os.BinderProxy@80047d7
+  mInputBinding=InputBinding{android.os.BinderProxy@900b044 / uid 10092 / pid 6287}
+  mInputConnection=InputConnectionWrapper{idHash=#397f52d mMissingMethods=}
+  mStartedInputConnection=null
+  mInputStarted=true mInputViewStarted=false mCandidatesViewStarted=false
+  mInputEditorInfo:
+    inputType=0x0 imeOptions=0x0 privateImeOptions=null
+    actionLabel=null actionId=0
+    initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0
+    hintText=null label=null
+    packageName=com.inkwriter.fromteacher autofillId=0 fieldId=-1 fieldName=null
+    extras=null
+    hintLocales=null
+    contentMimeTypes=null
+  mShowInputRequested=false mLastShowInputRequested=false mCanPreRender=false mIsPreRendered=false mShowInputFlags=0x0
+  mCandidatesVisibility=4 mFullscreenApplied=true mIsFullscreen=false mExtractViewHidden=false
+  mExtractedText: null
+  mExtractedToken=0
+  mIsInputViewShown=true mStatusIcon=0
+Last computed insets:
+  contentTopInsets=175 visibleTopInsets=175 touchableInsets=2 touchableRegion=SkRegion()
+ mSettingsObserver=SettingsObserver{mShowImeWithHardKeyboard=2}
+--------- 0.018s was the duration of dumpsys input_method, ending at: 2025-09-21 13:31:50
+-------------------------------------------------------------------------------

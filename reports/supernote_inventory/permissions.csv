@@ -1,0 +1,15 @@
+permission,protection_level,granted_to_packages
+android.permission.ACCESS_COARSE_LOCATION,dangerous,"android.ext.services, com.android.bips, com.android.camera2, com.android.captiveportallogin, com.android.companiondevicemanager, com.android.theme.icon_pack.circular.android"
+android.permission.ACCESS_FINE_LOCATION,dangerous,"com.android.bips, com.android.camera2, com.android.captiveportallogin, com.android.companiondevicemanager, com.android.theme.icon_pack.circular.android"
+android.permission.CALL_PHONE,dangerous,com.android.theme.icon_pack.circular.android
+android.permission.CAMERA,dangerous,"com.android.camera2, com.android.theme.icon_pack.circular.android"
+android.permission.READ_CALENDAR,dangerous,com.android.theme.icon_pack.circular.android
+android.permission.READ_CONTACTS,dangerous,com.android.theme.icon_pack.circular.android
+android.permission.READ_EXTERNAL_STORAGE,dangerous,"com.android.camera2, com.android.externalstorage, com.android.providers.media.module, com.android.sharedstoragebackup, com.android.storagemanager, com.android.theme.icon_pack.circular.android, com.inkwriter.fromteacher"
+android.permission.READ_PHONE_STATE,dangerous,"com.android.managedprovisioning, com.android.permissioncontroller, com.android.settings.intelligence, com.android.theme.icon_pack.circular.android"
+android.permission.READ_SMS,dangerous,com.android.theme.icon_pack.circular.android
+android.permission.RECORD_AUDIO,dangerous,"com.android.camera2, com.android.theme.icon_pack.circular.android"
+android.permission.SEND_SMS,dangerous,com.android.theme.icon_pack.circular.android
+android.permission.WRITE_CALENDAR,dangerous,com.android.theme.icon_pack.circular.android
+android.permission.WRITE_CONTACTS,dangerous,com.android.theme.icon_pack.circular.android
+android.permission.WRITE_EXTERNAL_STORAGE,dangerous,"com.android.camera2, com.android.externalstorage, com.android.providers.media.module, com.android.sharedstoragebackup, com.android.storagemanager, com.android.theme.icon_pack.circular.android, com.inkwriter.fromteacher"

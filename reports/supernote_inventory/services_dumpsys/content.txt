@@ -1,0 +1,487 @@
+Service: content
+==================================================
+
+Data connected: true
+Battery saver: false
+Background network restriction:  disabled
+Auto sync: u0=true 
+Memory low: false
+Device idle: false
+Reported active: false
+Clock valid: true
+Accounts: 0
+Now: 265439184 (2025-09-21 13:31:50)
+Uptime: 3d01h43m59s
+Time spent syncing: 0s, sync not in progress
+
+Active Syncs: 0
+
+Pending Syncs: 0
+
+Periodic Syncs: 0
+
+Sync Status
+
+Per Adapter History
+(SERVER is now split up to FEED and OTHER)
+SyncManager Config:
+  mInitialSyncRetryTimeInSeconds=30
+  mRetryTimeIncreaseFactor=2.0
+  mMaxSyncRetryTimeInSeconds=3600
+  mMaxRetriesWithAppStandbyExemption=5
+  mKeyExemptionTempWhitelistDurationInSeconds=600
+
+Sync adapters for UserInfo{0:Owner:c13}:
+
+Detailed Sync History
+
+Observer tree:
+  settings/global: pid=390 uid=1000 user=0 target=2cd0335
+  settings/global/activity_manager_constants: pid=390 uid=1000 user=0 target=7729604
+  settings/global/activity_starts_logging_enabled: pid=390 uid=1000 user=0 target=7729604
+  settings/global/foreground_service_starts_logging_enabled: pid=390 uid=1000 user=0 target=7729604
+  settings/global/debug_view_attributes: pid=390 uid=1000 user=0 target=5619d0f
+  settings/global/game_driver_opt_out_apps: pid=390 uid=1000 user=0 target=5619d0f
+  settings/global/enable_gpu_debug_layers: pid=390 uid=1000 user=0 target=5619d0f
+  settings/global/angle_gl_driver_selection_values: pid=390 uid=1000 user=0 target=5619d0f
+  settings/global/show_angle_in_use_dialog_box: pid=390 uid=1000 user=0 target=5619d0f
+  settings/global/gpu_debug_app: pid=390 uid=1000 user=0 target=5619d0f
+  settings/global/game_driver_blacklists: pid=390 uid=1000 user=0 target=5619d0f
+  settings/global/game_driver_opt_in_apps: pid=390 uid=1000 user=0 target=5619d0f
+  settings/global/game_driver_prerelease_opt_in_apps: pid=390 uid=1000 user=0 target=5619d0f
+  settings/global/angle_debug_package: pid=390 uid=1000 user=0 target=5619d0f
+  settings/global/game_driver_sphal_libraries: pid=390 uid=1000 user=0 target=5619d0f
+  settings/global/gpu_debug_layers: pid=390 uid=1000 user=0 target=5619d0f
+  settings/global/gpu_debug_layer_app: pid=390 uid=1000 user=0 target=5619d0f
+  settings/global/debug_view_attributes_application_package: pid=390 uid=1000 user=0 target=5619d0f
+  settings/global/game_driver_all_apps: pid=390 uid=1000 user=0 target=5619d0f
+  settings/global/angle_gl_driver_selection_pkgs: pid=390 uid=1000 user=0 target=5619d0f
+  settings/global/angle_whitelist: pid=390 uid=1000 user=0 target=5619d0f
+  settings/global/game_driver_whitelist: pid=390 uid=1000 user=0 target=5619d0f
+  settings/global/game_driver_blacklist: pid=390 uid=1000 user=0 target=5619d0f
+  settings/global/angle_gl_driver_all_angle: pid=390 uid=1000 user=0 target=5619d0f
+  settings/global/gpu_debug_layers_gles: pid=390 uid=1000 user=0 target=5619d0f
+  settings/global/hide_error_dialogs: pid=390 uid=1000 user=-1 target=93efc93
+  settings/global/development_settings_enabled: pid=390 uid=1000 user=-1 target=5cfafce
+  settings/global/development_settings_enabled: pid=707 uid=10086 user=-1 target=5e45a5d
+  settings/global/native_flags_health_check_enabled: pid=390 uid=1000 user=0 target=2291dfc
+  settings/global/window_animation_scale: pid=390 uid=1000 user=-1 target=338b31c
+  settings/global/transition_animation_scale: pid=390 uid=1000 user=-1 target=338b31c
+  settings/global/animator_duration_scale: pid=390 uid=1000 user=-1 target=338b31c
+  settings/global/animator_duration_scale: pid=5352 uid=1000 user=0 target=bdc6d35
+  settings/global/policy_control: pid=390 uid=1000 user=-1 target=338b31c
+  settings/global/force_desktop_mode_on_external_displays: pid=390 uid=1000 user=-1 target=338b31c
+  settings/global/enable_freeform_support: pid=390 uid=1000 user=-1 target=338b31c
+  settings/global/force_resizable_activities: pid=390 uid=1000 user=-1 target=338b31c
+  settings/global/enable_sizecompat_freeform: pid=390 uid=1000 user=-1 target=338b31c
+  settings/global/render_shadows_in_compositor: pid=390 uid=1000 user=-1 target=338b31c
+  settings/global/power_button_long_press: pid=390 uid=1000 user=-1 target=596d4e5
+  settings/global/power_button_very_long_press: pid=390 uid=1000 user=-1 target=596d4e5
+  settings/global/power_button_suppression_delay_after_gesture_wake: pid=390 uid=1000 user=-1 target=596d4e5
+  settings/global/ble_scan_always_enabled: pid=390 uid=1000 user=0 target=7953379
+  settings/global/airplane_mode_on: pid=390 uid=1000 user=0 target=db84c3b
+  settings/global/device_idle_constants: pid=390 uid=1000 user=0 target=d741ae3
+  settings/global/device_policy_constants: pid=390 uid=1000 user=-1 target=fc3823f
+  settings/global/use_open_wifi_package: pid=390 uid=1000 user=0 target=610b535
+  settings/global/use_open_wifi_package: pid=390 uid=1000 user=0 target=c116fcc
+  settings/global/wifi_networks_available_notification_on: pid=390 uid=1000 user=0 target=cb663fc
+  settings/global/wifi_wakeup_enabled: pid=390 uid=1000 user=0 target=4369130
+  settings/global/http_proxy: pid=390 uid=1000 user=0 target=d75939f
+  settings/global/mobile_data_always_on: pid=390 uid=1000 user=0 target=d75939f
+  settings/global/wifi_always_requested: pid=390 uid=1000 user=0 target=d75939f
+  settings/global/network_avoid_bad_wifi: pid=390 uid=1000 user=0 target=6205797
+  settings/global/network_metered_multipath_preference: pid=390 uid=1000 user=0 target=6205797
+  settings/global/private_dns_default_mode: pid=390 uid=1000 user=0 target=d75939f
+  settings/global/private_dns_mode: pid=390 uid=1000 user=0 target=d75939f
+  settings/global/private_dns_specifier: pid=390 uid=1000 user=0 target=d75939f
+  settings/global/nsd_on: pid=390 uid=1000 user=0 target=1afecc6
+  settings/global/zen_mode: pid=390 uid=1000 user=0 target=43036aa
+  settings/global/zen_mode: pid=390 uid=1000 user=0 target=254b84b
+  settings/global/zen_mode: pid=390 uid=1000 user=-1 target=dad03ae
+  settings/global/zen_mode: pid=707 uid=10086 user=0 target=61b99bd
+  settings/global/zen_mode: pid=707 uid=10086 user=0 target=f2a732d
+  settings/global/zen_mode: pid=707 uid=10086 user=0 target=4058542
+  settings/global/zen_mode: pid=707 uid=10086 user=0 target=8945d05
+  settings/global/auto_time: pid=390 uid=1000 user=0 target=48ce937
+  settings/global/auto_time: pid=390 uid=1000 user=0 target=a570821
+  settings/global/auto_time_zone: pid=390 uid=1000 user=0 target=8c0d40d
+  settings/global/zen_mode_config_etag: pid=390 uid=1000 user=0 target=254b84b
+  settings/global/zen_mode_config_etag: pid=707 uid=10086 user=0 target=343d703
+  settings/global/zen_mode_config_etag: pid=707 uid=10086 user=0 target=f2a732d
+  settings/global/dock_audio_media_enabled: pid=390 uid=1000 user=0 target=254b84b
+  settings/global/encoded_surround_output: pid=390 uid=1000 user=0 target=254b84b
+  settings/global/encoded_surround_output_enabled_formats: pid=390 uid=1000 user=0 target=254b84b
+  settings/global/adb_enabled: pid=390 uid=1000 user=0 target=167c558
+  settings/global/adb_wifi_enabled: pid=390 uid=1000 user=0 target=167c558
+  settings/global/device_provisioned: pid=390 uid=1000 user=-1 target=1721999
+  settings/global/device_provisioned: pid=707 uid=10086 user=0 target=9a2e05f
+  settings/global/device_provisioned: pid=707 uid=10086 user=0 target=f160125
+  settings/global/device_provisioned: pid=860 uid=1001 user=0 target=789be07
+  settings/global/device_provisioned: pid=860 uid=1001 user=0 target=9b15259
+  settings/global/battery_stats_constants: pid=390 uid=1000 user=0 target=b49015b
+  settings/global/battery_charging_state_update_delay: pid=390 uid=1000 user=0 target=b49015b
+  settings/global/app_idle_constants: pid=390 uid=1000 user=0 target=a4440d3
+  settings/global/app_standby_enabled: pid=390 uid=1000 user=0 target=a4440d3
+  settings/global/enable_restricted_bucket: pid=390 uid=1000 user=0 target=a4440d3
+  settings/global/adaptive_battery_management_enabled: pid=390 uid=1000 user=0 target=a4440d3
+  settings/global/binder_calls_stats: pid=390 uid=1000 user=0 target=7d6217d
+  settings/global/looper_stats: pid=390 uid=1000 user=0 target=5ef04c3
+  settings/global/alarm_manager_constants: pid=390 uid=1000 user=0 target=f6a493b
+  settings/global/forced_app_standby_enabled: pid=390 uid=1000 user=0 target=d278759
+  settings/global/forced_app_standby_for_small_battery_enabled: pid=390 uid=1000 user=0 target=d278759
+  settings/global/network_recommendations_package: pid=390 uid=1000 user=0 target=6725885
+  settings/global/network_recommendations_enabled: pid=390 uid=1000 user=0 target=6725885
+  settings/global/wifi_scan_always_enabled: pid=390 uid=1000 user=0 target=4af8ddf
+  settings/global/location_background_throttle_interval_ms: pid=390 uid=1000 user=-1 target=3753ea8
+  settings/global/location_background_throttle_package_whitelist: pid=390 uid=1000 user=-1 target=7d425f2
+  settings/global/location_ignore_settings_package_whitelist: pid=390 uid=1000 user=-1 target=fd73ac0
+  settings/global/job_scheduler_constants: pid=390 uid=1000 user=0 target=63e9725
+  settings/global/job_scheduler_time_controller_constants: pid=390 uid=1000 user=0 target=9de56ab
+  settings/global/job_scheduler_quota_controller_constants: pid=390 uid=1000 user=0 target=e6680a1
+  settings/global/kernel_cpu_thread_reader: pid=390 uid=1000 user=0 target=a821ad6
+  settings/global/power_manager_constants: pid=390 uid=1000 user=0 target=2394b29
+  settings/global/battery_saver_constants: pid=390 uid=1000 user=0 target=6a0266b
+  settings/global/battery_saver_device_specific_constants: pid=390 uid=1000 user=0 target=6a0266b
+  settings/global/battery_saver_adaptive_constants: pid=390 uid=1000 user=0 target=6a0266b
+  settings/global/battery_saver_adaptive_device_specific_constants: pid=390 uid=1000 user=0 target=6a0266b
+  settings/global/stay_on_while_plugged_in: pid=390 uid=1000 user=-1 target=35e5099
+  settings/global/theater_mode_on: pid=390 uid=1000 user=-1 target=35e5099
+  settings/global/device_demo_mode: pid=390 uid=1000 user=0 target=35e5099
+  settings/global/enable_ephemeral_feature: pid=390 uid=1000 user=-1 target=4292d17
+  settings/global/low_power: pid=390 uid=1000 user=0 target=9d7f305
+  settings/global/low_power: pid=390 uid=1000 user=0 target=9d7f305
+  settings/global/low_power: pid=390 uid=1000 user=0 target=2f37093
+  settings/global/overlay_display_devices: pid=390 uid=1000 user=0 target=2eada80
+  settings/global/app_ops_constants: pid=390 uid=1000 user=0 target=6a45f
+  settings/global/appop_history_parameters: pid=390 uid=1000 user=0 target=794a775
+  settings/global/wifi_display_on: pid=390 uid=1000 user=0 target=cb296e3
+  settings/global/wifi_display_certification_on: pid=390 uid=1000 user=0 target=cb296e3
+  settings/global/wifi_display_wps_config: pid=390 uid=1000 user=0 target=cb296e3
+  settings/global/hidden_api_blacklist_exemptions: pid=390 uid=1000 user=0 target=89ff5b
+  settings/global/hidden_api_policy: pid=390 uid=1000 user=0 target=89ff5b
+  settings/global/bcast_fg_constants: pid=390 uid=1000 user=0 target=600e0c2
+  settings/global/bcast_bg_constants: pid=390 uid=1000 user=0 target=30fa10
+  settings/global/bcast_offload_constants: pid=390 uid=1000 user=0 target=c80470e
+  settings/global/low_power_trigger_level: pid=390 uid=1000 user=-1 target=213a73c
+  settings/global/low_power_trigger_level: pid=707 uid=10086 user=-1 target=121341c
+  settings/global/low_power_trigger_level: pid=390 uid=1000 user=0 target=2f37093
+  settings/global/sync_manager_constants: pid=390 uid=1000 user=0 target=a128fbe
+  settings/global/zram_enabled: pid=390 uid=1000 user=0 target=ff736d0
+  settings/global/isolated_storage_remote: pid=390 uid=1000 user=0 target=bcd2685
+  settings/global/app_binding_constants: pid=390 uid=1000 user=0 target=eca248
+  settings/global/network_default_daily_multipath_quota_bytes: pid=390 uid=1000 user=0 target=c442ec6
+  settings/global/max_notification_enqueue_rate: pid=390 uid=1000 user=-1 target=d3b2f95
+  settings/global/notification_bubbles: pid=390 uid=1000 user=-1 target=d3b2f95
+  settings/global/autofill_compat_mode_allowed_packages: pid=390 uid=1000 user=-1 target=1cd1bd3
+  settings/global/autofill_logging_level: pid=390 uid=1000 user=-1 target=1cd1bd3
+  settings/global/autofill_max_partitions_size: pid=390 uid=1000 user=-1 target=1cd1bd3
+  settings/global/autofill_max_visible_datasets: pid=390 uid=1000 user=-1 target=1cd1bd3
+  settings/global/always_on_display_constants: pid=707 uid=10086 user=-1 target=1c792f0
+  settings/global/heads_up_snooze_length_ms: pid=707 uid=10086 user=0 target=bc985f6
+  settings/global/heads_up_notifications_enabled: pid=707 uid=10086 user=0 target=5ec402f
+  settings/global/ticker_gets_heads_up: pid=707 uid=10086 user=0 target=5ec402f
+  settings/global/lockscreenSimpleUserSwitcher: pid=707 uid=10086 user=0 target=a8d4f96
+  settings/global/add_users_when_locked: pid=707 uid=10086 user=0 target=a8d4f96
+  settings/global/allow_user_switching_when_system_user_locked: pid=707 uid=10086 user=0 target=a8d4f96
+  settings/global/show_temperature_warning: pid=707 uid=10086 user=0 target=2d7e1a1
+  settings/global/show_usb_temperature_alarm: pid=707 uid=10086 user=0 target=6047b87
+  settings/global/battery_estimates_last_update_time: pid=707 uid=10086 user=0 target=2d9793c
+  settings/global/battery_estimates_last_update_time: pid=707 uid=10086 user=0 target=60455b1
+  settings/global/battery_estimates_last_update_time: pid=707 uid=10086 user=0 target=1fb471e
+  settings/global/low_power_sticky: pid=390 uid=1000 user=0 target=2f37093
+  settings/global/automatic_power_save_mode: pid=390 uid=1000 user=0 target=2f37093
+  settings/global/dynamic_power_savings_enabled: pid=390 uid=1000 user=0 target=2f37093
+  settings/global/dynamic_power_savings_disable_threshold: pid=390 uid=1000 user=0 target=2f37093
+  settings/global/low_power_sticky_auto_disable_enabled: pid=390 uid=1000 user=0 target=2f37093
+  settings/global/low_power_sticky_auto_disable_level: pid=390 uid=1000 user=0 target=2f37093
+  settings/global/backup_agent_timeout_parameters: pid=390 uid=1000 user=0 target=2458c33
+  settings/global/sms_short_code_confirmation: pid=860 uid=1001 user=0 target=5c70bdc
+  settings/global/sms_short_code_rule: pid=860 uid=1001 user=0 target=6fa74
+  settings/global/sms_short_code_rule: pid=860 uid=1001 user=0 target=eca9812
+  settings/global/sms_short_code_rule: pid=860 uid=1001 user=0 target=807e33f
+  settings/global/data_roaming: pid=860 uid=1001 user=0 target=789be07
+  settings/global/device_provisioning_mobile_data: pid=860 uid=1001 user=0 target=9b15259
+  settings/global/adb_allowed_connection_time: pid=390 uid=1000 user=0 target=c34c6f5
+  settings/config/activity_manager: pid=390 uid=1000 user=0 target=2ad75e9
+  settings/config/widget: pid=390 uid=1000 user=0 target=d9b40cd
+  settings/config/activity_manager_native_boot: pid=390 uid=1000 user=0 target=4276b0b
+  settings/config/configuration: pid=390 uid=1000 user=0 target=dddeaa6
+  settings/config/input_native_boot: pid=390 uid=1000 user=0 target=4af73d
+  settings/config/intelligence_content_suggestions: pid=390 uid=1000 user=0 target=25ec200
+  settings/config/media_native: pid=390 uid=1000 user=0 target=47b51df
+  settings/config/netd_native: pid=390 uid=1000 user=0 target=c37ce8a
+  settings/config/runtime_native: pid=390 uid=1000 user=0 target=f888771
+  settings/config/runtime_native_boot: pid=390 uid=1000 user=0 target=82fe6c4
+  settings/config/storage_native_boot: pid=390 uid=1000 user=0 target=c0e4073
+  settings/config/window_manager_native_boot: pid=390 uid=1000 user=0 target=c932d2e
+  settings/config/display_manager: pid=390 uid=1000 user=0 target=e5000aa
+  settings/config/android: pid=390 uid=1000 user=0 target=9137811
+  settings/config/window_manager: pid=390 uid=1000 user=0 target=e4187e4
+  settings/config/systemui: pid=390 uid=1000 user=0 target=cb9595f
+  settings/config/systemui: pid=707 uid=10086 user=0 target=9562930
+  settings/config/systemui: pid=1018 uid=10089 user=0 target=ff1c5c1
+  settings/config/textclassifier: pid=390 uid=1000 user=0 target=e975f27
+  settings/config/wifi: pid=390 uid=1000 user=0 target=cdf55ed
+  settings/config/biometrics: pid=390 uid=1000 user=0 target=f3ca52
+  settings/config/autofill: pid=390 uid=1000 user=0 target=74bcfd6
+  settings/config/package_manager_service: pid=390 uid=1000 user=0 target=b0983b3
+  settings/config/app_compat: pid=390 uid=1000 user=0 target=b5f3637
+  settings/config/blobstore: pid=390 uid=1000 user=0 target=e0cc6e7
+  settings/config/rollback: pid=390 uid=1000 user=0 target=194509e
+  settings/config/privacy: pid=707 uid=10086 user=0 target=49b3f2c
+  settings/config/rollback_boot: pid=390 uid=1000 user=0 target=e73b0c9
+  settings/config/connectivity: pid=771 uid=1073 user=0 target=bfbda7e
+  settings/secure/multi_press_timeout: pid=390 uid=1000 user=0 target=5619d0f
+  settings/secure/long_press_timeout: pid=390 uid=1000 user=0 target=5619d0f
+  settings/secure/long_press_timeout: pid=390 uid=1000 user=-1 target=7163027
+  settings/secure/accessibility_display_inversion_enabled: pid=390 uid=1000 user=-1 target=338b31c
+  settings/secure/accessibility_display_inversion_enabled: pid=707 uid=10086 user=0 target=433bb9b
+  settings/secure/accessibility_display_inversion_enabled: pid=707 uid=10086 user=0 target=2e50d21
+  settings/secure/accessibility_display_inversion_enabled: pid=390 uid=1000 user=0 target=5ab312e
+  settings/secure/immersive_mode_confirmations: pid=390 uid=1000 user=-1 target=338b31c
+  settings/secure/show_rotation_suggestions: pid=390 uid=1000 user=-1 target=da63026
+  settings/secure/back_gesture_inset_scale_left: pid=390 uid=1000 user=-1 target=53528b2
+  settings/secure/back_gesture_inset_scale_right: pid=390 uid=1000 user=-1 target=53528b2
+  settings/secure/user_setup_complete: pid=390 uid=1000 user=-1 target=53528b2
+  settings/secure/user_setup_complete: pid=390 uid=1000 user=-1 target=fecece9
+  settings/secure/user_setup_complete: pid=390 uid=1000 user=-1 target=1721999
+  settings/secure/user_setup_complete: pid=390 uid=1000 user=-1 target=1cd1bd3
+  settings/secure/user_setup_complete: pid=707 uid=10086 user=0 target=9a2e05f
+  settings/secure/user_setup_complete: pid=707 uid=10086 user=0 target=f160125
+  settings/secure/user_setup_complete: pid=390 uid=1000 user=0 target=208c94e
+  settings/secure/accessibility_shortcut_target_service: pid=390 uid=1000 user=-1 target=c1f6f29
+  settings/secure/accessibility_shortcut_target_service: pid=390 uid=1000 user=-1 target=a90c7cd
+  settings/secure/accessibility_shortcut_on_lock_screen: pid=390 uid=1000 user=-1 target=c1f6f29
+  settings/secure/accessibility_shortcut_dialog_shown: pid=390 uid=1000 user=-1 target=c1f6f29
+  settings/secure/incall_power_button_behavior: pid=390 uid=1000 user=-1 target=596d4e5
+  settings/secure/incall_back_button_behavior: pid=390 uid=1000 user=-1 target=596d4e5
+  settings/secure/wake_gesture_enabled: pid=390 uid=1000 user=-1 target=596d4e5
+  settings/secure/default_input_method: pid=390 uid=1000 user=-1 target=596d4e5
+  settings/secure/default_input_method: pid=390 uid=1000 user=-1 target=1721999
+  settings/secure/default_input_method: pid=390 uid=1000 user=0 target=659f559
+  settings/secure/volume_hush_gesture: pid=390 uid=1000 user=-1 target=596d4e5
+  settings/secure/system_navigation_keys_enabled: pid=390 uid=1000 user=-1 target=596d4e5
+  settings/secure/accessibility_large_pointer_icon: pid=390 uid=1000 user=-1 target=c7b1d41
+  settings/secure/touch_exploration_enabled: pid=390 uid=1000 user=-1 target=a90c7cd
+  settings/secure/accessibility_display_magnification_enabled: pid=390 uid=1000 user=-1 target=a90c7cd
+  settings/secure/accessibility_autoclick_enabled: pid=390 uid=1000 user=-1 target=a90c7cd
+  settings/secure/enabled_accessibility_services: pid=390 uid=1000 user=-1 target=a90c7cd
+  settings/secure/touch_exploration_granted_accessibility_services: pid=390 uid=1000 user=-1 target=a90c7cd
+  settings/secure/high_text_contrast_enabled: pid=390 uid=1000 user=-1 target=a90c7cd
+  settings/secure/accessibility_soft_keyboard_mode: pid=390 uid=1000 user=-1 target=a90c7cd
+  settings/secure/accessibility_soft_keyboard_mode: pid=390 uid=1000 user=0 target=659f559
+  settings/secure/show_ime_with_hard_keyboard: pid=390 uid=1000 user=-1 target=a90c7cd
+  settings/secure/show_ime_with_hard_keyboard: pid=390 uid=1000 user=0 target=659f559
+  settings/secure/show_ime_with_hard_keyboard: pid=1553 uid=1000 user=0 target=445907f
+  settings/secure/accessibility_button_target_component: pid=390 uid=1000 user=-1 target=a90c7cd
+  settings/secure/accessibility_button_targets: pid=390 uid=1000 user=-1 target=a90c7cd
+  settings/secure/accessibility_non_interactive_ui_timeout_ms: pid=390 uid=1000 user=-1 target=a90c7cd
+  settings/secure/accessibility_interactive_ui_timeout_ms: pid=390 uid=1000 user=-1 target=a90c7cd
+  settings/secure/sms_default_application: pid=390 uid=1000 user=0 target=818c638
+  settings/secure/sms_default_application: pid=390 uid=1000 user=0 target=6ea0649
+  settings/secure/sms_default_application: pid=707 uid=10086 user=0 target=4e83910
+  settings/secure/sms_default_application: pid=707 uid=10086 user=0 target=d230d1a
+  settings/secure/search_global_search_activity: pid=390 uid=1000 user=0 target=8e977c5
+  settings/secure/voice_interaction_service: pid=390 uid=1000 user=0 target=254b84b
+  settings/secure/voice_interaction_service: pid=390 uid=1000 user=-1 target=37f0af1
+  settings/secure/trust_agents_extend_unlock: pid=390 uid=1000 user=0 target=864ddcf
+  settings/secure/lock_screen_when_trust_lost: pid=390 uid=1000 user=0 target=864ddcf
+  settings/secure/pubkey_blacklist: pid=390 uid=1000 user=0 target=6195b8e
+  settings/secure/serial_blacklist: pid=390 uid=1000 user=0 target=1320fbc
+  settings/secure/disabled_print_services: pid=390 uid=1000 user=-1 target=bd3a29a
+  settings/secure/enabled_notification_listeners: pid=390 uid=1000 user=-1 target=4df6fb5
+  settings/secure/face_unlock_keyguard_enabled: pid=390 uid=1000 user=-1 target=2e8de08
+  settings/secure/face_unlock_app_enabled: pid=390 uid=1000 user=-1 target=2e8de08
+  settings/secure/face_unlock_always_require_confirmation: pid=390 uid=1000 user=-1 target=2e8de08
+  settings/secure/ui_night_mode: pid=390 uid=1000 user=0 target=82a3e17
+  settings/secure/location_mode: pid=390 uid=1000 user=-1 target=6eb7d9a
+  settings/secure/locationPackagePrefixBlacklist: pid=390 uid=1000 user=-1 target=cf3d966
+  settings/secure/locationPackagePrefixWhitelist: pid=390 uid=1000 user=-1 target=3339d54
+  settings/secure/adaptive_connectivity_enabled: pid=390 uid=1000 user=0 target=7b4868b
+  settings/secure/adaptive_sleep: pid=390 uid=1000 user=-1 target=860e698
+  settings/secure/screensaver_enabled: pid=390 uid=1000 user=-1 target=35e5099
+  settings/secure/screensaver_activate_on_sleep: pid=390 uid=1000 user=-1 target=35e5099
+  settings/secure/screensaver_activate_on_dock: pid=390 uid=1000 user=-1 target=35e5099
+  settings/secure/sleep_timeout: pid=390 uid=1000 user=-1 target=35e5099
+  settings/secure/attentive_timeout: pid=390 uid=1000 user=-1 target=35e5099
+  settings/secure/doze_always_on: pid=390 uid=1000 user=-1 target=35e5099
+  settings/secure/doze_always_on: pid=707 uid=10086 user=0 target=433bb9b
+  settings/secure/double_tap_to_wake: pid=390 uid=1000 user=-1 target=35e5099
+  settings/secure/instant_apps_enabled: pid=390 uid=1000 user=-1 target=4292d17
+  settings/secure/minimal_post_processing_allowed: pid=390 uid=1000 user=0 target=4f67dbd
+  settings/secure/enabled_input_methods: pid=390 uid=1000 user=0 target=659f559
+  settings/secure/selected_input_method_subtype: pid=390 uid=1000 user=0 target=659f559
+  settings/secure/selected_input_method_subtype: pid=390 uid=1000 user=-1 target=1cd1bd3
+  settings/secure/notification_badging: pid=390 uid=1000 user=-1 target=d3b2f95
+  settings/secure/notification_history_enabled: pid=390 uid=1000 user=-1 target=d3b2f95
+  settings/secure/notification_history_enabled: pid=390 uid=1000 user=-1 target=4ba413
+  settings/secure/notification_history_enabled: pid=707 uid=10086 user=0 target=433bb9b
+  settings/secure/doze_pulse_on_double_tap: pid=390 uid=1000 user=-1 target=54b226b
+  settings/secure/doze_pulse_on_double_tap: pid=707 uid=10086 user=0 target=433bb9b
+  settings/secure/autofill_service: pid=390 uid=1000 user=-1 target=1cd1bd3
+  settings/secure/camera_gesture_disabled: pid=390 uid=1000 user=0 target=1a9bec3
+  settings/secure/camera_double_tap_power_gesture_disabled: pid=390 uid=1000 user=0 target=1a9bec3
+  settings/secure/camera_lift_trigger_enabled: pid=390 uid=1000 user=0 target=1a9bec3
+  settings/secure/qs_media_resumption: pid=707 uid=10086 user=0 target=433bb9b
+  settings/secure/sysui_volume_down_silent: pid=707 uid=10086 user=0 target=433bb9b
+  settings/secure/sysui_volume_up_silent: pid=707 uid=10086 user=0 target=433bb9b
+  settings/secure/sysui_do_not_disturb: pid=707 uid=10086 user=0 target=433bb9b
+  settings/secure/icon_blacklist: pid=707 uid=10086 user=0 target=433bb9b
+  settings/secure/show_media_when_bypassing: pid=707 uid=10086 user=0 target=433bb9b
+  settings/secure/high_priority: pid=707 uid=10086 user=0 target=433bb9b
+  settings/secure/notification_dismiss_rtl: pid=707 uid=10086 user=0 target=433bb9b
+  settings/secure/doze_tap_gesture: pid=707 uid=10086 user=0 target=433bb9b
+  settings/secure/lock_screen_show_notifications: pid=707 uid=10086 user=-1 target=4058542
+  settings/secure/lock_screen_show_notifications: pid=707 uid=10086 user=-1 target=4459e4e
+  settings/secure/lock_screen_allow_private_notifications: pid=707 uid=10086 user=-1 target=4058542
+  settings/secure/lock_screen_allow_private_notifications: pid=707 uid=10086 user=-1 target=4459e4e
+  settings/secure/theme_customization_overlay_packages: pid=707 uid=10086 user=-1 target=a602495
+  settings/secure/window_magnification: pid=707 uid=10086 user=0 target=9923676
+  settings/secure/lock_screen_custom_clock_face: pid=707 uid=10086 user=-1 target=763d199
+  settings/secure/docked_clock_face: pid=707 uid=10086 user=-1 target=763d199
+  settings/secure/keyguard_slice_uri: pid=707 uid=10086 user=0 target=433bb9b
+  settings/secure/sysui_keyguard_right: pid=707 uid=10086 user=0 target=433bb9b
+  settings/secure/sysui_keyguard_left: pid=707 uid=10086 user=0 target=433bb9b
+  settings/secure/clock_seconds: pid=707 uid=10086 user=0 target=433bb9b
+  settings/secure/sysui_qs_tiles: pid=707 uid=10086 user=0 target=433bb9b
+  settings/secure/qs_auto_tiles: pid=707 uid=10086 user=-1 target=e02459c
+  settings/secure/qs_show_brightness: pid=707 uid=10086 user=0 target=433bb9b
+  settings/secure/sysui_qqs_count: pid=707 uid=10086 user=0 target=433bb9b
+  settings/secure/sysui_qs_fancy_anim: pid=707 uid=10086 user=0 target=433bb9b
+  settings/secure/sysui_qs_move_whole_rows: pid=707 uid=10086 user=0 target=433bb9b
+  settings/secure/night_display_activated: pid=390 uid=1000 user=0 target=5ab312e
+  settings/secure/night_display_color_temperature: pid=390 uid=1000 user=0 target=5ab312e
+  settings/secure/night_display_auto_mode: pid=390 uid=1000 user=0 target=5ab312e
+  settings/secure/night_display_custom_start_time: pid=390 uid=1000 user=0 target=5ab312e
+  settings/secure/night_display_custom_end_time: pid=390 uid=1000 user=0 target=5ab312e
+  settings/secure/accessibility_display_daltonizer_enabled: pid=390 uid=1000 user=0 target=5ab312e
+  settings/secure/accessibility_display_daltonizer: pid=390 uid=1000 user=0 target=5ab312e
+  settings/secure/display_white_balance_enabled: pid=390 uid=1000 user=0 target=5ab312e
+  settings/secure/backup_manager_constants: pid=390 uid=1000 user=0 target=384de2f
+  settings/secure/rtt_calling_mode: pid=860 uid=1001 user=0 target=c5dbb63
+  settings/secure/accessibility_captioning_enabled: pid=5352 uid=1000 user=0 target=b0ef11e
+  settings/secure/accessibility_captioning_foreground_color: pid=5352 uid=1000 user=0 target=b0ef11e
+  settings/secure/accessibility_captioning_background_color: pid=5352 uid=1000 user=0 target=b0ef11e
+  settings/secure/accessibility_captioning_window_color: pid=5352 uid=1000 user=0 target=b0ef11e
+  settings/secure/accessibility_captioning_edge_type: pid=5352 uid=1000 user=0 target=b0ef11e
+  settings/secure/accessibility_captioning_edge_color: pid=5352 uid=1000 user=0 target=b0ef11e
+  settings/secure/accessibility_captioning_typeface: pid=5352 uid=1000 user=0 target=b0ef11e
+  settings/secure/accessibility_captioning_font_scale: pid=5352 uid=1000 user=0 target=b0ef11e
+  settings/secure/accessibility_captioning_locale: pid=5352 uid=1000 user=0 target=b0ef11e
+  settings/secure/accessibility_captioning_preset: pid=5352 uid=1000 user=0 target=b0ef11e
+  settings/system: pid=1284 uid=1000 user=0 target=b1ef052
+  settings/system: pid=1396 uid=1000 user=0 target=2ce9b23
+  settings/system/time_12_24: pid=390 uid=1000 user=0 target=5619d0f
+  settings/system/time_12_24: pid=707 uid=10086 user=-1 target=8ecf95b
+  settings/system/time_12_24: pid=707 uid=10086 user=-1 target=f7e99a4
+  settings/system/font_scale: pid=390 uid=1000 user=-1 target=93efc93
+  settings/system/eink_screen_mode: pid=390 uid=1000 user=-1 target=9b92ee1
+  settings/system/eink_darker_level: pid=390 uid=1000 user=-1 target=9b92ee1
+  settings/system/eink_user_splevel: pid=390 uid=1000 user=-1 target=9b92ee1
+  settings/system/eink_extrude_level: pid=390 uid=1000 user=-1 target=9b92ee1
+  settings/system/eink_ui_full_auto: pid=390 uid=1000 user=-1 target=9b92ee1
+  settings/system/eink_global_pw: pid=390 uid=1000 user=-1 target=9b92ee1
+  settings/system/eink_sleep_keep_ui: pid=390 uid=1000 user=-1 target=9b92ee1
+  settings/system/eink_power_keep_ui: pid=390 uid=1000 user=-1 target=9b92ee1
+  settings/system/eink_gl_auto_gcx: pid=390 uid=1000 user=-1 target=9b92ee1
+  settings/system/eink_du_auto_gcx: pid=390 uid=1000 user=-1 target=9b92ee1
+  settings/system/eink_a2_auto_gcx: pid=390 uid=1000 user=-1 target=9b92ee1
+  settings/system/eink_gray_revert: pid=390 uid=1000 user=-1 target=9b92ee1
+  settings/system/eink_dbg_cmd: pid=390 uid=1000 user=-1 target=9b92ee1
+  settings/system/pointer_location: pid=390 uid=1000 user=-1 target=9b92ee1
+  settings/system/pointer_location: pid=390 uid=1000 user=-1 target=338b31c
+  settings/system/show_touches: pid=390 uid=1000 user=-1 target=9b92ee1
+  settings/system/show_touches: pid=390 uid=1000 user=-1 target=c003a4b
+  settings/system/sys_tp_major: pid=390 uid=1000 user=-1 target=9b92ee1
+  settings/system/global_guesture: pid=390 uid=1000 user=-1 target=338b31c
+  settings/system/stylus_guesture: pid=390 uid=1000 user=-1 target=338b31c
+  settings/system/stylus_button_function: pid=390 uid=1000 user=-1 target=338b31c
+  settings/system/global_pw: pid=390 uid=1000 user=-1 target=338b31c
+  settings/system/accelerometer_rotation: pid=390 uid=1000 user=-1 target=da63026
+  settings/system/accelerometer_rotation: pid=707 uid=10086 user=-1 target=e28d901
+  settings/system/user_rotation: pid=390 uid=1000 user=-1 target=da63026
+  settings/system/end_button_behavior: pid=390 uid=1000 user=-1 target=596d4e5
+  settings/system/screen_off_timeout: pid=390 uid=1000 user=-1 target=596d4e5
+  settings/system/screen_off_timeout: pid=390 uid=1000 user=-1 target=35e5099
+  settings/system/smart_cover: pid=390 uid=1000 user=-1 target=596d4e5
+  settings/system/set_screen_lock_type: pid=390 uid=1000 user=-1 target=596d4e5
+  settings/system/pointer_speed: pid=390 uid=1000 user=-1 target=5f4a9c5
+  settings/system/battery_protection: pid=390 uid=1000 user=0 target=44d9f1d
+  settings/system/battery_maintenance: pid=390 uid=1000 user=0 target=44d9f1d
+  settings/system/battery_charging: pid=390 uid=1000 user=0 target=44d9f1d
+  settings/system/set_standby_picture: pid=390 uid=1000 user=0 target=44d9f1d
+  settings/system/set_poweroff_picture: pid=390 uid=1000 user=0 target=44d9f1d
+  settings/system/set_screen_lock_activity: pid=390 uid=1000 user=0 target=44d9f1d
+  settings/system/mode_ringer_streams_affected: pid=390 uid=1000 user=0 target=254b84b
+  settings/system/master_mono: pid=390 uid=1000 user=0 target=254b84b
+  settings/system/master_balance: pid=390 uid=1000 user=0 target=254b84b
+  settings/system/vibrate_input_devices: pid=390 uid=1000 user=-1 target=dad03ae
+  settings/system/haptic_feedback_intensity: pid=390 uid=1000 user=-1 target=dad03ae
+  settings/system/notification_vibration_intensity: pid=390 uid=1000 user=-1 target=dad03ae
+  settings/system/ring_vibration_intensity: pid=390 uid=1000 user=-1 target=dad03ae
+  settings/system/screen_brightness: pid=390 uid=1000 user=-1 target=ec9d444
+  settings/system/screen_brightness_float: pid=390 uid=1000 user=-1 target=ec9d444
+  settings/system/screen_brightness_float: pid=390 uid=1000 user=-1 target=69ae2d2
+  settings/system/screen_brightness_mode: pid=390 uid=1000 user=-1 target=35e5099
+  settings/system/screen_brightness_mode: pid=390 uid=1000 user=0 target=4f67dbd
+  settings/system/screen_auto_brightness_adj: pid=390 uid=1000 user=-1 target=35e5099
+  settings/system/screen_auto_brightness_adj: pid=390 uid=1000 user=-1 target=69ae2d2
+  settings/system/auto_poweroff_timeout: pid=390 uid=1000 user=-1 target=35e5099
+  settings/system/screen_brightness_for_vr_float: pid=390 uid=1000 user=-1 target=69ae2d2
+  settings/system/peak_refresh_rate: pid=390 uid=1000 user=0 target=9d7f305
+  settings/system/peak_refresh_rate: pid=390 uid=1000 user=0 target=9d7f305
+  settings/system/min_refresh_rate: pid=390 uid=1000 user=0 target=9d7f305
+  settings/system/min_refresh_rate: pid=390 uid=1000 user=0 target=9d7f305
+  settings/system/notification_light_pulse: pid=390 uid=1000 user=-1 target=d3b2f95
+  settings/system/haptic_feedback_enabled: pid=707 uid=10086 user=0 target=2b20dac
+  settings/system/haptic_feedback_enabled: pid=707 uid=10086 user=0 target=1b9a407
+  settings/system/hide_rotation_lock_toggle_for_accessibility: pid=707 uid=10086 user=-1 target=e28d901
+  settings/system/status_bar_show_battery_percent: pid=707 uid=10086 user=0 target=2d9793c
+  settings/system/status_bar_show_battery_percent: pid=707 uid=10086 user=0 target=60455b1
+  settings/system/status_bar_show_battery_percent: pid=707 uid=10086 user=0 target=1fb471e
+  settings/system/display_color_mode: pid=390 uid=1000 user=0 target=5ab312e
+  settings/system/logservice_enable: pid=1460 uid=1000 user=0 target=7278bad
+  carrier_information/carrier: pid=390 uid=1000 user=0 target=717b1d2
+  com.android.contacts/contacts: pid=390 uid=1000 user=-1 target=dd2946f
+  com.android.contacts/contacts: pid=390 uid=1000 user=0 target=4b681e6
+  com.lenovo.louvre.demomode.provider/queryStatus: pid=390 uid=1000 user=-1 target=35e5099
+  com.android.calendar/instances/when: pid=390 uid=1000 user=0 target=f7b7988
+  com.android.calendar/events: pid=390 uid=1000 user=0 target=f7b7988
+  com.android.calendar/calendars: pid=390 uid=1000 user=0 target=f7b7988
+  com.android.systemui.keyguard/main: pid=707 uid=10086 user=0 target=42b1fa4
+  call_log: pid=390 uid=1000 user=0 target=2d7c01f
+  mms-sms: pid=390 uid=1000 user=0 target=98a8935
+  telephony/carriers: pid=860 uid=1001 user=0 target=2ecaa2b
+  telephony/carriers/preferapn: pid=860 uid=1001 user=0 target=c5fa6d2
+  telephony/siminfo/ims_rcs_uce_enabled: pid=860 uid=1001 user=0 target=3ad8019
+  carrier_id/all: pid=860 uid=1001 user=0 target=c5fa6d2
+  com.android.documentsui.archives/root: pid=4497 uid=10066 user=0 target=9ea460d
+  com.android.externalstorage.documents/root: pid=4497 uid=10066 user=0 target=9ea460d
+  com.android.mtp.documents/root: pid=4497 uid=10066 user=0 target=9ea460d
+  com.android.providers.downloads.documents/root: pid=4497 uid=10066 user=0 target=9ea460d
+  com.android.providers.media.documents/root: pid=4497 uid=10066 user=0 target=9ea460d
+
+  pid 390: 319 observers
+  pid 707: 70 observers
+  pid 860: 13 observers
+  pid 5352: 11 observers
+  pid 4497: 5 observers
+  pid 771: 1 observers
+  pid 1018: 1 observers
+  pid 1284: 1 observers
+  pid 1396: 1 observers
+  pid 1460: 1 observers
+  pid 1553: 1 observers
+
+ Total number of nodes: 372
+ Total number of observers: 424
+ # of watched binders: 188
+ # of death recipients: 424
+
+Observer leaking UIDs: {}
+
+Cached content:
+  User 0:
+    {com.android.documentsui={Pair{com.android.documentsui content://com.android.documentsui.archives/root}=Bundle[mParcelledData.dataSize=48]}, com.android.externalstorage={Pair{com.android.documentsui content://com.android.externalstorage.documents/root}=Bundle[mParcelledData.dataSize=380]}, com.android.providers.downloads={Pair{com.android.documentsui content://com.android.providers.downloads.documents/root}=Bundle[mParcelledData.dataSize=380]}, com.android.mtp={Pair{com.android.documentsui content://com.android.mtp.documents/root}=Bundle[mParcelledData.dataSize=48]}, com.android.providers.media.module={Pair{com.android.documentsui content://com.android.providers.media.documents/root}=Bundle[mParcelledData.dataSize=1444]}}
+--------- 0.010s was the duration of dumpsys content, ending at: 2025-09-21 13:31:50
+-------------------------------------------------------------------------------

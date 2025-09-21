@@ -1,0 +1,5 @@
+Service: android.hardware.power.IPower/default
+==================================================
+
+--------- 0.000s was the duration of dumpsys android.hardware.power.IPower/default, ending at: 2025-09-21 13:31:49
+-------------------------------------------------------------------------------

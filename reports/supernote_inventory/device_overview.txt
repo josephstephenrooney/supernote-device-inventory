@@ -1,0 +1,81 @@
+=================================
+SUPERNOTE DEVICE OVERVIEW
+=================================
+Generated: September 21, 2025
+
+DEVICE IDENTIFICATION
+=====================
+Device Model: Supernote Nomad / Supernote A5 X2 Manta
+Bluetooth Name: Supernote Nomad / Supernote A5 X2 Manta
+Board ID: Supernote_3566_4G
+MTP Model: Supernote Nomad / Supernote A5 X2 Manta
+
+BUILD INFORMATION
+=================
+Android Version: 11 (API Level 30)
+Build ID: RQ2A.210505.003
+Build Fingerprint: Supernote/Supernote/Supernote:11/RQ2A.210505.003/eng.supern.20250821.231147:user/release-keys
+Build Date: August 21, 2025 (23:11:47)
+Build User: supernote
+Build Host: supernote
+Security Patch Level: 2024-02-05
+
+HARDWARE PLATFORM
+=================
+Chipset: RockChip RK3566
+CPU Architecture: ARM64
+CPU Variant: cortex-a55
+Product: rk3566_ht_eink (E-Ink specific build)
+
+KERNEL & SYSTEM
+===============
+Kernel Version: Linux 4.19.193 (Built Aug 21, 2025)
+SELinux Mode: Enforcing (Strict security policy active)
+
+KEY SYSTEM PROPERTIES
+====================
+- Camera Service: DISABLED (config.disable_cameraservice=true)
+- NFC: DISABLED (debug.nfc.fw_download=false, debug.nfc.se=false)
+- Display Type: E-Ink (rk3566_ht_eink product)
+- Heap Size: 512m
+- Heap Growth Limit: 192m
+
+SUPERNOTE-SPECIFIC PACKAGES
+===========================
+System Apps (com.ratta.*):
+- com.ratta.supernote.unlock (System unlock service)
+- com.ratta.search (Supernote Search)
+- com.ratta.supernote.screencast (Screen mirroring)
+- com.ratta.supernote.supernotefactorytest (Factory test app)
+- com.ratta.settings (Supernote Settings)
+- com.ratta.supernote.email (Email client)
+- com.ratta.supernote.inbox (Inbox app)
+- com.ratta.supernote.newnote (Main note-taking app)
+- com.ratta.supernote.lock (Lock screen)
+- com.ratta.supernote.account (Account management)
+- com.ratta.supernote.filemanager (File manager)
+- com.ratta.reader (Document reader)
+- com.ratta.keyboard (Custom keyboard)
+- com.ratta.calendar (Calendar app)
+
+Third-party Apps:
+- com.android.settings (Android Settings - customized)
+- com.android.documentsui (Documents UI)
+- Various system overlays and themes
+
+STORAGE & FILESYSTEM
+====================
+See df.txt and mounts.txt for detailed filesystem layout
+User storage location: /sdcard/
+Supernote data location: /sdcard/Supernote/
+
+PACKAGE STATISTICS
+==================
+Total packages: 132
+System packages: ~120
+User-installed packages: ~12
+Packages with dangerous permissions: 14+
+
+For detailed package list, see packages.csv
+For permission analysis, see permissions.csv
+For full system properties, see getprop.txt

@@ -1,0 +1,755 @@
+Service: batterystats
+==================================================
+
+Battery History (0% used, 3548 used of 4096KB, 31 strings using 1868):
+                    0 (14) RESET:TIME: 2025-09-21-11-09-30
+                    0 (2) 100 c4100000 status=discharging health=good plug=none temp=210 volt=4377 charge=0 modemRailChargemAh=0 wifiRailChargemAh=0 +running +wake_lock +wifi_radio +screen +wifi wifi_signal_strength=4 wifi_suppl=completed fg=1000:"com.engineer.corelogger"
+                    0 (2) 100 c4100000 top=u0a92:"com.inkwriter.fromteacher"
+                    0 (2) 100 c4100000 user=0:"0"
+                    0 (2) 100 c4100000 userfg=0:"0"
+                 +4ms (2) 100 c4100000 stats=0:"wakelock-change"
+             +9s361ms (2) 100 c0100000 -wifi_radio stats=0:"wifi-data: inactive"
+            +15s412ms (1) 100 c8100000 +wifi_scan
+            +15s522ms (1) 100 c0100000 -wifi_scan
+            +54s429ms (2) 100 c4100000 +wifi_radio wakeupap=u0a92:""
+            +54s481ms (2) 100 c4100000 stats=0:"wifi-data: active"
+          +1m35s417ms (1) 100 cc100000 +wifi_scan
+          +1m35s529ms (1) 100 c4100000 -wifi_scan
+          +1m44s937ms (2) 100 c0100000 -wifi_radio stats=0:"wifi-data: inactive"
+          +1m54s334ms (2) 100 c4100000 +wifi_radio wakeupap=u0a92:""
+          +1m54s388ms (2) 100 c4100000 stats=0:"wifi-data: active"
+          +2m10s535ms (2) 100 c0100000 -wifi_radio stats=0:"wifi-data: inactive"
+          +2m41s956ms (2) 100 c4100000 +wifi_radio wakeupap=u0a92:""
+          +2m42s001ms (2) 100 c4100000 stats=0:"wifi-data: active"
+          +3m10s268ms (2) 100 c0100000 -wifi_radio stats=0:"wifi-data: inactive"
+          +3m11s642ms (2) 100 c4100000 +wifi_radio wakeupap=u0a92:""
+          +3m11s679ms (2) 100 c4100000 stats=0:"wifi-data: active"
+          +3m27s335ms (2) 100 c0100000 -wifi_radio stats=0:"wifi-data: inactive"
+          +3m39s191ms (2) 100 c4100000 +wifi_radio wakeupap=u0a92:""
+          +3m39s237ms (2) 100 c4100000 stats=0:"wifi-data: active"
+          +4m10s002ms (2) 100 c0100000 -wifi_radio stats=0:"wifi-data: inactive"
+          +4m29s761ms (1) 100 c8100000 +wifi_scan
+          +4m29s870ms (1) 100 c0100000 -wifi_scan
+          +4m54s563ms (2) 100 c4100000 +wifi_radio wakeupap=u0a92:""
+          +4m54s608ms (2) 100 c4100000 stats=0:"wifi-data: active"
+          +5m00s103ms (3) 100 84000000 -wake_lock -screen stats=0:"screen-state"
+          +5m00s172ms (2) 100 c4000000 +wake_lock=1000:"ActivityManager-Sleep"
+          +5m01s248ms (2) 100 c4000000 volt=4353
+          +5m05s138ms (2) 100 84000000 -wake_lock stats=0:"wakelock-change"
+          +5m07s647ms (2) 100 84000000 volt=4374
+          +5m09s736ms (2) 100 80000000 -wifi_radio stats=0:"wifi-data: inactive"
+          +5m14s016ms (2) 100 84000000 +wifi_radio wakeupap=u0a92:""
+          +5m14s066ms (2) 100 84000000 stats=0:"wifi-data: active"
+          +5m30s219ms (2) 100 80000000 -wifi_radio stats=0:"wifi-data: inactive"
+          +5m49s645ms (2) 100 84000000 +wifi_radio wakeupap=u0a92:""
+          +5m49s703ms (2) 100 84000000 stats=0:"wifi-data: active"
+          +6m11s175ms (2) 100 80000000 -wifi_radio stats=0:"wifi-data: inactive"
+          +6m54s675ms (2) 100 84000000 +wifi_radio wakeupap=u0a92:""
+          +6m54s709ms (2) 100 84000000 stats=0:"wifi-data: active"
+          +7m26s270ms (2) 100 80000000 -wifi_radio stats=0:"wifi-data: inactive"
+          +7m51s712ms (2) 100 84000000 +wifi_radio wakeupap=u0a92:""
+          +7m51s759ms (2) 100 84000000 stats=0:"wifi-data: active"
+          +8m00s080ms (3) 100 c0000000 +wake_lock=1000:"*alarm*:TIME_TICK" -wifi_radio -wifi stats=0:"wifi-on"
+          +8m00s741ms (2) 100 c0000000 conn=1:"DISCONNECTED"
+          +8m00s741ms (2) 100 c0000000 stats=0:"wifi-state"
+          +8m05s081ms (2) 100 c0000000 stats=0:"wakelock-change"
+          +8m10s729ms (1) 100 c0000000 device_idle=light
+          +8m15s657ms (2) 100 c0000000 stats=0:"wakelock-change"
+          +9m00s740ms (2) 100 80000000 -wake_lock +longwake=1000:"ConnectivityService"
+          +9m00s756ms (2) 100 80000000 -longwake=1000:"ConnectivityService"
+          +9m05s756ms (2) 100 80000000 stats=0:"wakelock-change"
+         +10m41s475ms (2) 100 80000000 stats=0:"write"
+         +11m29s712ms (2) 100 c0000000 +wake_lock=1000:"*alarm*:TIME_TICK"
+         +11m29s715ms (1) 100 80000000 -wake_lock
+         +11m34s713ms (2) 100 80000000 stats=0:"wakelock-change"
+         +16m45s246ms (2) 099 80000000
+                 Details: cpu=14360u+35500s
+                          /proc/stat=18680 usr, 29020 sys, 90 io, 14170 irq, 3790 sirq, 3898300 idle (1.7% of 11h 0m 40s 500ms), PlatformIdleStat null
+, SubsystemPowerState null
+         +16m45s257ms (2) 099 80000000 stats=0:"wakelock-change"
+         +23m10s662ms (2) 099 c0000000 +wake_lock=1000:"*alarm*:com.android.server.action.NETWORK_STATS_POLL"
+         +23m10s759ms (1) 099 80000000 -wake_lock
+         +23m15s663ms (2) 099 80000000 stats=0:"wakelock-change"
+         +38m45s242ms (3) 099 c0000000 +wake_lock=1000:"*alarm*:TIME_TICK"
+         +38m45s312ms (1) 099 80000000 -wake_lock
+         +38m50s244ms (2) 099 80000000 stats=0:"wakelock-change"
+         +40m41s525ms (2) 099 80000000 stats=0:"write"
+         +57m21s512ms (3) 098 80000000
+                 Details: cpu=7730u+35410s
+                          /proc/stat=7540 usr, 23430 sys, 140 io, 25280 irq, 3980 sirq, 9505820 idle (0.6% of 1d 2h 34m 21s 900ms), PlatformIdleStat null
+, SubsystemPowerState null
+         +57m21s524ms (2) 098 80000000 stats=0:"wakelock-change"
+       +1h08m45s254ms (3) 098 c0000000 +wake_lock=1000:"*alarm*:TIME_TICK" device_idle=full
+       +1h08m48s442ms (2) 098 c0000000 temp=220
+       +1h08m50s743ms (2) 098 80000000 -wake_lock stats=0:"wakelock-change"
+       +1h08m59s112ms (2) 098 80000000 temp=210
+       +1h10m41s523ms (2) 098 80000000 stats=0:"write"
+       +1h10m43s646ms (2) 098 80000000 volt=4353
+       +1h27m47s648ms (3) 098 80000000 temp=220
+       +1h28m11s113ms (2) 098 80000000 temp=210
+       +1h28m21s772ms (2) 098 80000000 temp=220
+       +1h28m34s578ms (2) 098 80000000 temp=210
+       +1h28m45s244ms (2) 098 80000000 temp=220
+       +1h38m04s178ms (3) 097 80000000
+                 Details: cpu=7870u+34980s
+                          /proc/stat=7160 usr, 22080 sys, 110 io, 25260 irq, 3790 sirq, 9506780 idle (0.6% of 1d 2h 34m 11s 800ms), PlatformIdleStat null
+, SubsystemPowerState null
+       +1h38m04s191ms (2) 097 80000000 stats=0:"wakelock-change"
+       +1h40m41s564ms (2) 097 80000000 stats=0:"write"
+       +2h01m24s563ms (4) 097 c0000000 +wake_lock=1000:"*alarm*:TIME_TICK" device_idle=off pkgactive=u0a87:"com.android.providers.media.module"
+       +2h01m24s672ms (2) 097 c0000000 pkgactive=u0a89:"android.ext.services"
+       +2h01m24s674ms (2) 097 c0000000 pkgactive=u0a86:"com.android.systemui"
+       +2h01m27s691ms (2) 097 c0000000 +job=1000:"android/com.android.server.people.data.DataMaintenanceService"
+       +2h01m27s699ms (2) 097 c0000000 +job=1000:"android/com.android.server.PruneInstantAppsJobService"
+       +2h01m27s703ms (2) 097 c0000000 +job=1000:"android/com.android.server.net.watchlist.ReportWatchlistJobService"
+       +2h01m27s705ms (2) 097 c0000000 +job=1000:"android/com.android.server.pm.DynamicCodeLoggingService"
+       +2h01m27s717ms (2) 097 c0000000 -job=1000:"android/com.android.server.people.data.DataMaintenanceService"
+       +2h01m27s723ms (2) 097 c0000000 -job=1000:"android/com.android.server.net.watchlist.ReportWatchlistJobService"
+       +2h01m27s729ms (2) 097 c0000000 -job=1000:"android/com.android.server.PruneInstantAppsJobService"
+       +2h01m27s745ms (2) 097 c0000000 +job=1000:"android/com.android.server.net.watchlist.ReportWatchlistJobService"
+       +2h01m27s755ms (2) 097 c0000000 -job=1000:"android/com.android.server.net.watchlist.ReportWatchlistJobService"
+       +2h01m27s933ms (2) 097 c0000000 -job=1000:"android/com.android.server.pm.DynamicCodeLoggingService"
+       +2h01m27s939ms (2) 097 c0000000 +job=1000:"android/com.android.server.pm.DynamicCodeLoggingService"
+       +2h01m28s134ms (2) 097 c0000000 -job=1000:"android/com.android.server.pm.DynamicCodeLoggingService"
+       +2h01m29s564ms (2) 097 c0000000 stats=0:"wakelock-change"
+       +2h01m54s813ms (1) 097 80000000 -wake_lock device_idle=full
+       +2h01m59s749ms (2) 097 80000000 stats=0:"wakelock-change"
+       +2h10m41s623ms (2) 097 80000000 stats=0:"write"
+       +2h14m22s311ms (2) 097 80000000 volt=4332
+       +2h17m46s102ms (2) 097 80000000 screenwake=1000:"android.server.power:PLUGGED:true"
+       +2h17m46s103ms (3) 097 c0000000 +wake_lock=1000:"*vibrator*" stats=0:"battery-state"
+       +2h17m46s200ms (3) 097 c0100000 +screen device_idle=off active=1000:"charging"
+       +2h17m46s217ms (4) 097 c0180000 status=charging plug=usb volt=4331 +plugged +charging +usb_data stats=0:"screen-state"
+       +2h17m47s293ms (2) 097 c8180000 +wifi_scan +wifi wifi_suppl=disconn stats=0:"wifi-off"
+       +2h17m47s730ms (2) 097 c8180000 stats=0:"wifi-state"
+       +2h17m49s344ms (2) 097 c8180000 +job=1000:"com.android.providers.settings/.WriteFallbackSettingsFilesJobService"
+       +2h17m49s362ms (2) 097 c0180000 -wifi_scan wifi_suppl=associating -job=1000:"com.android.providers.settings/.WriteFallbackSettingsFilesJobService"
+       +2h17m50s215ms (1) 097 c0180000 wifi_suppl=associated
+       +2h17m50s232ms (1) 097 c0180000 wifi_suppl=4-way-handshake
+       +2h17m50s235ms (1) 097 c0180000 wifi_suppl=group-handshake
+       +2h17m50s261ms (2) 097 c4180000 +wifi_radio wifi_suppl=completed stats=0:"wifi-state"
+       +2h17m50s601ms (2) 097 c4180000 conn=1:"CONNECTED"
+       +2h18m09s690ms (1) 097 cc180000 +wifi_scan
+       +2h18m09s814ms (1) 097 c4180000 -wifi_scan
+       +2h18m29s702ms (1) 097 cc180000 +wifi_scan
+       +2h18m29s812ms (1) 097 c4180000 -wifi_scan
+       +2h18m46s112ms (2) 097 c4180000 volt=4392
+       +2h18m49s360ms (1) 097 c0180000 -wifi_radio
+       +2h18m56s352ms (1) 097 c4180000 +wifi_radio
+       +2h19m09s670ms (1) 097 cc180000 +wifi_scan
+       +2h19m09s778ms (1) 097 c4180000 -wifi_scan
+       +2h19m18s373ms (1) 097 c0180000 -wifi_radio
+       +2h19m43s561ms (1) 097 c4180000 +wifi_radio
+       +2h19m59s334ms (1) 097 c0180000 -wifi_radio
+       +2h20m02s509ms (1) 097 c4180000 +wifi_radio
+       +2h20m18s107ms (1) 097 c0180000 -wifi_radio
+       +2h20m29s707ms (1) 097 c8180000 +wifi_scan
+       +2h20m29s805ms (1) 097 c0180000 -wifi_scan
+       +2h21m02s515ms (1) 097 c4180000 +wifi_radio
+       +2h21m17s840ms (1) 097 c0180000 -wifi_radio
+       +2h22m02s625ms (1) 097 c4180000 +wifi_radio
+       +2h22m19s279ms (2) 097 c0180000 -wifi_radio stats=0:"dump"
+
+Per-PID Stats:
+  PID 390 wake time: +1m42s517ms
+  PID 8962 wake time: +1s879ms
+  PID 390 wake time: +6ms
+  PID 390 wake time: +21ms
+
+Discharge step durations:
+  #0: +40m42s666ms to 97 (screen-off, power-save-off)
+  #1: +40m36s266ms to 98 (screen-off, power-save-off, device-idle-off)
+  Estimated screen off time: 2d 19h 45m 46s 600ms 
+
+Daily stats:
+  Current start time: 2025-09-21-01-04-33
+  Next min deadline: 2025-09-22-01-00-00
+  Next max deadline: 2025-09-22-03-00-00
+  Current daily discharge step durations:
+    #0: +40m42s666ms to 97 (screen-off, power-save-off)
+    #1: +40m36s266ms to 98 (screen-off, power-save-off, device-idle-off)
+      Discharge total time: 2d 19h 45m 46s 600ms  (from 2 steps)
+      Discharge screen off time: 2d 19h 45m 46s 600ms  (from 2 steps)
+  Daily from 2025-09-20-15-15-09 to 2025-09-21-01-04-33:
+    Charge step durations:
+      #0: +9m55s200ms to 100 (screen-on, power-save-off, device-idle-off)
+      #1: +8m4s267ms to 99 (power-save-off, device-idle-off)
+      #2: +6m38s933ms to 98 (screen-on, power-save-off, device-idle-off)
+      #3: +5m28s533ms to 97 (screen-on, power-save-off, device-idle-off)
+      #4: +4m22s407ms to 96 (screen-on, power-save-off, device-idle-off)
+      #5: +3m37s598ms to 95 (screen-on, power-save-off, device-idle-off)
+        Charge total time: 10h 35m 15s 600ms  (from 6 steps)
+        Charge screen on time: 10h 0m 53s 400ms  (from 5 steps)
+    Package changes:
+      Update com.inkwriter.fromteacher vers=1
+      Update com.inkwriter.fromteacher vers=1
+      Update com.inkwriter.fromteacher vers=1
+      Update com.inkwriter.fromteacher vers=1
+      Update com.inkwriter.fromteacher vers=1
+      Update com.inkwriter.fromteacher vers=1
+      Update com.inkwriter.fromteacher vers=1
+      Update com.inkwriter.fromteacher vers=1
+      Update com.inkwriter.fromteacher vers=1
+      Update com.inkwriter.fromteacher vers=1
+      Update com.inkwriter.fromteacher vers=1
+      Update com.inkwriter.fromteacher vers=1
+  Daily from 2025-09-19-11-15-54 to 2025-09-20-15-15-09:
+    Discharge step durations:
+      #0: +4h7m14s5ms to 94 (power-save-off)
+      #1: +15m15s66ms to 95 (power-save-off, device-idle-off)
+      #2: +2h31m46s654ms to 96 (power-save-off)
+        Discharge total time: 9d 14h 8m 44s 100ms  (from 3 steps)
+  Daily from 2025-09-18-11-48-01 to 2025-09-19-11-15-54:
+    Discharge step durations:
+      #0: +4h7m37s972ms to 98 (power-save-off)
+        Discharge total time: 17d 4h 43m 17s 200ms  (from 1 steps)
+    Charge step durations:
+      #0: +10s684ms to 100 (screen-on, power-save-off, device-idle-off)
+      #1: +14s933ms to 99 (screen-on, power-save-off, device-idle-off)
+        Charge total time: 21m 20s 800ms  (from 2 steps)
+        Charge screen on time: 21m 20s 800ms  (from 2 steps)
+    Package changes:
+      Update com.inkwriter.fromteacher vers=1
+      Update com.inkwriter.fromteacher vers=1
+
+Statistics since last charge:
+  System starts: 0, currently on battery: false
+  Min learned battery capacity: 3600 mAh
+  Max learned battery capacity: 3600 mAh
+  Time on battery: 2h 17m 46s 217ms (96.8%) realtime, 2h 17m 46s 217ms (100.0%) uptime
+  Time on battery screen off: 2h 12m 46s 98ms (96.4%) realtime, 2h 12m 46s 99ms (96.4%) uptime
+  Time on battery screen doze: 0ms (0.0%)
+  Total run time: 2h 22m 19s 343ms realtime, 2h 22m 19s 343ms uptime
+  Charge time remaining: 1m 24s 0ms 
+  Discharge: 0 mAh
+  Screen off discharge: 0 mAh
+  Screen doze discharge: 0 mAh
+  Screen on discharge: 0 mAh
+  Device light doze discharge: 0 mAh
+  Device deep doze discharge: 0 mAh
+  Start clock time: 2025-09-21-11-09-30
+  Screen on: 5m 0s 119ms (3.6%) 1x, Interactive: 5m 0s 58ms (3.6%)
+  Screen brightnesses:
+    dark 5m 0s 119ms (100.0%)
+  Device light idling: 1h 0m 35s 137ms (44.0%) 1x
+  Idle mode light time: 1h 0m 34s 984ms (44.0%) 1x -- longest 1h 0m 34s 984ms 
+  Device full idling: 1h 9m 0s 334ms (50.1%) 1x
+  Idle mode full time: 1h 8m 30s 189ms (49.7%) 2x -- longest 52m 38s 802ms 
+  Connectivity changes: 2
+  Total partial wakelock time: 1m 41s 554ms
+
+  CONNECTIVITY POWER SUMMARY START
+  Logging duration for connectivity statistics: 2h 17m 46s 217ms 
+  Cellular Statistics:
+     Cellular kernel active time: 0ms (0.0%)
+     Cellular Sleep time:  0ms (0.0%)
+     Cellular Idle time:   0ms (0.0%)
+     Cellular Rx time:     0ms (0.0%)
+     Cellular Tx time:     
+       less than 0dBm:  0ms (0.0%)
+       0dBm to 8dBm:  0ms (0.0%)
+       8dBm to 15dBm:  0ms (0.0%)
+       15dBm to 20dBm:  0ms (0.0%)
+       above 20dBm:  0ms (0.0%)
+     Cellular data received: 0B
+     Cellular data sent: 0B
+     Cellular packets received: 0
+     Cellular packets sent: 0
+     Cellular Radio Access Technology: (no activity)
+     Cellular Rx signal strength (RSRP): (no activity)
+  Wifi Statistics:
+     Wifi kernel active time: 3m 58s 248ms (2.9%)
+     WiFi Scan time:  277ms (0.0%)
+     WiFi Sleep time:  2h 17m 16s 987ms (99.6%)
+     WiFi Idle time:   26s 31ms (0.3%)
+     WiFi Rx time:     3s 188ms (0.0%)
+     WiFi Tx time:     11ms (0.0%)
+     Wifi data received: 0B
+     Wifi data sent: 0B
+     Wifi packets received: 0
+     Wifi packets sent: 0
+     Wifi states:
+       disconn 2h 9m 45s 542ms (94.2%) 
+       sta 8m 0s 675ms (5.8%) 
+     Wifi supplicant states:
+       completed 2h 17m 46s 217ms (100.0%) 
+     Wifi Rx signal strength (RSSI):
+         great (greater than -55dBm): 2h 17m 46s 217ms (100.0%) 
+  GPS Statistics:
+     GPS signal quality (Top 4 Average CN0):
+      poor (less than 20 dBHz): 0ms (0.0%) 
+      good (greater than 20 dBHz): 0ms (0.0%) 
+  CONNECTIVITY POWER SUMMARY END
+
+  Bluetooth total received: 0B, sent: 0B
+  Bluetooth scan time: 0ms 
+     Bluetooth Idle time:   0ms (0.0%)
+     Bluetooth Rx time:     0ms (0.0%)
+     Bluetooth Tx time:     0ms (0.0%)
+
+  Device battery use since last full charge
+    Amount discharged (lower bound): 2
+    Amount discharged (upper bound): 3
+    Amount discharged while screen on: 0
+    Amount discharged while screen off: 3
+    Amount discharged while screen doze: 0
+
+  Estimated power use (mAh):
+    Capacity: 9000, Computed drain: 58.9, actual drain: 180-270
+    Unaccounted: 121 ( ) Including smearing: 0 ( ) Excluded from smearing
+    Screen: 20.2 Excluded from smearing
+    Idle: 19.7 Excluded from smearing
+    Uid 0: 18.7 ( wake=18.7 ) Excluded from smearing
+    Uid 1000: 0.258 ( wake=0.242 sensor=0.0167 ) Excluded from smearing
+    Wifi: 0.0137 ( wifi=0.0137 ) Including smearing: 0.0153 ( proportional=0.00162 )
+    Bluetooth: 0.000148 ( wake=0.000148 ) Including smearing: 0.000165 ( proportional=0.0000174 )
+    Uid u0a86: 0.0000238 ( wake=0.0000238 ) Excluded from smearing
+
+  All kernel wake locks:
+  Kernel Wake lock PowerManagerService.WakeLocks: 1m 41s 693ms (8 times) realtime
+  Kernel Wake lock battery: 653ms (688 times) realtime
+  Kernel Wake lock PowerManagerService.Display: 220ms (1 times) realtime
+  Kernel Wake lock PowerManagerService.Broadcasts: 206ms (2 times) realtime
+  Kernel Wake lock PowerManager.SuspendLockout: 111ms (0 times) realtime
+  Kernel Wake lock [timerfd]: 26ms (22 times) realtime
+
+  All partial wake locks:
+  Wake lock 1000 ConnectivityService: 57s 999ms (1 times) max=60017 actual=60017 realtime
+  Wake lock 1000 deviceidle_maint: 35s 96ms (2 times) max=30172 actual=35643 realtime
+  Wake lock 1000 ActivityManager-Sleep: 4s 947ms (1 times) max=4966 actual=4966 realtime
+  Wake lock 1000 *alarm*: 1s 654ms (7 times) max=3615 actual=4267 realtime
+  Wake lock 1000 WifiSleepPowerDown: 1s 245ms (2 times) max=2003 actual=3506 realtime
+  Wake lock 1000 deviceidle_going_idle: 207ms (3 times) max=222 actual=355 realtime
+  Wake lock 1000 *job*/android/com.android.server.pm.DynamicCodeLoggingService: 203ms (2 times) max=221 actual=415 realtime
+  Wake lock 1000 NetworkStats: 110ms (5 times) max=64 actual=261 realtime
+  Wake lock 1002 bluetooth_timer: 63ms (20 times) max=195 actual=251 realtime
+  Wake lock u0a86 *alarm*: 11ms (1 times) max=21 actual=21 realtime
+  Wake lock 1000 WifiSuspend: 9ms (1 times) max=18 actual=18 realtime
+  Wake lock 1000 *job*/android/com.android.server.PruneInstantAppsJobService: 5ms (1 times) max=18 actual=18 realtime
+  Wake lock 1000 *job*/android/com.android.server.net.watchlist.ReportWatchlistJobService: 4ms (2 times) max=12 actual=16 realtime
+  Wake lock 1000 *vibrator*: 2ms (1 times) max=2 realtime
+  Wake lock 1000 *job*/android/com.android.server.people.data.DataMaintenanceService: 2ms (1 times) max=7 actual=7 realtime
+
+  CPU freqs: 216000 312000 408000 600000 816000 1104000 1416000 1608000 1800000
+
+  0:
+    Total cpu time: u=8s 855ms s=1m 1s 252ms 
+    Total cpu time per freq: 48968 1749 323 108 83 2730 33 22 280
+    Total screen-off cpu time per freq: 42615 1339 245 60 73 2636 14 16 266
+    Proc kworker/3:0H-kblockd:
+      CPU: 0ms usr + 100ms krn ; 0ms fg
+    Proc kworker/u8:2:
+      CPU: 0ms usr + 1s 710ms krn ; 0ms fg
+    Proc kworker/u8:1:
+      CPU: 0ms usr + 21s 540ms krn ; 0ms fg
+    Proc kworker/3:2H:
+      CPU: 0ms usr + 270ms krn ; 0ms fg
+    Proc kworker/2:2H:
+      CPU: 0ms usr + 50ms krn ; 0ms fg
+    Proc kworker/0:2H:
+      CPU: 0ms usr + 30ms krn ; 0ms fg
+    Proc kworker/0:0H:
+      CPU: 0ms usr + 10ms krn ; 0ms fg
+    Proc kworker/1:0H-kblockd:
+      CPU: 0ms usr + 40ms krn ; 0ms fg
+    Proc kworker/2:1H-kblockd:
+      CPU: 0ms usr + 40ms krn ; 0ms fg
+    Proc kworker/0:3H-mmc_complete:
+      CPU: 0ms usr + 30ms krn ; 0ms fg
+    Proc storaged:
+      CPU: 1s 190ms usr + 1s 510ms krn ; 0ms fg
+    Proc kworker/1:2-events:
+      CPU: 0ms usr + 1s 450ms krn ; 0ms fg
+    Proc dhd_rxf:
+      CPU: 0ms usr + 20ms krn ; 0ms fg
+    Proc dhd_dpc:
+      CPU: 0ms usr + 2s 220ms krn ; 0ms fg
+    Proc kworker/0:0H-mmc_complete:
+      CPU: 0ms usr + 20ms krn ; 0ms fg
+    Proc migration/3:
+      CPU: 0ms usr + 110ms krn ; 0ms fg
+    Proc migration/2:
+      CPU: 0ms usr + 70ms krn ; 0ms fg
+    Proc migration/1:
+      CPU: 0ms usr + 90ms krn ; 0ms fg
+    Proc migration/0:
+      CPU: 0ms usr + 120ms krn ; 0ms fg
+    Proc ksoftirqd/3:
+      CPU: 0ms usr + 10ms krn ; 0ms fg
+    Proc ksoftirqd/2:
+      CPU: 0ms usr + 10ms krn ; 0ms fg
+    Proc ksoftirqd/1:
+      CPU: 0ms usr + 20ms krn ; 0ms fg
+    Proc ksoftirqd/0:
+      CPU: 0ms usr + 90ms krn ; 0ms fg
+    Proc kworker/1:2H-kblockd:
+      CPU: 0ms usr + 30ms krn ; 0ms fg
+    Proc 1-0022:
+      CPU: 0ms usr + 70ms krn ; 0ms fg
+    Proc irq/87-1-0024:
+      CPU: 0ms usr + 60ms krn ; 0ms fg
+    Proc dhd_watchdog_th:
+      CPU: 0ms usr + 330ms krn ; 0ms fg
+    Proc kworker/2:2-events_freezable:
+      CPU: 0ms usr + 130ms krn ; 0ms fg
+    Proc kthreadd:
+      CPU: 0ms usr + 30ms krn ; 0ms fg
+    Proc kworker/1:1-rcu_gp:
+      CPU: 0ms usr + 2s 160ms krn ; 0ms fg
+    Proc kworker/0:2H-mmc_complete:
+      CPU: 0ms usr + 20ms krn ; 0ms fg
+    Proc kworker/3:2-events_freezable:
+      CPU: 70ms usr + 2s 890ms krn ; 0ms fg
+    Proc rcu_sched:
+      CPU: 0ms usr + 10ms krn ; 0ms fg
+    Proc rcu_preempt:
+      CPU: 0ms usr + 510ms krn ; 0ms fg
+    Proc vold:
+      CPU: 140ms usr + 330ms krn ; 0ms fg
+    Proc netd:
+      CPU: 570ms usr + 530ms krn ; 0ms fg
+    Proc init:
+      CPU: 460ms usr + 550ms krn ; 0ms fg
+    Proc kworker/u8:0-rk817-bat-monitor-wq:
+      CPU: 0ms usr + 12s 130ms krn ; 0ms fg
+    Proc ebc_task:
+      CPU: 0ms usr + 150ms krn ; 0ms fg
+    Proc ueventd:
+      CPU: 6s 330ms usr + 840ms krn ; 0ms fg
+    Proc kworker/0:2-pm:
+      CPU: 0ms usr + 1s 480ms krn ; 0ms fg
+    Proc iptables-restore:
+      CPU: 0ms usr + 30ms krn ; 0ms fg
+    Proc kauditd:
+      CPU: 0ms usr + 20ms krn ; 0ms fg
+    Proc ion_system_heap:
+      CPU: 0ms usr + 20ms krn ; 0ms fg
+    Proc cfinteractive:
+      CPU: 0ms usr + 640ms krn ; 0ms fg
+    Proc ip6tables-restore:
+      CPU: 20ms usr + 10ms krn ; 0ms fg
+    Proc f2fs_discard-17:
+      CPU: 0ms usr + 100ms krn ; 0ms fg
+    Proc android.hardware.power-service.rockchip:
+      CPU: 0ms usr + 20ms krn ; 0ms fg
+    Proc f2fs_gc-179:16:
+      CPU: 0ms usr + 540ms krn ; 0ms fg
+    Proc kconsole:
+      CPU: 0ms usr + 330ms krn ; 0ms fg
+    Proc kworker/u9:1-kbase_pm_poweroff_wait:
+      CPU: 0ms usr + 10ms krn ; 0ms fg
+    Proc kworker/u8:1-flush-179:0:
+      CPU: 0ms usr + 7s 190ms krn ; 0ms fg
+    Proc kworker/3:0-events_freezable:
+      CPU: 0ms usr + 240ms krn ; 0ms fg
+  1000:
+    User activity: 2 other
+    Wake lock ActivityManager-Sleep: 4s 947ms partial (1 times) max=4966 actual=4966 realtime
+    Wake lock *job*/android/com.android.server.net.watchlist.ReportWatchlistJobService: 4ms partial (2 times) max=12 actual=16 realtime
+    Wake lock WifiSuspend: 9ms partial (1 times) max=18 actual=18 realtime
+    Wake lock *alarm*: 1s 654ms partial (7 times) max=3615 actual=4267 realtime
+    Wake lock *job*/android/com.android.server.pm.DynamicCodeLoggingService: 203ms partial (2 times) max=221 actual=415 realtime
+    Wake lock *vibrator*: 2ms partial (1 times) max=2 realtime
+    Wake lock NetworkStats: 110ms partial (5 times) max=64 actual=261 realtime
+    Wake lock *job*/com.android.providers.settings/.WriteFallbackSettingsFilesJobService realtime
+    Wake lock *job*/android/com.android.server.people.data.DataMaintenanceService: 2ms partial (1 times) max=7 actual=7 realtime
+    Wake lock *job*/android/com.android.server.PruneInstantAppsJobService: 5ms partial (1 times) max=18 actual=18 realtime
+    Wake lock WifiSleepPowerDown: 1s 245ms partial (2 times) max=2003 actual=3506 realtime
+    Wake lock NetworkTimeUpdateService realtime
+    Wake lock deviceidle_maint: 35s 96ms partial (2 times) max=30172 actual=35643 realtime
+    Wake lock timedetector.TimeDetectorStrategyCallbackImpl realtime
+    Wake lock ConnectivityService: 57s 999ms partial (1 times) max=60017 actual=60017 realtime
+    Wake lock deviceidle_going_idle: 207ms partial (3 times) max=222 actual=355 realtime
+    TOTAL wake: 1m 41s 483ms blamed partial, 1m 41s 554ms actual partial realtime
+    Job android/com.android.server.PruneInstantAppsJobService: 30ms realtime (1 times)
+    Job com.android.providers.settings/.WriteFallbackSettingsFilesJobService: (not used)
+    Job android/com.android.server.net.watchlist.ReportWatchlistJobService: 30ms realtime (2 times)
+    Job android/com.android.server.people.data.DataMaintenanceService: 26ms realtime (1 times)
+    Job android/com.android.server.pm.DynamicCodeLoggingService: 423ms realtime (2 times)
+    Job Completions android/com.android.server.PruneInstantAppsJobService: canceled(1x)
+    Job Completions android/com.android.server.net.watchlist.ReportWatchlistJobService: canceled(2x)
+    Job Completions android/com.android.server.people.data.DataMaintenanceService: canceled(1x)
+    Job Completions android/com.android.server.pm.DynamicCodeLoggingService: canceled(2x)
+    Sensor 0: 5m 0s 176ms realtime (0 times)
+    Vibrator: 640ms realtime (1 times)
+    Foreground for: 2h 17m 46s 217ms 
+    Total running: 2h 17m 46s 217ms 
+    Total cpu time: u=27s 672ms s=1m 12s 250ms 
+    Total cpu time per freq: 101045 4288 1340 621 520 5195 185 204 1900
+    Total screen-off cpu time per freq: 83844 3303 992 412 432 4802 110 150 1868
+    Proc com.supernote.document:
+      CPU: 4s 80ms usr + 50s 950ms krn ; 0ms fg
+    Proc com.ratta.supernote.setupwizard:
+      CPU: 30ms usr + 30ms krn ; 0ms fg
+    Proc servicemanager:
+      CPU: 1s 70ms usr + 20ms krn ; 0ms fg
+    Proc com.android.settings:
+      CPU: 10ms usr + 10ms krn ; 0ms fg
+    Proc android.system.suspend@1.0-service:
+      CPU: 190ms usr + 730ms krn ; 0ms fg
+    Proc com.ratta.supernote.browser:
+      CPU: 1s 90ms usr + 220ms krn ; 0ms fg
+    Proc android.hardware.graphics.allocator@4.0-service:
+      CPU: 0ms usr + 30ms krn ; 0ms fg
+    Proc com.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0:
+      CPU: 510ms usr + 100ms krn ; 0ms fg
+    Proc com.ratta.supernote.launcher:
+      CPU: 640ms usr + 250ms krn ; 0ms fg
+    Proc android.hardware.graphics.composer@2.1-service:
+      CPU: 50ms usr + 110ms krn ; 0ms fg
+    Proc surfaceflinger:
+      CPU: 270ms usr + 410ms krn ; 0ms fg
+    Proc system:
+      CPU: 12s 530ms usr + 12s 70ms krn ; 0ms fg
+    Proc android.hardware.health@2.1-service:
+      CPU: 1s 370ms usr + 7s 50ms krn ; 0ms fg
+    Proc hwservicemanager:
+      CPU: 250ms usr + 260ms krn ; 0ms fg
+    Proc android.hardware.sensors@1.0-service:
+      CPU: 1s 360ms usr + 3s 240ms krn ; 0ms fg
+    Proc com.ratta.settings:
+      CPU: 60ms usr + 40ms krn ; 0ms fg
+    Proc vndservicemanager:
+      CPU: 130ms usr + 210ms krn ; 0ms fg
+    Apk com.ratta.supernote.launcher:
+      Service com.ratta.supernote.wifip2p.service.WifiP2PService:
+        Created for: 0ms uptime
+        Starts: 1, launches: 1
+    Apk com.android.providers.settings:
+      (nothing executed)
+    Apk android:
+      Wakeup alarm *walarm*:WifiSleepController.TimeoutForWifiSleep: 1 times
+      Wakeup alarm *walarm*:WriteBufferAlarm: 1 times
+      Wakeup alarm *walarm*:DeviceIdleController.deep: 3 times
+      Wakeup alarm *walarm*:user_timeout_action: 0 times
+      Wakeup alarm *walarm*:DeviceIdleController.light: 3 times
+      Service com.android.server.people.data.DataMaintenanceService:
+        Created for: 0ms uptime
+        Starts: 0, launches: 1
+      Service com.android.server.net.watchlist.ReportWatchlistJobService:
+        Created for: 0ms uptime
+        Starts: 0, launches: 2
+      Service com.android.server.pm.DynamicCodeLoggingService:
+        Created for: 0ms uptime
+        Starts: 0, launches: 2
+      Service com.android.server.PruneInstantAppsJobService:
+        Created for: 0ms uptime
+        Starts: 0, launches: 1
+  1001:
+    Foreground for: 2h 17m 46s 217ms 
+    Total running: 2h 17m 46s 217ms 
+    Total cpu time: u=31ms s=19ms 
+    Total cpu time per freq: 0 6 2 0 1 17 0 3 24
+    Total screen-off cpu time per freq: 0 6 2 0 1 17 0 0 22
+    Proc com.android.phone:
+      CPU: 30ms usr + 20ms krn ; 0ms fg
+  1002:
+    Wake lock bluetooth_timer: 63ms partial (20 times) max=195 actual=251 realtime
+    Foreground for: 8m 2s 868ms 
+    Background for: 114ms 
+    Cached for: 1ms 
+    Total running: 8m 2s 983ms 
+    Total cpu time: u=167ms s=119ms 
+    Total cpu time per freq: 66 47 15 16 25 65 28 34 77
+    Total screen-off cpu time per freq: 49 31 13 16 25 63 27 33 77
+    Proc com.android.bluetooth:
+      CPU: 30ms usr + 20ms krn ; 0ms fg
+    Proc android.hardware.bluetooth@1.0-service:
+      CPU: 0ms usr + 20ms krn ; 0ms fg
+    Apk com.android.bluetooth:
+      Service com.android.bluetooth.avrcpcontroller.AvrcpControllerService:
+        Created for: 0ms uptime
+        Starts: 1, launches: 1
+      Service com.android.bluetooth.gatt.GattService:
+        Created for: 0ms uptime
+        Starts: 1, launches: 1
+      Service com.android.bluetooth.btservice.AdapterService:
+        Created for: 0ms uptime
+        Starts: 0, launches: 1
+      Service com.android.bluetooth.avrcp.AvrcpTargetService:
+        Created for: 0ms uptime
+        Starts: 1, launches: 1
+      Service com.android.bluetooth.hid.HidHostService:
+        Created for: 0ms uptime
+        Starts: 1, launches: 1
+      Service com.android.bluetooth.hfp.HeadsetService:
+        Created for: 0ms uptime
+        Starts: 1, launches: 1
+      Service com.android.bluetooth.hid.HidDeviceService:
+        Created for: 0ms uptime
+        Starts: 1, launches: 1
+      Service com.android.bluetooth.a2dp.A2dpService:
+        Created for: 0ms uptime
+        Starts: 1, launches: 1
+  1010:
+    Wifi Running: 0ms (0.0%)
+    Full Wifi Lock: 0ms (0.0%)
+    Wifi Scan (blamed): 331ms (0.0%) 3x
+    Wifi Scan (actual): 331ms (0.0%) 3x
+    Background Wifi Scan: 0ms (0.0%) 0x
+       WiFi Scan time:  0ms (0.0%)
+       WiFi Sleep time:  2h 17m 45s 876ms (100.0%)
+       WiFi Idle time:   0ms (0.0%)
+       WiFi Rx time:     331ms (0.0%)
+       WiFi Tx time:     10ms (0.0%)
+    Total cpu time: u=491ms s=1s 622ms 
+    Total cpu time per freq: 1267 199 78 60 19 29 4 2 3
+    Total screen-off cpu time per freq: 46 60 34 23 19 18 0 0 3
+    Proc android.hardware.wifi@1.0-service:
+      CPU: 320ms usr + 1s 160ms krn ; 0ms fg
+    Proc wpa_supplicant:
+      CPU: 10ms usr + 20ms krn ; 0ms fg
+    Proc wificond:
+      CPU: 170ms usr + 450ms krn ; 0ms fg
+  1013:
+    Total cpu time: u=16ms s=8ms 
+    Total cpu time per freq: 0 0 2 0 0 4 9 0 15
+    Total screen-off cpu time per freq: 0 0 2 0 0 0 0 0 15
+    Proc mediaserver:
+      CPU: 10ms usr + 10ms krn ; 0ms fg
+    Proc media.metrics:
+      CPU: 10ms usr + 0ms krn ; 0ms fg
+  1036:
+    Total cpu time: u=816ms s=759ms 
+    Total cpu time per freq: 798 157 25 31 21 113 9 5 408
+    Total screen-off cpu time per freq: 720 131 16 11 18 95 6 4 407
+    Proc logd:
+      CPU: 700ms usr + 880ms krn ; 0ms fg
+  1040:
+    Total cpu time: u=9ms s=5ms 
+    Total cpu time per freq: 0 0 0 0 0 1 9 0 4
+    Total screen-off cpu time per freq: 0 0 0 0 0 0 0 0 4
+    Proc media.extractor:
+      CPU: 20ms usr + 10ms krn ; 0ms fg
+  1041:
+    Total cpu time: u=3ms s=3ms 
+    Total cpu time per freq: 1 0 0 0 1 0 2 0 3
+    Total screen-off cpu time per freq: 1 0 0 0 1 0 0 0 3
+    (nothing executed)
+  1046:
+    Total cpu time: u=0ms s=0ms 
+    Total cpu time per freq: 0 0 0 0 0 0 1 0 0
+    Proc media.swcodec:
+      CPU: 0ms usr + 10ms krn ; 0ms fg
+  1047:
+    Total cpu time: u=0ms s=1ms 
+    Total cpu time per freq: 1 0 0 0 0 0 0 0 0
+    Total screen-off cpu time per freq: 1 0 0 0 0 0 0 0 0
+    (nothing executed)
+  1066:
+    Total cpu time: u=77ms s=125ms 
+    Total cpu time per freq: 127 6 3 4 3 17 1 5 14
+    Total screen-off cpu time per freq: 42 3 2 3 3 16 1 5 13
+    Proc statsd:
+      CPU: 70ms usr + 130ms krn ; 0ms fg
+  1068:
+    Foreground for: 2h 17m 46s 217ms 
+    Total running: 2h 17m 46s 217ms 
+    Total cpu time: u=0ms s=0ms 
+  1069:
+    Total cpu time: u=0ms s=5ms 
+    Total cpu time per freq: 0 0 2 0 2 0 0 0 3
+    Total screen-off cpu time per freq: 0 0 2 0 2 0 0 0 3
+    (nothing executed)
+  1073:
+    Wake lock *alarm* realtime
+    Foreground for: 2h 17m 46s 217ms 
+    Total running: 2h 17m 46s 217ms 
+    Total cpu time: u=843ms s=329ms 
+    Total cpu time per freq: 785 115 48 5 10 134 24 0 108
+    Total screen-off cpu time per freq: 268 49 39 5 10 81 17 0 86
+    Proc com.android.networkstack.process:
+      CPU: 860ms usr + 330ms krn ; 0ms fg
+  2000:
+    Total cpu time: u=56ms s=75ms 
+    Total cpu time per freq: 19 84 5 1 0 3 0 1 1
+    Total screen-off cpu time per freq: 15 75 3 1 0 3 0 1 1
+    Proc adbd:
+      CPU: 50ms usr + 80ms krn ; 0ms fg
+  9999:
+    Total cpu time: u=91ms s=117ms 
+    Total cpu time per freq: 235 1 0 0 0 0 0 0 0
+    Total screen-off cpu time per freq: 227 1 0 0 0 0 0 0 0
+    Proc traced_probes:
+      CPU: 50ms usr + 50ms krn ; 0ms fg
+    Proc traced:
+      CPU: 40ms usr + 70ms krn ; 0ms fg
+  u0a63:
+    Cached for: 2h 17m 46s 217ms 
+    Total running: 2h 17m 46s 217ms 
+    Total cpu time: u=0ms s=0ms 
+    Total cpu time per freq: 0 0 0 0 0 0 0 0 1
+    Total screen-off cpu time per freq: 0 0 0 0 0 0 0 0 1
+    Proc android.process.media:
+      CPU: 0ms usr + 10ms krn ; 0ms fg
+    Apk com.android.mtp:
+      Service com.android.mtp.MtpService:
+        Created for: 0ms uptime
+        Starts: 1, launches: 1
+  u0a66:
+    Cached for: 2h 17m 46s 217ms 
+    Total running: 2h 17m 46s 217ms 
+    Total cpu time: u=0ms s=0ms 
+  u0a67:
+    Cached for: 2h 17m 46s 217ms 
+    Total running: 2h 17m 46s 217ms 
+    Total cpu time: u=0ms s=0ms 
+  u0a71:
+    Cached for: 2h 17m 46s 217ms 
+    Total running: 2h 17m 46s 217ms 
+    Total cpu time: u=0ms s=0ms 
+  u0a83:
+    Cached for: 2h 17m 46s 217ms 
+    Total running: 2h 17m 46s 217ms 
+    Total cpu time: u=0ms s=0ms 
+    Total cpu time per freq: 0 0 0 0 0 0 0 0 1
+    Total screen-off cpu time per freq: 0 0 0 0 0 0 0 0 1
+  u0a86:
+    Wake lock *alarm*: 11ms partial (1 times) max=21 actual=21 realtime
+    Foreground for: 2h 17m 46s 217ms 
+    Total running: 2h 17m 46s 217ms 
+    Total cpu time: u=3s 544ms s=1s 405ms 
+    Total cpu time per freq: 1091 2963 437 115 25 162 3 14 172
+    Total screen-off cpu time per freq: 907 2631 300 89 19 148 3 9 171
+    Proc com.android.systemui:
+      CPU: 3s 510ms usr + 1s 410ms krn ; 0ms fg
+    Apk com.android.systemui:
+      Wakeup alarm *walarm*:com.android.internal.policy.impl.PhoneWindowManager.DELAYED_KEYGUARD: 1 times
+  u0a87:
+    Jobs deferred on launch times=1, count=0, totalLatencyMs=67127292, <3600000ms=0 <7200000ms=0 <14400000ms=0 <28800000ms=0 <9223372036854775807ms=1 
+    Foreground for: 2h 17m 46s 217ms 
+    Total running: 2h 17m 46s 217ms 
+    Total cpu time: u=2ms s=1ms 
+    Total cpu time per freq: 2 0 0 0 0 1 0 0 0
+    Total screen-off cpu time per freq: 2 0 0 0 0 0 0 0 0
+  u0a88:
+    Cached for: 2h 17m 46s 217ms 
+    Total running: 2h 17m 46s 217ms 
+    Total cpu time: u=0ms s=0ms 
+    Total cpu time per freq: 0 0 0 0 0 0 0 0 1
+    Total screen-off cpu time per freq: 0 0 0 0 0 0 0 0 1
+  u0a89:
+    Foreground for: 2h 17m 46s 217ms 
+    Total running: 2h 17m 46s 217ms 
+    Total cpu time: u=0ms s=0ms 
+    Proc android.ext.services:
+      CPU: 10ms usr + 0ms krn ; 0ms fg
+  u0a92:
+    WiFi AP wakeups: 10
+    Foreground activities: 2h 17m 46s 217ms realtime (0 times) (running)
+    Top for: 5m 0s 190ms 
+    Top Sleeping for: 2h 12m 46s 27ms 
+    Total running: 2h 17m 46s 217ms 
+    Total cpu time: u=210ms s=73ms 
+    Total cpu time per freq: 175 6 3 4 1 1 0 0 100
+    Total screen-off cpu time per freq: 170 2 0 0 0 1 0 0 100
+    Proc com.inkwriter.fromteacher:
+      CPU: 210ms usr + 70ms krn ; 140ms fg
+
+Total cpu time reads: 0
+Batched cpu time reads: 0
+Batching Duration (min): 1421
+All UID cpu time reads since the later of device start or stats reset: 92
+UIDs removed since the later of device start or stats reset: 0
+--------- 0.099s was the duration of dumpsys batterystats, ending at: 2025-09-21 13:31:49
+-------------------------------------------------------------------------------

@@ -1,0 +1,78 @@
+=================================
+INTENT HANDLERS AND ACTIVITIES
+=================================
+
+LAUNCHER CONFIGURATION
+======================
+Current Home/Launcher Apps:
+1. com.ratta.supernote.background/.MainActivity
+   - Primary Supernote launcher
+   - Handles HOME intent category
+   - Set as always preferred
+
+2. com.android.settings/.FallbackHome
+   - Android fallback launcher
+   - Used when primary launcher is unavailable
+
+CUSTOM LAUNCHER INSTALLATION
+============================
+To set a custom launcher:
+1. The device does support HOME intent category
+2. Install your launcher APK via: adb install launcher.apk
+3. On next home button press, Android should show a launcher picker
+4. Select your launcher and optionally set as default
+5. If no picker appears, use: adb shell cmd package set-home-activity com.your.launcher/.MainActivity
+
+Note: The Supernote launcher is deeply integrated with the E-Ink display and note-taking functionality.
+Replacing it may result in loss of some device-specific features.
+
+INTENT RESOLUTION ANALYSIS
+==========================
+Note: The resolve-activity commands returned "No activity found" for most standard intents.
+This suggests the device has a highly customized Android configuration with limited standard intent handlers.
+
+Key observations from package analysis:
+1. Limited standard Android activities
+2. Most functionality provided by com.ratta.* packages
+3. Document handling likely through com.ratta.reader
+4. File management through com.ratta.supernote.filemanager
+
+ACTIVITY COMPONENTS (from package dump)
+=======================================
+Key Supernote Activities:
+- com.ratta.supernote.newnote: Main note-taking application
+- com.ratta.reader: Document reader (PDF, EPUB support)
+- com.ratta.supernote.filemanager: File browser
+- com.ratta.supernote.email: Email client
+- com.ratta.supernote.inbox: Notification/task inbox
+- com.ratta.calendar: Calendar application
+- com.ratta.settings: Device settings
+- com.ratta.supernote.screencast: Screen mirroring
+
+CONTENT PROVIDERS
+=================
+Based on installed packages, likely content providers:
+- Media files: com.android.providers.media.MediaProvider
+- Downloads: com.android.providers.downloads.DownloadProvider
+- Documents: com.android.documentsui (SAF support)
+- Supernote files: Likely internal to com.ratta.supernote.* apps
+
+RECOMMENDATIONS FOR LMS INTEGRATION
+===================================
+1. File Access:
+   - Use Storage Access Framework (SAF) via ACTION_OPEN_DOCUMENT
+   - Direct file access to /sdcard/Supernote/ directory
+   - Consider com.ratta.supernote.filemanager integration
+
+2. Note Creation:
+   - No standard ACTION_CREATE_DOCUMENT handler detected
+   - May need to create files directly and use file manager
+   - Investigate com.ratta.supernote.newnote for intent extras
+
+3. Document Viewing:
+   - com.ratta.reader likely handles PDF/EPUB viewing
+   - Test with content:// URIs for document access
+
+4. Background Services:
+   - Standard Android service framework available
+   - E-Ink display may require special refresh handling

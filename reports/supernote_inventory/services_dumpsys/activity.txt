@@ -1,0 +1,1775 @@
+Service: activity
+==================================================
+
+ACTIVITY MANAGER SETTINGS (dumpsys activity settings) activity_manager_constants:
+  max_cached_processes=32
+  background_settle_time=60000
+  fgservice_min_shown_time=2000
+  fgservice_min_report_time=3000
+  fgservice_screen_on_before_time=1000
+  fgservice_screen_on_after_time=5000
+  content_provider_retain_time=20000
+  gc_timeout=5000
+  gc_min_interval=60000
+  force_bg_check_on_restricted=true
+  full_pss_min_interval=1200000
+  full_pss_lowered_interval=300000
+  power_check_interval=300000
+  power_check_max_cpu_1=25
+  power_check_max_cpu_2=25
+  power_check_max_cpu_3=10
+  power_check_max_cpu_4=2
+  service_usage_interaction_time=1800000
+  usage_stats_interaction_interval=7200000
+  service_restart_duration=1000
+  service_reset_run_duration=60000
+  service_restart_duration_factor=4
+  service_min_restart_time_between=10000
+  service_max_inactivity=1800000
+  service_bg_start_timeout=15000
+  service_bg_activity_start_timeout=10000
+  service_crash_restart_duration=1800000
+  service_crash_max_retry=16
+  process_start_async=true
+  memory_info_throttle_time=300000
+  top_to_fgs_grace_duration=15000
+  imperceptible_kill_exempt_proc_states=[0, 1, 2, 4, 12]
+  imperceptible_kill_exempt_packages=[]
+  min_assoc_log_duration=300000
+  fgs_start_foreground_timeout=10000
+
+  CUR_MAX_CACHED_PROCESSES=32
+  CUR_MAX_EMPTY_PROCESSES=16
+  CUR_TRIM_EMPTY_PROCESSES=8
+  CUR_TRIM_CACHED_PROCESSES=5
+  OOMADJ_UPDATE_QUICK=true
+CachedAppOptimizer settings
+  use_compaction=false
+  compact_action_1=file
+  compact_action_2=all
+  compact_throttle_1=5000
+  compact_throttle_2=10000
+  compact_throttle_3=500
+  compact_throttle_4=10000
+  compact_throttle_5=600000
+  compact_throttle_6=600000
+  compact_statsd_sample_rate=0.1
+  compact_full_rss_throttle_kb=12000
+  compact_full_delta_rss_throttle_kb=8000
+  compact_proc_state_throttle=[11]
+  0 some, 0 full, 0 persistent, 0 BFGS compactions.
+  Tracking last compaction stats for 0 processes.
+ use_freezer=false
+  freeze_statsd_sample_rate=0.1
+
+-------------------------------------------------------------------------------
+ACTIVITY MANAGER ALLOWED ASSOCIATION STATE (dumpsys activity allowed-associations)
+  (No association restrictions)
+
+-------------------------------------------------------------------------------
+ACTIVITY MANAGER PENDING INTENTS (dumpsys activity intents)
+  * com.android.providers.downloads: 4 items
+    #0: PendingIntentRecord{a08f04 com.android.providers.downloads broadcastIntent (whitelist: be0eea4:+30s0ms)}
+      uid=10063 packageName=com.android.providers.downloads featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=android.intent.action.DOWNLOAD_HIDE dat=content://downloads/all_downloads/1 flg=0x10000000 cmp=com.android.providers.downloads/.DownloadReceiver
+      whitelistDuration=be0eea4:+30s0ms
+    #1: PendingIntentRecord{5f15636 com.android.providers.downloads broadcastIntent (whitelist: be0eea4:+30s0ms)}
+      uid=10063 packageName=com.android.providers.downloads featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=android.intent.action.DOWNLOAD_LIST dat=active-dl:/1%3Acom.inkwriter.fromteacher flg=0x10000000 cmp=com.android.providers.downloads/.DownloadReceiver (has extras)
+      whitelistDuration=be0eea4:+30s0ms
+    #2: PendingIntentRecord{1084ced com.android.providers.downloads broadcastIntent (whitelist: be0eea4:+30s0ms)}
+      uid=10063 packageName=com.android.providers.downloads featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=android.intent.action.DOWNLOAD_OPEN dat=content://downloads/all_downloads/1 flg=0x10000000 cmp=com.android.providers.downloads/.DownloadReceiver (has extras)
+      whitelistDuration=be0eea4:+30s0ms
+    #3: PendingIntentRecord{3ca5937 com.android.providers.downloads broadcastIntent (whitelist: be0eea4:+30s0ms)}
+      uid=10063 packageName=com.android.providers.downloads featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=android.intent.action.DOWNLOAD_CANCEL dat=cancel-dl:/1%3Acom.inkwriter.fromteacher flg=0x10000000 cmp=com.android.providers.downloads/.DownloadReceiver (has extras)
+      whitelistDuration=be0eea4:+30s0ms
+  * android: 24 items
+    #0: PendingIntentRecord{20f4e1c android startActivity}
+      uid=1000 packageName=android featureId=null type=startActivity flags=0x4000000
+      requestIntent=act=android.settings.HARD_KEYBOARD_SETTINGS flg=0x14200000 (has extras)
+    #1: PendingIntentRecord{d78ccb1 android broadcastIntent}
+      uid=1000 packageName=android featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=android.app.backup.intent.INIT flg=0x40000000
+    #2: PendingIntentRecord{cb34596 android broadcastIntent}
+      uid=1000 packageName=android featureId=null type=broadcastIntent flags=0x0
+      requestCode=1 requestResolvedType=null
+      requestIntent=act=ScheduleConditionProvider.EVALUATE flg=0x10000000 (has extras)
+      sent=true canceled=false
+    #3: PendingIntentRecord{f8c8517 android broadcastIntent}
+      uid=1000 packageName=android featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=com.android.system.nouserinteractive flg=0x1000000
+    #4: PendingIntentRecord{62bdd04 android broadcastIntent}
+      uid=1000 packageName=android featureId=null type=broadcastIntent flags=0x0
+      requestCode=1 requestResolvedType=null
+      requestIntent=act=EventConditionProvider.EVALUATE flg=0x10000000 (has extras)
+      sent=true canceled=false
+    #5: PendingIntentRecord{31c82ed android broadcastIntent}
+      uid=1000 packageName=android featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=WifiSleepController.TimeoutForWifiSleep
+      sent=true canceled=false
+    #6: PendingIntentRecord{3562522 android broadcastIntent}
+      uid=1000 packageName=android featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=poweroff_timeout_action flg=0x1000000
+    #7: PendingIntentRecord{bc46cee android broadcastIntent}
+      uid=1000 packageName=android featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=com.android.server.wifi.wakeup.DISMISS_NOTIFICATION pkg=android
+    #8: PendingIntentRecord{dec7659 android startActivity}
+      uid=1000 packageName=android featureId=null type=startActivity flags=0x0
+      requestIntent=act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 cmp=com.android.settings/.Settings$UsbDetailsActivity
+    #9: PendingIntentRecord{54a5bb3 android broadcastIntent}
+      uid=1000 packageName=android featureId=null type=broadcastIntent flags=0x4000000
+      requestIntent=act=android.intent.action.DATE_CHANGED flg=0x20200000
+      sent=true canceled=false
+    #10: PendingIntentRecord{80bc570 android startActivity}
+      uid=1000 packageName=android featureId=null type=startActivity flags=0x4000000
+      requestIntent=act=android.settings.INPUT_METHOD_SETTINGS
+    #11: PendingIntentRecord{7cb60e9 android broadcastIntent}
+      uid=1000 packageName=android featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=idle_wake_action flg=0x1000000
+    #12: PendingIntentRecord{655716e android broadcastIntent}
+      uid=1000 packageName=android featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=android.net.proxy.PAC_REFRESH
+    #13: PendingIntentRecord{b77daf9 android broadcastIntent}
+      uid=1000 packageName=android featureId=null type=broadcastIntent flags=0x0
+      requestCode=1 requestResolvedType=null
+      requestIntent=act=com.android.server.wifi.ConnectToNetworkNotification.USER_DISMISSED_NOTIFICATION pkg=android (has extras)
+    #14: PendingIntentRecord{405000f android broadcastIntent}
+      uid=1000 packageName=android featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=com.android.server.action.NETWORK_STATS_POLL
+      sent=true canceled=false
+    #15: PendingIntentRecord{cf31a69 android broadcastIntent}
+      uid=1000 packageName=android featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=com.android.server.wifi.wakeup.OPEN_WIFI_PREFERENCES pkg=android
+    #16: PendingIntentRecord{6bfc89c android startActivity}
+      uid=1000 packageName=android featureId=null type=startActivity flags=0x4000000
+      requestIntent=act=android.settings.MANAGE_DEFAULT_APPS_SETTINGS
+    #17: PendingIntentRecord{37022a5 android broadcastIntent}
+      uid=1000 packageName=android featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=user_timeout_action flg=0x1000000
+      sent=true canceled=false
+    #18: PendingIntentRecord{4b49dc0 android broadcastIntent}
+      uid=1000 packageName=android featureId=null type=broadcastIntent flags=0x0
+      requestCode=1 requestResolvedType=null
+      requestIntent=act=com.android.server.wifi.ConnectToNetworkNotification.PICK_WIFI_NETWORK pkg=android (has extras)
+    #19: PendingIntentRecord{c564a3e android broadcastIntent}
+      uid=1000 packageName=android featureId=null type=broadcastIntent flags=0x0
+      requestCode=1 requestResolvedType=null
+      requestIntent=act=com.android.server.wifi.ConnectToNetworkNotification.CONNECT_TO_NETWORK pkg=android (has extras)
+    #20: PendingIntentRecord{bafec83 android broadcastIntent}
+      uid=1000 packageName=android featureId=null type=broadcastIntent flags=0x4000000
+      requestIntent=act=com.android.server.inputmethod.InputMethodManagerService.SHOW_INPUT_METHOD_PICKER pkg=android
+    #21: PendingIntentRecord{9e7158f android broadcastIntent}
+      uid=1000 packageName=android featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=com.android.server.wifi.wakeup.TURN_OFF_WIFI_WAKE pkg=android
+    #22: PendingIntentRecord{2aed85c android startActivity}
+      uid=1000 packageName=android featureId=null type=startActivity flags=0x4000000
+      requestIntent=act=android.settings.APPLICATION_DEVELOPMENT_SETTINGS flg=0x10008000 pkg=com.android.settings
+    #23: PendingIntentRecord{1eb367a android broadcastIntent}
+      uid=1000 packageName=android featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=com.android.server.NetworkTimeUpdateService.action.POLL
+      sent=true canceled=false
+  * com.android.settings: 1 items
+    #0: PendingIntentRecord{81b8e2b com.android.settings broadcastIntent}
+      uid=1000 packageName=com.android.settings featureId=null type=broadcastIntent flags=0x0
+      requestIntent=cmp=com.android.settings/.fuelgauge.batterytip.AnomalyDetectionReceiver
+  * com.android.systemui: 15 items
+    #0: PendingIntentRecord{94ed288 com.android.systemui broadcastIntent}
+      uid=10086 packageName=com.android.systemui featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=SYSTEM_ACTION_RECENTS pkg=com.android.systemui
+    #1: PendingIntentRecord{7e54421 com.android.systemui startActivity}
+      uid=10086 packageName=com.android.systemui featureId=null type=startActivity flags=0x0
+      requestIntent=cmp=com.android.systemui/.keyguard.KeyguardSliceProvider
+    #2: PendingIntentRecord{9e64046 com.android.systemui broadcastIntent}
+      uid=10086 packageName=com.android.systemui featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=com.android.systemui.pip.phone.PLAY
+    #3: PendingIntentRecord{ac2e207 com.android.systemui broadcastIntent}
+      uid=10086 packageName=com.android.systemui featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=SYSTEM_ACTION_LOCK_SCREEN pkg=com.android.systemui
+    #4: PendingIntentRecord{e428f34 com.android.systemui broadcastIntent}
+      uid=10086 packageName=com.android.systemui featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=SYSTEM_ACTION_BACK pkg=com.android.systemui
+    #5: PendingIntentRecord{31015d com.android.systemui broadcastIntent}
+      uid=10086 packageName=com.android.systemui featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=com.android.systemui.pip.phone.PAUSE
+    #6: PendingIntentRecord{e361ad2 com.android.systemui broadcastIntent}
+      uid=10086 packageName=com.android.systemui featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=SYSTEM_ACTION_HOME pkg=com.android.systemui
+    #7: PendingIntentRecord{9a197a3 com.android.systemui broadcastIntent}
+      uid=10086 packageName=com.android.systemui featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=com.android.systemui.pip.phone.PREV
+    #8: PendingIntentRecord{1136aa0 com.android.systemui broadcastIntent}
+      uid=10086 packageName=com.android.systemui featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=SYSTEM_ACTION_QUICK_SETTINGS pkg=com.android.systemui
+    #9: PendingIntentRecord{7815659 com.android.systemui broadcastIntent}
+      uid=10086 packageName=com.android.systemui featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=com.android.internal.policy.impl.PhoneWindowManager.DELAYED_KEYGUARD flg=0x10000000 (has extras)
+      sent=true canceled=false
+    #10: PendingIntentRecord{c37121e com.android.systemui broadcastIntent}
+      uid=10086 packageName=com.android.systemui featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=SYSTEM_ACTION_NOTIFICATIONS pkg=com.android.systemui
+    #11: PendingIntentRecord{c2c0aff com.android.systemui broadcastIntent}
+      uid=10086 packageName=com.android.systemui featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=SYSTEM_ACTION_TAKE_SCREENSHOT pkg=com.android.systemui
+    #12: PendingIntentRecord{a5490cc com.android.systemui broadcastIntent}
+      uid=10086 packageName=com.android.systemui featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=SYSTEM_ACTION_POWER_DIALOG pkg=com.android.systemui
+    #13: PendingIntentRecord{3e7ff15 com.android.systemui broadcastIntent}
+      uid=10086 packageName=com.android.systemui featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=com.android.systemui.pip.phone.NEXT
+    #14: PendingIntentRecord{8be322a com.android.systemui broadcastIntent}
+      uid=10086 packageName=com.android.systemui featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=SYSTEM_ACTION_ACCESSIBILITY_SHORTCUT pkg=com.android.systemui
+  * com.android.bluetooth: 1 items
+    #0: PendingIntentRecord{2c0581b com.android.bluetooth broadcastIntent}
+      uid=1002 packageName=com.android.bluetooth featureId=null type=broadcastIntent flags=0x0
+      requestIntent=act=com.android.bluetooth.gatt.REFRESH_BATCHED_SCAN
+  * UID: 1000 total: 25
+  * UID: 1002 total: 1
+  * UID: 10063 total: 4
+  * UID: 10086 total: 15
+
+-------------------------------------------------------------------------------
+ACTIVITY MANAGER BROADCAST STATE (dumpsys activity broadcasts)
+  Registered Receivers:
+  * ReceiverList{849682c 1460 com.engineer.corelogger/1000/u0 remote:3da23df}
+    app=1460:com.engineer.corelogger/1000 pid=1460 uid=1000 user=0
+    Filter #0: BroadcastFilter{306f2f5}
+      Action: "android.intent.action.ACTION_SHUTDOWN"
+      Action: "android.intent.action.REBOOT"
+      Action: "android.intent.action.MEDIA_MOUNTED"
+      Scheme: "file"
+  * ReceiverList{2522c52 839 com.android.se/1068/u0 remote:8d468dd}
+    app=839:com.android.se/1068 pid=839 uid=1068 user=0
+    Filter #0: BroadcastFilter{fea0b23}
+      Action: "android.telephony.action.MULTI_SIM_CONFIG_CHANGED"
+  * ReceiverList{af90962 390 system/1000/u-1 local:27502d}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{b10af3}
+      Action: "android.intent.action.PACKAGES_UNSUSPENDED"
+      Action: "android.intent.action.PACKAGES_SUSPENDED"
+  * ReceiverList{e7ded81 707 com.android.systemui/10086/u0 remote:d64c568}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{cc19e26}
+      Action: "com.android.systemui.pip.phone.PAUSE"
+  * ReceiverList{90d3e2a 860 com.android.phone/1001/u-1 remote:f1bbb15}
+    app=860:com.android.phone/1001 pid=860 uid=1001 user=-1
+    Filter #0: BroadcastFilter{210741b}
+      Action: "android.intent.action.PACKAGE_ADDED"
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Action: "android.intent.action.PACKAGE_CHANGED"
+      Action: "android.intent.action.QUERY_PACKAGE_RESTART"
+      Action: "android.intent.action.PACKAGE_RESTARTED"
+      Scheme: "package"
+  * ReceiverList{44a948 390 system/1000/u0 local:3fb87eb}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{e8033e1}
+      Action: "android.intent.action.USER_REMOVED"
+  * ReceiverList{ed759d7 390 system/1000/u0 local:5457556}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{e4945ad}
+      Action: "android.telephony.action.SIM_CARD_STATE_CHANGED"
+  * ReceiverList{688d860 390 system/1000/u0 local:c752463}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{4719119}
+      Action: "android.intent.action.USER_REMOVED"
+  * ReceiverList{f9db8ee 390 system/1000/u-1 local:6721669}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{a94718f}
+      Action: "android.intent.action.PACKAGE_FULLY_REMOVED"
+      Action: "android.intent.action.PACKAGE_DATA_CLEARED"
+      Scheme: "package"
+  * ReceiverList{7860fb6 1371 com.ratta.supernote.launcher/1000/u0 remote:34deb51}
+    app=1371:com.ratta.supernote.launcher/1000 pid=1371 uid=1000 user=0
+    Filter #0: BroadcastFilter{9a254b7}
+      Action: "com.ratta.launcher.wifitrans.intent.action.START"
+      Action: "com.ratta.launcher.wifitrans.intent.action.STOP"
+  * ReceiverList{8c14b15 390 system/1000/u-1 local:8d38ccc}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{66b8e2a}
+      Action: "android.intent.action.PACKAGE_ADDED"
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Action: "android.intent.action.PACKAGE_CHANGED"
+      Action: "android.intent.action.QUERY_PACKAGE_RESTART"
+      Action: "android.intent.action.PACKAGE_RESTARTED"
+      Action: "android.intent.action.PACKAGE_DATA_CLEARED"
+      Scheme: "package"
+    Filter #1: BroadcastFilter{f98841b}
+      Action: "android.intent.action.UID_REMOVED"
+      Action: "android.intent.action.USER_STOPPED"
+      Action: "android.intent.action.PACKAGES_SUSPENDED"
+      Action: "android.intent.action.PACKAGES_UNSUSPENDED"
+    Filter #2: BroadcastFilter{412a9b8}
+      Action: "android.intent.action.EXTERNAL_APPLICATIONS_AVAILABLE"
+      Action: "android.intent.action.EXTERNAL_APPLICATIONS_UNAVAILABLE"
+  * ReceiverList{a80ef39 390 system/1000/u-1 local:b205b00}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{df697e}
+      Action: "android.intent.action.PACKAGE_ADDED"
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Action: "android.intent.action.PACKAGE_CHANGED"
+      Action: "android.intent.action.QUERY_PACKAGE_RESTART"
+      Action: "android.intent.action.PACKAGE_RESTARTED"
+      Action: "android.intent.action.PACKAGE_DATA_CLEARED"
+      Scheme: "package"
+    Filter #1: BroadcastFilter{6b87edf}
+      Action: "android.intent.action.UID_REMOVED"
+      Action: "android.intent.action.USER_STOPPED"
+      Action: "android.intent.action.PACKAGES_SUSPENDED"
+      Action: "android.intent.action.PACKAGES_UNSUSPENDED"
+    Filter #2: BroadcastFilter{ad029fb}
+      Action: "android.intent.action.EXTERNAL_APPLICATIONS_AVAILABLE"
+      Action: "android.intent.action.EXTERNAL_APPLICATIONS_UNAVAILABLE"
+  * ReceiverList{b5813d3 860 com.android.phone/1001/u0 remote:de529c2}
+    app=860:com.android.phone/1001 pid=860 uid=1001 user=0
+    Filter #0: BroadcastFilter{2bceb10}
+      Action: "android.intent.action.SIM_STATE_CHANGED"
+  * ReceiverList{e6a413b 707 com.android.systemui/10086/u-1 remote:3e78bca}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=-1
+    Filter #0: BroadcastFilter{1bff058}
+      Action: "android.intent.action.CONFIGURATION_CHANGED"
+  * ReceiverList{ca1b2ae 860 com.android.phone/1001/u0 remote:b06df29}
+    app=860:com.android.phone/1001 pid=860 uid=1001 user=0
+    Filter #0: BroadcastFilter{5de484f}
+      Action: "android.intent.action.DEVICE_STORAGE_FULL"
+      Action: "android.intent.action.DEVICE_STORAGE_NOT_FULL"
+  * ReceiverList{82f0c1f 390 system/1000/u0 local:b8ee3be}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{b3cb6c}
+      Action: "android.location.MODE_CHANGED"
+  * ReceiverList{b131a8c 390 system/1000/u0 local:b8ba3bf}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{d8125d5}
+      Action: "android.intent.action.ACTION_SHUTDOWN"
+  * ReceiverList{51e5a71 8962 com.android.bluetooth/1002/u0 remote:8201018}
+    app=8962:com.android.bluetooth/1002 pid=8962 uid=1002 user=0
+    Filter #0: BroadcastFilter{1e12056}
+      Action: "android.bluetooth.adapter.action.STATE_CHANGED"
+      Action: "android.bluetooth.a2dp.profile.action.CONNECTION_STATE_CHANGED"
+      Action: "android.bluetooth.a2dp.profile.action.ACTIVE_DEVICE_CHANGED"
+      Action: "android.bluetooth.headset.profile.action.CONNECTION_STATE_CHANGED"
+      Action: "android.bluetooth.headset.profile.action.ACTIVE_DEVICE_CHANGED"
+      Action: "android.bluetooth.hearingaid.profile.action.ACTIVE_DEVICE_CHANGED"
+  * ReceiverList{9ac81a4 390 system/1000/u0 local:c5837}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{6cb5b0d}
+      Action: "android.hardware.usb.action.USB_STATE"
+  * ReceiverList{eeb2786 707 com.android.systemui/10086/u0 remote:5c4061}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{7ced847}
+      Action: "android.media.STREAM_DEVICES_CHANGED_ACTION"
+  * ReceiverList{89d0c6f 707 com.android.systemui/10086/u0 remote:b0e734e}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{1824d7c}
+      Action: "com.android.systemui.pip.phone.PLAY"
+  * ReceiverList{d0cd67e 707 com.android.systemui/10086/u-1 remote:7bf039}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=-1
+    Filter #0: BroadcastFilter{b45e7df}
+      Action: "android.intent.action.USER_STOPPED"
+  * ReceiverList{e661192 8962 com.android.bluetooth/1002/u0 remote:b5f9b1d}
+    app=8962:com.android.bluetooth/1002 pid=8962 uid=1002 user=0
+    Filter #0: BroadcastFilter{3bc2763}
+      Action: "com.android.bluetooth.gatt.REFRESH_BATCHED_SCAN"
+  * ReceiverList{6d4285 5352 com.ratta.supernote.browser/1000/u0 remote:bbffbfc}
+    app=5352:com.ratta.supernote.browser/1000 pid=5352 uid=1000 user=0
+    Filter #0: BroadcastFilter{a808da}
+      Action: "android.intent.action.TIMEZONE_CHANGED"
+  * ReceiverList{607c79a 390 system/1000/u0 local:c0dc445}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{b3d18cb}
+      Action: "android.net.proxy.PAC_REFRESH"
+  * ReceiverList{a97e8a4 860 com.android.phone/1001/u0 remote:378fb37}
+    app=860:com.android.phone/1001 pid=860 uid=1001 user=0
+    Filter #0: BroadcastFilter{e68360d}
+      Action: "android.telephony.action.CARRIER_CONFIG_CHANGED"
+      Action: "android.intent.action.DOWNLOAD_COMPLETE"
+      Action: "com.android.internal.telephony.carrier_key_download_alarm0"
+      Action: "com.android.internal.telephony.ACTION_CARRIER_CERTIFICATE_DOWNLOAD"
+  * ReceiverList{39ff086 390 system/1000/u-1 local:1328d61}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{4066d47}
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Scheme: "package"
+  * ReceiverList{65ece43 707 com.android.systemui/10086/u0 remote:fa187f2}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{4086cc0}
+      Action: "android.intent.action.LOCALE_CHANGED"
+  * ReceiverList{8088b37 4497 com.android.documentsui/10066/u0 remote:c611036}
+    app=4497:com.android.documentsui/u0a66 pid=4497 uid=10066 user=0
+    Filter #0: BroadcastFilter{99838a4}
+      Action: "android.intent.action.MANAGED_PROFILE_ADDED"
+      Action: "android.intent.action.MANAGED_PROFILE_REMOVED"
+  * ReceiverList{834eb8d 1371 com.ratta.supernote.launcher/1000/u0 remote:c780424}
+    app=1371:com.ratta.supernote.launcher/1000 pid=1371 uid=1000 user=0
+    Filter #0: BroadcastFilter{a5b7142}
+      Action: "keyboard_go_setting"
+  * ReceiverList{7aa9868 707 com.android.systemui/10086/u0 remote:fd53f8b}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{682c481}
+      Action: "com.android.systemui.statusbar.work_challenge_unlocked_notification_action"
+      requiredPermission=com.android.systemui.permission.SELF
+  * ReceiverList{a229e6 390 system/1000/u-1 local:41e5041}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{bb41b27}
+      Action: "android.telephony.action.CARRIER_CONFIG_CHANGED"
+  * ReceiverList{b776cd2 390 system/1000/u0 local:33c5b5d}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{16d81a3}
+      Action: "android.hardware.usb.action.USB_PORT_CHANGED"
+  * ReceiverList{97270e5 390 system/1000/u0 local:fbd67dc}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{a3e07ba}
+      Action: "android.intent.action.SCREEN_ON"
+      Action: "android.intent.action.SCREEN_OFF"
+      Action: "android.intent.action.BATTERY_CHANGED"
+      Action: "android.os.action.DEVICE_IDLE_MODE_CHANGED"
+      Action: "android.os.action.LIGHT_DEVICE_IDLE_MODE_CHANGED"
+  * ReceiverList{97f1f10 1018 android.ext.services/10089/u0 remote:fb297d3}
+    app=1018:android.ext.services/u0a89 pid=1018 uid=10089 user=0
+    Filter #0: BroadcastFilter{cf74a09}
+      Action: "android.provider.action.DEFAULT_SMS_PACKAGE_CHANGED_INTERNAL"
+  * ReceiverList{db88a64 390 system/1000/u0 local:7940bf7}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{f1594cd}
+      Action: "android.intent.action.QUERY_PACKAGE_RESTART"
+      Scheme: "package"
+  * ReceiverList{53e0557 860 com.android.phone/1001/u0 remote:ab59ed6}
+    app=860:com.android.phone/1001 pid=860 uid=1001 user=0
+    Filter #0: BroadcastFilter{952f844}
+      Action: "android.telephony.action.CARRIER_CONFIG_CHANGED"
+  * ReceiverList{58d6f06 860 com.android.phone/1001/u0 remote:184f5e1}
+    app=860:com.android.phone/1001 pid=860 uid=1001 user=0
+    Filter #0: BroadcastFilter{9b049c7}
+      Action: "android.intent.action.USER_SWITCHED"
+      Action: "android.telephony.action.CARRIER_CONFIG_CHANGED"
+  * ReceiverList{72d11f2 390 system/1000/u0 local:49ae0fd}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{cd49043}
+      Action: "android.intent.action.UID_REMOVED"
+  * ReceiverList{5f110c5 390 system/1000/u-1 local:3551b3c}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{81e5a1a}
+      Action: "android.intent.action.PACKAGE_ADDED"
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Action: "android.intent.action.PACKAGE_CHANGED"
+      Action: "android.intent.action.QUERY_PACKAGE_RESTART"
+      Action: "android.intent.action.PACKAGE_RESTARTED"
+      Action: "android.intent.action.PACKAGE_DATA_CLEARED"
+      Scheme: "package"
+    Filter #1: BroadcastFilter{e7c794b}
+      Action: "android.intent.action.UID_REMOVED"
+      Action: "android.intent.action.USER_STOPPED"
+      Action: "android.intent.action.PACKAGES_SUSPENDED"
+      Action: "android.intent.action.PACKAGES_UNSUSPENDED"
+    Filter #2: BroadcastFilter{2f6af28}
+      Action: "android.intent.action.EXTERNAL_APPLICATIONS_AVAILABLE"
+      Action: "android.intent.action.EXTERNAL_APPLICATIONS_UNAVAILABLE"
+  * ReceiverList{e19364b 390 system/1000/u0 local:773eb1a}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{8492828}
+      Action: "android.intent.action.DREAMING_STARTED"
+      Action: "android.intent.action.DREAMING_STOPPED"
+  * ReceiverList{9cf116d 707 com.android.systemui/10086/u0 remote:ded9584}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{bc7d1a2}
+      Action: "android.os.action.POWER_SAVE_MODE_CHANGED"
+  * ReceiverList{719a7e8 1396 com.ratta.settings/1000/u0 remote:d60dd0b}
+    app=1396:com.ratta.settings/1000 pid=1396 uid=1000 user=0
+    Filter #0: BroadcastFilter{c855e01}
+      Action: "intent.action.ACTION_LEB_IPC"
+  * ReceiverList{a4c0068 390 system/1000/u0 local:bfb478b}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{2ec0c81}
+      Action: "android.media.VOLUME_CHANGED_ACTION"
+  * ReceiverList{76e8fab 707 com.android.systemui/10086/u0 remote:58b4dfa}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{31b7608}
+      Action: "android.intent.action.SCREEN_ON"
+  * ReceiverList{e351219 1371 com.ratta.supernote.launcher/1000/u0 remote:115bd60}
+    app=1371:com.ratta.supernote.launcher/1000 pid=1371 uid=1000 user=0
+    Filter #0: BroadcastFilter{7282de}
+      Action: "keyboard_show"
+      Action: "keyboard_hide"
+  * ReceiverList{ffeea4c 8962 com.android.bluetooth/1002/u0 remote:609da7f}
+    app=8962:com.android.bluetooth/1002 pid=8962 uid=1002 user=0
+    Filter #0: BroadcastFilter{db51a95}
+      Action: "android.intent.action.USER_SWITCHED"
+      Action: "android.intent.action.USER_UNLOCKED"
+  * ReceiverList{69e60df 390 system/1000/u0 local:f07937e}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{e6d612c}
+      Action: "android.intent.action.USER_ADDED"
+      Action: "android.intent.action.USER_REMOVED"
+  * ReceiverList{e8c50f6 707 com.android.systemui/10086/u0 remote:deb6991}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{6ad9cf7}
+      Action: "android.intent.action.ACTION_DEFAULT_VOICE_SUBSCRIPTION_CHANGED"
+  * ReceiverList{6377e7c 8962 com.android.bluetooth/1002/u0 remote:114616f}
+    app=8962:com.android.bluetooth/1002 pid=8962 uid=1002 user=0
+    Filter #0: BroadcastFilter{e12d305}
+      Action: "android.intent.action.USER_SWITCHED"
+      Action: "android.intent.action.USER_UNLOCKED"
+  * ReceiverList{2b3a409 390 system/1000/u-1 local:d6ca110}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{a6dc60e}
+      Action: "android.intent.action.PACKAGE_ADDED"
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Action: "android.intent.action.PACKAGE_CHANGED"
+      Action: "android.intent.action.QUERY_PACKAGE_RESTART"
+      Action: "android.intent.action.PACKAGE_RESTARTED"
+      Action: "android.intent.action.PACKAGE_DATA_CLEARED"
+      Scheme: "package"
+    Filter #1: BroadcastFilter{fe9c82f}
+      Action: "android.intent.action.UID_REMOVED"
+      Action: "android.intent.action.USER_STOPPED"
+      Action: "android.intent.action.PACKAGES_SUSPENDED"
+      Action: "android.intent.action.PACKAGES_UNSUSPENDED"
+    Filter #2: BroadcastFilter{4e2be3c}
+      Action: "android.intent.action.EXTERNAL_APPLICATIONS_AVAILABLE"
+      Action: "android.intent.action.EXTERNAL_APPLICATIONS_UNAVAILABLE"
+  * ReceiverList{97d7b73 8962 com.android.bluetooth/1002/u0 remote:b66ebe2}
+    app=8962:com.android.bluetooth/1002 pid=8962 uid=1002 user=0
+    Filter #0: BroadcastFilter{3fcca30}
+      Action: "android.bluetooth.a2dp.profile.action.CONNECTION_STATE_CHANGED"
+      Action: "android.bluetooth.a2dp.profile.action.ACTIVE_DEVICE_CHANGED"
+      Action: "android.bluetooth.headset.profile.action.CONNECTION_STATE_CHANGED"
+      Action: "android.bluetooth.headset.profile.action.ACTIVE_DEVICE_CHANGED"
+  * ReceiverList{afbe10b 707 com.android.systemui/10086/u-1 remote:45f88da}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=-1
+    Filter #0: BroadcastFilter{5525be8}
+      Action: "android.app.action.DEVICE_POLICY_MANAGER_STATE_CHANGED"
+  * ReceiverList{4b45422 5352 com.ratta.supernote.browser/1000/u0 remote:96a0ded}
+    app=5352:com.ratta.supernote.browser/1000 pid=5352 uid=1000 user=0
+    Filter #0: BroadcastFilter{6b65eb3}
+      Action: "android.media.ACTION_SCO_AUDIO_STATE_UPDATED"
+  * ReceiverList{b0a86c8 390 system/1000/u0 local:7e06b6b}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{f3c8361}
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Scheme: "package"
+  * ReceiverList{a61f2a8 390 system/1000/u0 local:a449acb}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{993b1c1}
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Action: "android.intent.action.PACKAGE_RESTARTED"
+      Action: "android.intent.action.QUERY_PACKAGE_RESTART"
+      Scheme: "package"
+    Filter #1: BroadcastFilter{51ad66}
+      Action: "android.intent.action.EXTERNAL_APPLICATIONS_UNAVAILABLE"
+      Action: "android.intent.action.USER_STOPPED"
+      Action: "android.intent.action.UID_REMOVED"
+  * ReceiverList{19acb6d 390 system/1000/u-1 local:f0bf784}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{c3203a2}
+      Action: "android.app.action.DEVICE_POLICY_MANAGER_STATE_CHANGED"
+  * ReceiverList{7f81a9f 707 com.android.systemui/10086/u0 remote:b11c3e}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{2b9f7ec}
+      Action: "android.intent.action.MANAGED_PROFILE_REMOVED"
+  * ReceiverList{55f4aeb 390 system/1000/u0 local:2a8ee3a}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{f28b048}
+      Action: "android.intent.action.SCREEN_OFF"
+  * ReceiverList{e4b8d31 390 system/1000/u-1 local:14b55d8}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{163c16}
+      Action: "android.intent.action.PACKAGES_SUSPENDED"
+      Action: "android.intent.action.PACKAGES_UNSUSPENDED"
+  * ReceiverList{7a06acd 390 system/1000/u-1 local:4f0f864}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{7661f82}
+      Action: "android.intent.action.CLOSE_SYSTEM_DIALOGS"
+  * ReceiverList{b8265dd 2482 com.android.settings/1000/u0 remote:d20b5b4}
+    app=2482:com.android.settings/1000 pid=2482 uid=1000 user=0
+    Filter #0: BroadcastFilter{77ce552}
+      Action: "android.bluetooth.adapter.action.STATE_CHANGED"
+      Action: "android.bluetooth.adapter.action.CONNECTION_STATE_CHANGED"
+      Action: "android.bluetooth.adapter.action.DISCOVERY_STARTED"
+      Action: "android.bluetooth.adapter.action.DISCOVERY_FINISHED"
+      Action: "android.bluetooth.device.action.FOUND"
+      Action: "android.bluetooth.device.action.NAME_CHANGED"
+      Action: "android.bluetooth.device.action.ALIAS_CHANGED"
+      Action: "android.bluetooth.device.action.BOND_STATE_CHANGED"
+      Action: "android.bluetooth.device.action.CLASS_CHANGED"
+      Action: "android.bluetooth.device.action.UUID"
+      Action: "android.bluetooth.device.action.BATTERY_LEVEL_CHANGED"
+      Action: "android.bluetooth.a2dp.profile.action.ACTIVE_DEVICE_CHANGED"
+      Action: "android.bluetooth.headset.profile.action.ACTIVE_DEVICE_CHANGED"
+      Action: "android.bluetooth.hearingaid.profile.action.ACTIVE_DEVICE_CHANGED"
+      Action: "android.bluetooth.headset.profile.action.AUDIO_STATE_CHANGED"
+      Action: "android.intent.action.PHONE_STATE"
+      Action: "android.bluetooth.device.action.ACL_CONNECTED"
+      Action: "android.bluetooth.device.action.ACL_DISCONNECTED"
+  * ReceiverList{c3619f5 1371 com.ratta.supernote.launcher/1000/u0 remote:fb0cb2c}
+    app=1371:com.ratta.supernote.launcher/1000 pid=1371 uid=1000 user=0
+    Filter #0: BroadcastFilter{76fe38a}
+      Action: "android.intent.action.SCREEN_ON"
+      Action: "android.intent.action.SCREEN_OFF"
+  * ReceiverList{3dda666 707 com.android.systemui/10086/u0 remote:e5feec1}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{6f71da7}
+      Action: "android.telecom.action.CURRENT_TTY_MODE_CHANGED"
+  * ReceiverList{c4c0496 707 com.android.systemui/10086/u0 remote:31127b1}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{7c7d817}
+      Action: "android.intent.action.SERVICE_STATE"
+  * ReceiverList{1547f9c 5352 com.ratta.supernote.browser/1000/u0 remote:3ae330f}
+    app=5352:com.ratta.supernote.browser/1000 pid=5352 uid=1000 user=0
+    Filter #0: BroadcastFilter{e840da5}
+      Action: "android.hardware.usb.action.USB_DEVICE_ATTACHED"
+      Action: "android.hardware.usb.action.USB_DEVICE_DETACHED"
+  * ReceiverList{138cca2 707 com.android.systemui/10086/u0 remote:8cb186d}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{ad4ad33}
+      Action: "com.android.systemui.action.FINISH_WIZARD"
+      requiredPermission=android.permission.MOUNT_UNMOUNT_FILESYSTEMS
+  * ReceiverList{301514d 707 com.android.systemui/10086/u-1 remote:84368e4}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=-1
+    Filter #0: BroadcastFilter{ce34402}
+      Action: "android.intent.action.MANAGED_PROFILE_ADDED"
+  * ReceiverList{608e52 1672 com.ratta.supernote.background/1000/u0 remote:a7712dd}
+    app=1672:com.ratta.supernote.background/1000 pid=1672 uid=1000 user=0
+    Filter #0: BroadcastFilter{9e5c523}
+      Action: "android.intent.action.SCREEN_OFF"
+      Action: "android.intent.action.SCREEN_ON"
+      Action: "android.intent.action.USER_PRESENT"
+  * ReceiverList{ad16986 860 com.android.phone/1001/u0 remote:2ca4a61}
+    app=860:com.android.phone/1001 pid=860 uid=1001 user=0
+    Filter #0: BroadcastFilter{cf4f247}
+      Action: "android.intent.action.EMERGENCY_CALLBACK_MODE_CHANGED"
+  * ReceiverList{3cc0dcd 707 com.android.systemui/10086/u0 remote:bc94764}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{3a48682}
+      Action: "android.telephony.action.SERVICE_PROVIDERS_UPDATED"
+  * ReceiverList{a1843ed 1396 com.ratta.settings/1000/u0 remote:aaa0204}
+    app=1396:com.ratta.settings/1000 pid=1396 uid=1000 user=0
+    Filter #0: BroadcastFilter{7555222}
+      Action: "com.ratta.supernote.screencast.intent.action.FILE_START"
+      Action: "com.ratta.supernote.screencast.intent.action.FILE_STOP"
+  * ReceiverList{e9ec610 707 com.android.systemui/10086/u0 remote:27c7ad3}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{a536509}
+      Action: "android.intent.action.TIME_TICK"
+  * ReceiverList{50b0c28 860 com.android.phone/1001/u-1 remote:6e42a4b}
+    app=860:com.android.phone/1001 pid=860 uid=1001 user=-1
+    Filter #0: BroadcastFilter{2588d41}
+      Action: "android.telephony.action.CARRIER_CONFIG_CHANGED"
+  * ReceiverList{742a930 5352 com.ratta.supernote.browser/1000/u0 remote:ec37673}
+    app=5352:com.ratta.supernote.browser/1000 pid=5352 uid=1000 user=0
+    Filter #0: BroadcastFilter{20ed9a9}
+      Action: "android.security.action.KEYCHAIN_CHANGED"
+      Action: "android.security.action.KEY_ACCESS_CHANGED"
+      Action: "android.security.action.TRUST_STORE_CHANGED"
+  * ReceiverList{13b841e 390 system/1000/u0 local:8e85059}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{5cc94ff}
+      Action: "android.intent.action.BATTERY_CHANGED"
+  * ReceiverList{ad9f49c 860 com.android.phone/1001/u0 remote:4bc5c0f}
+    app=860:com.android.phone/1001 pid=860 uid=1001 user=0
+    Filter #0: BroadcastFilter{3fcdea5}
+      Action: "android.intent.action.SCREEN_ON"
+      Action: "android.intent.action.SCREEN_OFF"
+      Action: "com.android.internal.telephony.data-stall"
+      Action: "com.android.internal.telephony.provisioning_apn_alarm"
+      Action: "android.telephony.action.CARRIER_CONFIG_CHANGED"
+      Action: "android.telephony.action.SIM_CARD_STATE_CHANGED"
+      Action: "android.telephony.action.SIM_APPLICATION_STATE_CHANGED"
+  * ReceiverList{1056a13 390 system/1000/u0 local:db4f102}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{3522450}
+      Action: "android.telecom.action.DEFAULT_DIALER_CHANGED"
+  * ReceiverList{bd06a72 5352 com.ratta.supernote.browser/1000/u0 remote:fca4b7d}
+    app=5352:com.ratta.supernote.browser/1000 pid=5352 uid=1000 user=0
+    Filter #0: BroadcastFilter{e583ec3}
+  * ReceiverList{41dca22 707 com.android.systemui/10086/u0 remote:3579bed}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{c919cb3}
+      Action: "com.android.systemui.dndtile.SET_VISIBLE"
+  * ReceiverList{95f8ded 707 com.android.systemui/10086/u0 remote:cb83404}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{d3bd422}
+      Action: "android.intent.action.ACTION_DEFAULT_DATA_SUBSCRIPTION_CHANGED"
+  * ReceiverList{cf7b147 390 system/1000/u-1 local:83bc486}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{1644d74}
+      Action: "android.intent.action.USER_ADDED"
+      Action: "android.intent.action.USER_STARTING"
+      Action: "android.intent.action.USER_REMOVED"
+  * ReceiverList{1079553 390 system/1000/u0 local:d83c142}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{ec0e90}
+      Action: "android.intent.action.REBOOT"
+      requiredPermission=android.permission.REBOOT
+  * ReceiverList{8ed6ad7 390 system/1000/u0 local:a952a56}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{cee2fc4}
+      Action: "com.android.server.usb.ACTION_OPEN_IN_APPS"
+  * ReceiverList{ab26bc 390 system/1000/u0 local:26882af}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{14f645}
+      Action: "android.intent.action.SCREEN_OFF"
+      Action: "android.intent.action.SCREEN_ON"
+      mPriority=1000, mOrder=0, mHasStaticPartialTypes=false, mHasDynamicPartialTypes=false
+  * ReceiverList{a6fa1f1 707 com.android.systemui/10086/u-1 remote:953c598}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=-1
+    Filter #0: BroadcastFilter{64591d6}
+      Action: "android.intent.action.USER_SWITCHED"
+      Action: "android.app.action.NEXT_ALARM_CLOCK_CHANGED"
+  * ReceiverList{98c6b7f 390 system/1000/u0 local:852a49e}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{cc4a74c}
+      Action: "android.intent.action.SCREEN_ON"
+      Action: "android.intent.action.SCREEN_OFF"
+  * ReceiverList{66863e9 390 system/1000/u0 local:8bef470}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{819b86e}
+      Action: "android.telephony.action.NETWORK_COUNTRY_CHANGED"
+  * ReceiverList{dcf49d 390 system/1000/u-1 local:3a54774}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{f0a2d12}
+      Action: "android.intent.action.USER_REMOVED"
+  * ReceiverList{e97c42a 390 system/1000/u0 local:dc49915}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{6df821b}
+      Action: "android.hardware.usb.action.USB_DEVICE_ATTACHED"
+      Action: "android.hardware.usb.action.USB_DEVICE_DETACHED"
+  * ReceiverList{6ba0798 390 system/1000/u0 local:5ad2d7b}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{315bbf1}
+      Action: "android.intent.action.ACTION_SHUTDOWN"
+      Action: "android.intent.action.ACTION_POWER_CONNECTED"
+      Action: "android.intent.action.REBOOT"
+  * ReceiverList{4022813 390 system/1000/u-1 local:bd5e702}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{ed30a50}
+      Action: "android.app.action.DEVICE_POLICY_MANAGER_STATE_CHANGED"
+      Action: "android.intent.action.USER_ADDED"
+      Action: "android.intent.action.USER_REMOVED"
+      Action: "android.intent.action.USER_STARTED"
+  * ReceiverList{b78893f 707 com.android.systemui/10086/u0 remote:989a15e}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{1ddd20c}
+      Action: "android.intent.action.CONFIGURATION_CHANGED"
+  * ReceiverList{2c465d6 390 system/1000/u-1 local:91545f1}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{e2ac057}
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Action: "android.intent.action.PACKAGE_REPLACED"
+      Scheme: "package"
+  * ReceiverList{4f7e7af 707 com.android.systemui/10086/u0 remote:36ab38e}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{67f27bc}
+      Action: "com.android.systemui.statusbar.banner_action_cancel"
+      Action: "com.android.systemui.statusbar.banner_action_setup"
+      requiredPermission=com.android.systemui.permission.SELF
+  * ReceiverList{2cac2d7 1396 com.ratta.settings/1000/u0 remote:6b0e256}
+    app=1396:com.ratta.settings/1000 pid=1396 uid=1000 user=0
+    Filter #0: BroadcastFilter{fca7c4}
+      Action: "com.ratta.supernote.screencast.intent.action.FILE_START"
+      Action: "com.ratta.supernote.screencast.intent.action.FILE_STOP"
+  * ReceiverList{6c0db07 390 system/1000/u0 local:9ac7d46}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{1439434}
+      Action: "android.intent.action.ACTION_SHUTDOWN"
+  * ReceiverList{58044c6 707 com.android.systemui/10086/u-1 remote:e4a8aa1}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=-1
+    Filter #0: BroadcastFilter{3b5cc87}
+      Action: "android.intent.action.OVERLAY_CHANGED"
+      Scheme: "package"
+      Ssp: "PatternMatcher{LITERAL: android}"
+  * ReceiverList{b8ed159 707 com.android.systemui/10086/u-1 remote:d4df1a0}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=-1
+    Filter #0: BroadcastFilter{36e711e}
+      Action: "android.intent.action.USER_INFO_CHANGED"
+  * ReceiverList{5de6d7e 1371 com.ratta.supernote.launcher/1000/u0 remote:fc98339}
+    app=1371:com.ratta.supernote.launcher/1000 pid=1371 uid=1000 user=0
+    Filter #0: BroadcastFilter{28532df}
+      Action: "android.net.wifi.WIFI_STATE_CHANGED"
+      Action: "android.net.wifi.STATE_CHANGE"
+      Action: "com.ratta.supernote.wifi.state"
+  * ReceiverList{56035db 1371 com.ratta.supernote.launcher/1000/u0 remote:21feeea}
+    app=1371:com.ratta.supernote.launcher/1000 pid=1371 uid=1000 user=0
+    Filter #0: BroadcastFilter{cc1d878}
+      Action: "com.ratta.supernote.screencast.intent.action.FILE_START"
+      Action: "com.ratta.supernote.screencast.intent.action.FILE_STOP"
+  * ReceiverList{6b41be9 707 com.android.systemui/10086/u0 remote:868c70}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{a67106e}
+      Action: "android.intent.action.PHONE_STATE"
+  * ReceiverList{c09f300 707 com.android.systemui/10086/u-1 remote:9758583}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=-1
+    Filter #0: BroadcastFilter{a46a739}
+      Action: "android.location.MODE_CHANGED"
+  * ReceiverList{fba6ac8 390 system/1000/u0 local:b915f6b}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{d989761}
+      Action: "android.intent.action.PACKAGE_ADDED"
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Action: "android.intent.action.PACKAGE_CHANGED"
+      Action: "android.intent.action.PACKAGE_REPLACED"
+      Action: "android.intent.action.PACKAGE_RESTARTED"
+      Scheme: "package"
+  * ReceiverList{548520a 390 system/1000/u0 local:a893275}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{6862a7b}
+      Action: "NotificationManagerService.TIMEOUT"
+      Scheme: "timeout"
+  * ReceiverList{53d176a 860 com.android.phone/1001/u0 remote:9aa3155}
+    app=860:com.android.phone/1001 pid=860 uid=1001 user=0
+    Filter #0: BroadcastFilter{e21745b}
+      Action: "com.android.internal.telephony.OPEN_DEFAULT_SMS_APP"
+  * ReceiverList{140544 390 system/1000/u-1 local:b572657}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{8b9262d}
+      Action: "android.intent.action.PACKAGE_ADDED"
+      Action: "android.intent.action.PACKAGE_CHANGED"
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Scheme: "package"
+  * ReceiverList{1513e6 390 system/1000/u0 local:342a241}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{eedbd27}
+      Action: "android.intent.action.BATTERY_CHANGED"
+      Action: "android.intent.action.SCREEN_ON"
+      Action: "android.intent.action.SCREEN_OFF"
+      mPriority=1000, mOrder=0, mHasStaticPartialTypes=false, mHasDynamicPartialTypes=false
+  * ReceiverList{ff0be14 390 system/1000/u0 local:9630067}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{ae336bd}
+      Action: "android.intent.action.BOOT_COMPLETED"
+      Action: "WifiSleepController.TimeoutForWifiSleep"
+  * ReceiverList{d8575d0 707 com.android.systemui/10086/u0 remote:8951193}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{a98b9c9}
+      Action: "android.net.conn.CONNECTIVITY_CHANGE"
+  * ReceiverList{960c749 390 system/1000/u0 local:8574950}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{663484e}
+      Action: "android.intent.action.USER_SWITCHED"
+  * ReceiverList{49f1e8d 390 system/1000/u0 local:a2f2324}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{11d2842}
+      Action: "android.telephony.action.CARRIER_CONFIG_CHANGED"
+  * ReceiverList{97085f0 707 com.android.systemui/10086/u0 remote:b3fce33}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{5585769}
+      Action: "com.android.systemui.BATTERY_LEVEL_TEST"
+  * ReceiverList{5350122 390 system/1000/u0 local:ffd4eed}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{3607b3}
+      Action: "android.intent.action.PACKAGE_REPLACED"
+      Scheme: "package"
+  * ReceiverList{2c42c07 390 system/1000/u0 local:b567246}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{75b1134}
+      Action: "android.intent.action.SCREEN_ON"
+      Action: "android.intent.action.SCREEN_OFF"
+      Action: "android.intent.action.DREAMING_STARTED"
+      Action: "android.intent.action.DREAMING_STOPPED"
+      Action: "com.android.server.ACTION_TRIGGER_IDLE"
+      Action: "android.intent.action.DOCK_IDLE"
+      Action: "android.intent.action.DOCK_ACTIVE"
+      Action: "android.app.action.ENTER_CAR_MODE_PRIORITIZED"
+      Action: "android.app.action.EXIT_CAR_MODE_PRIORITIZED"
+  * ReceiverList{5ed79c2 390 system/1000/u0 local:b1fc60d}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{f4223d3}
+      Action: "android.intent.action.DREAMING_STARTED"
+      Action: "android.intent.action.DREAMING_STOPPED"
+  * ReceiverList{342aaea 390 system/1000/u-1 local:7c3e2d5}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{e7241db}
+      Action: "android.intent.action.USER_REMOVED"
+  * ReceiverList{15eba4b 4497 com.android.documentsui/10066/u0 remote:60cff1a}
+    app=4497:com.android.documentsui/u0a66 pid=4497 uid=10066 user=0
+    Filter #0: BroadcastFilter{31a5c28}
+      Action: "android.intent.action.PACKAGE_ADDED"
+      Action: "android.intent.action.PACKAGE_CHANGED"
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Action: "android.intent.action.PACKAGE_DATA_CLEARED"
+      Scheme: "package"
+    Filter #1: BroadcastFilter{93d9d41}
+      Action: "android.intent.action.LOCALE_CHANGED"
+    Filter #2: BroadcastFilter{66bf2e6}
+      Action: "android.intent.action.MANAGED_PROFILE_ADDED"
+      Action: "android.intent.action.MANAGED_PROFILE_REMOVED"
+      Action: "android.intent.action.MANAGED_PROFILE_UNLOCKED"
+      Action: "android.intent.action.MANAGED_PROFILE_UNAVAILABLE"
+  * ReceiverList{33d57a0 707 com.android.systemui/10086/u0 remote:5bb18a3}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{7913f59}
+      Action: "android.intent.action.LOCALE_CHANGED"
+  * ReceiverList{38b519c 2118 com.ratta.supernote.inbox/1000/u0 remote:8150d0f}
+    app=2118:com.ratta.supernote.inbox/1000 pid=2118 uid=1000 user=0
+    Filter #0: BroadcastFilter{fd777a5}
+      Action: "com.ratta.supernote.launcher.sync"
+      Action: "change_date_format"
+      Action: "com.ratta.supernote.launcher.slidebarstatusbarstate"
+  * ReceiverList{2bbaa69 1371 com.ratta.supernote.launcher/1000/u0 remote:9d144f0}
+    app=1371:com.ratta.supernote.launcher/1000 pid=1371 uid=1000 user=0
+    Filter #0: BroadcastFilter{e09bcee}
+      Action: "com.ratta.supernote.launcher.longpressshutdown"
+  * ReceiverList{3e7b018 390 system/1000/u-1 local:6de27fb}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{bdd7a71}
+      Action: "android.intent.action.USER_REMOVED"
+      Action: "android.intent.action.USER_UNLOCKED"
+      Action: "android.intent.action.USER_STOPPED"
+  * ReceiverList{c0526be 707 com.android.systemui/10086/u0 remote:85e5979}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{4f3931f}
+      Action: "android.intent.action.USER_SWITCHED"
+  * ReceiverList{f09986c 860 com.android.phone/1001/u0 remote:837ed1f}
+    app=860:com.android.phone/1001 pid=860 uid=1001 user=0
+    Filter #0: BroadcastFilter{30efe35}
+      Action: "android.telephony.action.CARRIER_CONFIG_CHANGED"
+  * ReceiverList{fc28826 390 system/1000/u-1 local:ea83f81}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{eb3bc67}
+      Action: "android.intent.action.USER_SWITCHED"
+      Action: "android.intent.action.USER_UNLOCKED"
+  * ReceiverList{9ea9fc0 707 com.android.systemui/10086/u0 remote:86ded43}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{412b4f9}
+      Action: "android.intent.action.MANAGED_PROFILE_UNAVAILABLE"
+  * ReceiverList{ec2d0a9 707 com.android.systemui/10086/u-1 remote:d001c30}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=-1
+    Filter #0: BroadcastFilter{3c862e}
+      Action: "android.service.quicksettings.action.REQUEST_LISTENING"
+  * ReceiverList{4c00aef 390 system/1000/u0 local:efc5bce}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{cf3a9fc}
+      Action: "android.intent.action.SCREEN_OFF"
+      Action: "android.intent.action.SCREEN_ON"
+  * ReceiverList{6453694 390 system/1000/u0 local:7d40ae7}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{c91853d}
+      Action: "com.android.server.wifi.ACTION_SHOW_SET_RANDOMIZATION_DETAILS"
+  * ReceiverList{ec17feb 707 com.android.systemui/10086/u-1 remote:a0ed73a}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=-1
+    Filter #0: BroadcastFilter{81f4148}
+      Action: "com.android.systemui.demo"
+      requiredPermission=android.permission.DUMP
+  * ReceiverList{ff0fd14 1396 com.ratta.settings/1000/u0 remote:a50db67}
+    app=1396:com.ratta.settings/1000 pid=1396 uid=1000 user=0
+    Filter #0: BroadcastFilter{83009bd}
+      Action: "com.ratta.supernote.screencast.intent.action.FILE_START"
+      Action: "com.ratta.supernote.screencast.intent.action.FILE_STOP"
+  * ReceiverList{f61657 1371 com.ratta.supernote.launcher/1000/u0 remote:aef53d6}
+    app=1371:com.ratta.supernote.launcher/1000 pid=1371 uid=1000 user=0
+    Filter #0: BroadcastFilter{1e03544}
+      Action: "supernote_account_loginout"
+      Action: "com.ratta.supernote.filesync.action.CLOUD_CHANGED"
+      Action: "com.ratta.supernote.filesync.action.START_FILE_SYNC"
+      Action: "com.ratta.supernote.filesync.action.SWITCH_CHANGED"
+      Action: "com.ratta.supernote.filesync.action.SELECTED_DIR_CHANGED"
+      Action: "com.ratta.supernote.filesync.action.CHANGE_SERVER"
+      Action: "com.ratta.supernote.launcher.changeAccount"
+      Action: "update_appdata_sync_progress"
+      Action: "add_appdata_auto_sync_state"
+  * ReceiverList{dfe62ba 390 system/1000/u-1 local:adf57e5}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{d40e56b}
+      Action: "android.intent.action.USER_REMOVED"
+  * ReceiverList{f694b20 707 com.android.systemui/10086/u0 remote:318aa23}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{f78ecd9}
+      Action: "android.intent.action.ACTION_SHUTDOWN"
+  * ReceiverList{9a907c0 390 system/1000/u-1 local:4f543}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{bd4fcf9}
+      Action: "android.intent.action.PACKAGE_ADDED"
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Action: "android.intent.action.PACKAGE_CHANGED"
+      Action: "android.intent.action.QUERY_PACKAGE_RESTART"
+      Action: "android.intent.action.PACKAGE_RESTARTED"
+      Action: "android.intent.action.PACKAGE_DATA_CLEARED"
+      Scheme: "package"
+    Filter #1: BroadcastFilter{59c43e}
+      Action: "android.intent.action.UID_REMOVED"
+      Action: "android.intent.action.USER_STOPPED"
+      Action: "android.intent.action.PACKAGES_SUSPENDED"
+      Action: "android.intent.action.PACKAGES_UNSUSPENDED"
+    Filter #2: BroadcastFilter{5f7a29f}
+      Action: "android.intent.action.EXTERNAL_APPLICATIONS_AVAILABLE"
+      Action: "android.intent.action.EXTERNAL_APPLICATIONS_UNAVAILABLE"
+  * ReceiverList{986202 390 system/1000/u0 local:a00274d}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{e4a8713}
+      Action: "android.intent.action.OVERLAY_CHANGED"
+      Scheme: "package"
+  * ReceiverList{aab41b8 390 system/1000/u0 local:5547c1b}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{5413b91}
+      Action: "android.intent.action.USER_SWITCHED"
+      Action: "android.intent.action.USER_REMOVED"
+      Action: "android.telephony.action.DEFAULT_SUBSCRIPTION_CHANGED"
+      Action: "android.telephony.action.MULTI_SIM_CONFIG_CHANGED"
+  * ReceiverList{f56e18 1371 com.ratta.supernote.launcher/1000/u0 remote:8b41dfb}
+    app=1371:com.ratta.supernote.launcher/1000 pid=1371 uid=1000 user=0
+    Filter #0: BroadcastFilter{e9b6071}
+      Action: "android.intent.action.LOCALE_CHANGED"
+      Action: "com.ratta.supernote.settings.fontsize.change"
+  * ReceiverList{361edaf 1126 android.process.media/10063/u0 remote:cc1118e}
+    app=1126:android.process.media/u0a63 pid=1126 uid=10063 user=0
+    Filter #0: BroadcastFilter{b77b5bc}
+      Action: "android.intent.action.BATTERY_CHANGED"
+  * ReceiverList{3d19bab 390 system/1000/u-1 local:a309fa}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{eef9208}
+      Action: "android.intent.action.USER_REMOVED"
+      Action: "android.intent.action.USER_STARTED"
+  * ReceiverList{7b09036 390 system/1000/u0 local:4881dd1}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{1e20b37}
+      Action: "android.intent.action.SCREENSHOT"
+  * ReceiverList{7d7547f 707 com.android.systemui/10086/u0 remote:c3919e}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{ba7dc4c}
+      Action: "com.android.settingslib.action.REGISTER_SLICE_RECEIVER"
+  * ReceiverList{252328e 390 system/1000/u0 local:7ebf289}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{3afaaf}
+      Action: "android.os.action.POWER_SAVE_WHITELIST_CHANGED"
+  * ReceiverList{a8213a4 707 com.android.systemui/10086/u-1 remote:354f237}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=-1
+    Filter #0: BroadcastFilter{36850d}
+      Action: "android.intent.action.USER_SWITCHED"
+  * ReceiverList{2dd358a 8962 com.android.bluetooth/1002/u0 remote:a9d73f5}
+    app=8962:com.android.bluetooth/1002 pid=8962 uid=1002 user=0
+    Filter #0: BroadcastFilter{13c07fb}
+      Action: "android.bluetooth.headset.profile.action.CONNECTION_STATE_CHANGED"
+      Action: "android.bluetooth.a2dp.profile.action.CONNECTION_STATE_CHANGED"
+      Action: "android.bluetooth.device.action.ACL_CONNECTED"
+      Action: "android.bluetooth.device.action.UUID"
+      Action: "android.bluetooth.adapter.action.STATE_CHANGED"
+      Action: "android.bluetooth.a2dp.profile.action.ACTIVE_DEVICE_CHANGED"
+      Action: "android.bluetooth.headset.profile.action.ACTIVE_DEVICE_CHANGED"
+      Action: "android.bluetooth.hearingaid.profile.action.ACTIVE_DEVICE_CHANGED"
+  * ReceiverList{4193d99 390 system/1000/u-1 local:78966e0}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{cda085e}
+      Action: "android.intent.action.PACKAGE_ADDED"
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Action: "android.intent.action.PACKAGE_CHANGED"
+      Action: "android.intent.action.QUERY_PACKAGE_RESTART"
+      Action: "android.intent.action.PACKAGE_RESTARTED"
+      Action: "android.intent.action.PACKAGE_DATA_CLEARED"
+      Scheme: "package"
+    Filter #1: BroadcastFilter{e16643f}
+      Action: "android.intent.action.UID_REMOVED"
+      Action: "android.intent.action.USER_STOPPED"
+      Action: "android.intent.action.PACKAGES_SUSPENDED"
+      Action: "android.intent.action.PACKAGES_UNSUSPENDED"
+    Filter #2: BroadcastFilter{9ce110c}
+      Action: "android.intent.action.EXTERNAL_APPLICATIONS_AVAILABLE"
+      Action: "android.intent.action.EXTERNAL_APPLICATIONS_UNAVAILABLE"
+  * ReceiverList{f73a6f4 707 com.android.systemui/10086/u0 remote:dae80c7}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{5d49e1d}
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Action: "android.intent.action.PACKAGE_RESTARTED"
+      Scheme: "package"
+  * ReceiverList{2e34848 390 system/1000/u0 local:f8542eb}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{a7be6e1}
+      Action: "com.android.server.action.NETWORK_STATS_POLL"
+      requiredPermission=android.permission.READ_NETWORK_USAGE_HISTORY
+  * ReceiverList{397669f 390 system/1000/u0 local:d4e183e}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{6b553ec}
+      Action: "android.os.action.CHARGING"
+      Action: "android.os.action.DISCHARGING"
+      Action: "android.os.action.POWER_SAVE_WHITELIST_CHANGED"
+  * ReceiverList{10bbd3d 707 com.android.systemui/10086/u-1 remote:3e54e94}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=-1
+    Filter #0: BroadcastFilter{fd65932}
+      Action: "android.intent.action.USER_UNLOCKED"
+  * ReceiverList{dc5f8f6 390 system/1000/u0 local:4e2b191}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{36a24f7}
+      Action: "android.intent.action.LOCALE_CHANGED"
+  * ReceiverList{5e79a59 390 system/1000/u0 local:3d83ea0}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{e7a061e}
+      Action: "android.bluetooth.device.action.ALIAS_CHANGED"
+  * ReceiverList{898f7e3 390 system/1000/u0 local:969d412}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{13ae5e0}
+      Action: "android.app.action.ENTER_CAR_MODE_PRIORITIZED"
+      Action: "android.app.action.EXIT_CAR_MODE_PRIORITIZED"
+  * ReceiverList{9b3b223 390 system/1000/u0 local:a2e0f52}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{bdbb320}
+      Action: "android.intent.action.HDMI_PLUGGED"
+  * ReceiverList{59d321a 707 com.android.systemui/10086/u0 remote:14448c5}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{34e714b}
+      Action: "android.intent.action.BATTERY_CHANGED"
+  * ReceiverList{ce69be9 5352 com.ratta.supernote.browser/1000/u0 remote:df30c70}
+    app=5352:com.ratta.supernote.browser/1000 pid=5352 uid=1000 user=0
+    Filter #0: BroadcastFilter{e7906e}
+      Action: "android.intent.action.HEADSET_PLUG"
+  * ReceiverList{390c6c3 390 system/1000/u0 local:7f61272}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{f063b40}
+      Action: "android.intent.action.USER_UNLOCKED"
+  * ReceiverList{4be7d08 390 system/1000/u0 local:32d52ab}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{b63dca1}
+      Action: "android.telephony.action.CARRIER_CONFIG_CHANGED"
+  * ReceiverList{18d1362 390 system/1000/u0 local:7bd422d}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{4c54cf3}
+      Action: "android.intent.action.CLOSE_SYSTEM_DIALOGS"
+  * ReceiverList{cf6153a 8962 com.android.bluetooth/1002/u0 remote:1f44465}
+    app=8962:com.android.bluetooth/1002 pid=8962 uid=1002 user=0
+    Filter #0: BroadcastFilter{41ae5eb}
+      Action: "android.bluetooth.headset.profile.action.CONNECTION_STATE_CHANGED"
+      Action: "android.bluetooth.headsetclient.profile.action.CONNECTION_STATE_CHANGED"
+      Action: "android.bluetooth.hearingaid.profile.action.CONNECTION_STATE_CHANGED"
+      Action: "android.bluetooth.a2dp.profile.action.CONNECTION_STATE_CHANGED"
+      Action: "android.bluetooth.a2dp-sink.profile.action.CONNECTION_STATE_CHANGED"
+      Action: "android.bluetooth.hiddevice.profile.action.CONNECTION_STATE_CHANGED"
+      Action: "android.bluetooth.input.profile.action.CONNECTION_STATE_CHANGED"
+      Action: "android.bluetooth.avrcp-controller.profile.action.CONNECTION_STATE_CHANGED"
+      Action: "android.bluetooth.pan.profile.action.CONNECTION_STATE_CHANGED"
+      Action: "android.bluetooth.map.profile.action.CONNECTION_STATE_CHANGED"
+      Action: "android.bluetooth.mapmce.profile.action.CONNECTION_STATE_CHANGED"
+      Action: "android.bluetooth.sap.profile.action.CONNECTION_STATE_CHANGED"
+      Action: "android.bluetooth.pbapclient.profile.action.CONNECTION_STATE_CHANGED"
+  * ReceiverList{c8aa4b3 390 system/1000/u0 local:3b5f222}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{aa8da70}
+      Action: "android.intent.action.DOCK_EVENT"
+  * ReceiverList{f9d94ed 707 com.android.systemui/10086/u0 remote:29df704}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{5c6cf22}
+      Action: "android.intent.action.USER_REMOVED"
+  * ReceiverList{e2447c4 707 com.android.systemui/10086/u0 remote:34ce2d7}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{8e876ad}
+      Action: "com.android.systemui.RELOAD_LATENCY_TRACKER_PROPERTY"
+  * ReceiverList{8f845f5 390 system/1000/u-1 local:2b0272c}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{7849f8a}
+      Action: "android.intent.action.PACKAGE_ADDED"
+  * ReceiverList{8a2ed2c 390 system/1000/u0 local:1429cdf}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{daa93f5}
+      Action: "android.intent.action.ACTION_SHUTDOWN"
+      mPriority=100, mOrder=0, mHasStaticPartialTypes=false, mHasDynamicPartialTypes=false
+  * ReceiverList{6c47152 390 system/1000/u-1 local:c40a1dd}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{3976c23}
+      Action: "android.intent.action.CONFIGURATION_CHANGED"
+  * ReceiverList{2b70a76 390 system/1000/u0 local:88f1911}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{a639877}
+      Action: "com.action.OPT_CONFIG_DPI"
+  * ReceiverList{3fe86cd 707 com.android.systemui/10086/u-1 remote:5c60464}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=-1
+    Filter #0: BroadcastFilter{b82}
+      Action: "com.android.facelock.FACE_UNLOCK_STARTED"
+  * ReceiverList{55f8772 860 com.android.phone/1001/u0 remote:9dfbc7d}
+    app=860:com.android.phone/1001 pid=860 uid=1001 user=0
+    Filter #0: BroadcastFilter{91d97c3}
+      Action: "android.intent.action.LOCALE_CHANGED"
+    Filter #1: BroadcastFilter{9a93840}
+      Action: "android.intent.action.ACTION_RADIO_OFF"
+    Filter #2: BroadcastFilter{db0a379}
+      Action: "android.telephony.action.CARRIER_CONFIG_CHANGED"
+    Filter #3: BroadcastFilter{e9aa8be}
+      Action: "android.telephony.action.NETWORK_COUNTRY_CHANGED"
+  * ReceiverList{f9230cc 390 system/1000/u0 local:f5c2aff}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{5e51f15}
+      Action: "android.intent.action.PACKAGE_ADDED"
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Action: "android.intent.action.PACKAGE_CHANGED"
+      Scheme: "package"
+    Filter #1: BroadcastFilter{5859791}
+      Action: "android.intent.action.EXTERNAL_APPLICATIONS_AVAILABLE"
+      Action: "android.intent.action.EXTERNAL_APPLICATIONS_UNAVAILABLE"
+  * ReceiverList{31c9ed7 1371 com.ratta.supernote.launcher/1000/u0 remote:7f0ae56}
+    app=1371:com.ratta.supernote.launcher/1000 pid=1371 uid=1000 user=0
+    Filter #0: BroadcastFilter{cdf53c4}
+      Action: "com.ratta.supernote.launcher.BroadcastReceiver.slidebarstatusbar"
+  * ReceiverList{1bff5c7 8962 com.android.bluetooth/1002/u0 remote:2a04b06}
+    app=8962:com.android.bluetooth/1002 pid=8962 uid=1002 user=0
+    Filter #0: BroadcastFilter{a8877f4}
+      Action: "android.intent.action.USER_SWITCHED"
+      Action: "android.intent.action.USER_UNLOCKED"
+  * ReceiverList{83075fa 390 system/1000/u-1 local:18cb025}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{9f097ab}
+      Action: "android.intent.action.USER_REMOVED"
+  * ReceiverList{cc47beb 1371 com.ratta.supernote.launcher/1000/u0 remote:a90433a}
+    app=1371:com.ratta.supernote.launcher/1000 pid=1371 uid=1000 user=0
+    Filter #0: BroadcastFilter{2c8d48}
+      Action: "android.intent.action.CONFIGURATION_CHANGED"
+  * ReceiverList{d2e5817 5352 com.ratta.supernote.browser/1000/u0 remote:53c8496}
+    app=5352:com.ratta.supernote.browser/1000 pid=5352 uid=1000 user=0
+    Filter #0: BroadcastFilter{45cb404}
+      Action: "android.bluetooth.headset.profile.action.CONNECTION_STATE_CHANGED"
+  * ReceiverList{bfbf72b 390 system/1000/u0 local:ad7a37a}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{5d98788}
+      Action: "android.os.action.SETTING_RESTORED"
+  * ReceiverList{c1ee9f2 1371 com.ratta.supernote.launcher/1000/u0 remote:14d18fd}
+    app=1371:com.ratta.supernote.launcher/1000 pid=1371 uid=1000 user=0
+    Filter #0: BroadcastFilter{79d8843}
+      Action: "android.intent.action.ACTION_POWER_DISCONNECTED"
+      mPriority=1000, mOrder=0, mHasStaticPartialTypes=false, mHasDynamicPartialTypes=false
+  * ReceiverList{ed7fa3f 771 com.android.networkstack.process/1073/u0 remote:3ec365e}
+    app=771:com.android.networkstack.process/1073 pid=771 uid=1073 user=0
+    Filter #0: BroadcastFilter{beeef0c}
+      Action: "android.hardware.usb.action.USB_STATE"
+      Action: "android.net.conn.CONNECTIVITY_CHANGE"
+      Action: "android.net.wifi.WIFI_AP_STATE_CHANGED"
+      Action: "android.intent.action.CONFIGURATION_CHANGED"
+      Action: "android.net.wifi.p2p.CONNECTION_STATE_CHANGE"
+      Action: "android.os.action.USER_RESTRICTIONS_CHANGED"
+      Action: "android.net.conn.RESTRICT_BACKGROUND_CHANGED"
+    Filter #1: BroadcastFilter{2415a6a}
+      Action: "com.android.server.connectivity.tethering.DISABLE_TETHERING"
+      requiredPermission=android.permission.MAINLINE_NETWORK_STACK
+  * ReceiverList{3d1a252 707 com.android.systemui/10086/u0 remote:76ff6dd}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{d234923}
+      Action: "android.intent.action.CLOSE_SYSTEM_DIALOGS"
+  * ReceiverList{933dd73 390 system/1000/u0 local:c5195e2}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{2808430}
+      Action: "android.app.action.DEVICE_POLICY_MANAGER_STATE_CHANGED"
+      mPriority=1000, mOrder=0, mHasStaticPartialTypes=false, mHasDynamicPartialTypes=false
+  * ReceiverList{63a30a8 707 com.android.systemui/10086/u0 remote:57f10cb}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{b8a17c1}
+      Action: "android.intent.action.DATE_CHANGED"
+      Action: "android.intent.action.LOCALE_CHANGED"
+  * ReceiverList{f5fcb7d 707 com.android.systemui/10086/u0 remote:63add4}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{b77ea72}
+      Action: "android.intent.action.TIMEZONE_CHANGED"
+  * ReceiverList{9217707 1396 com.ratta.settings/1000/u0 remote:4fe0946}
+    app=1396:com.ratta.settings/1000 pid=1396 uid=1000 user=0
+    Filter #0: BroadcastFilter{bee0034}
+      Action: "com.ratta.supernote.screencast.intent.action.FILE_START"
+      Action: "com.ratta.supernote.screencast.intent.action.FILE_STOP"
+  * ReceiverList{6af4b93 860 com.android.phone/1001/u-1 remote:13b6882}
+    app=860:com.android.phone/1001 pid=860 uid=1001 user=-1
+    Filter #0: BroadcastFilter{85c27d0}
+      Action: "android.intent.action.USER_FOREGROUND"
+  * ReceiverList{71b191e 390 system/1000/u0 local:4e51959}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{36505ff}
+      Action: "com.android.server.wifi.action.NetworkSuggestion.USER_ALLOWED_APP"
+      Action: "com.android.server.wifi.action.NetworkSuggestion.USER_DISALLOWED_APP"
+      Action: "com.android.server.wifi.action.NetworkSuggestion.USER_DISMISSED"
+  * ReceiverList{e188bb6 390 system/1000/u-1 local:eecd751}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{fc920b7}
+      Action: "android.intent.action.PACKAGE_CHANGED"
+      Action: "android.intent.action.PACKAGE_ADDED"
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Scheme: "package"
+      mPriority=1000, mOrder=0, mHasStaticPartialTypes=false, mHasDynamicPartialTypes=false
+  * ReceiverList{344d262 860 com.android.phone/1001/u0 remote:8909d2d}
+    app=860:com.android.phone/1001 pid=860 uid=1001 user=0
+    Filter #0: BroadcastFilter{6339ff3}
+      Action: "android.telephony.action.CARRIER_CONFIG_CHANGED"
+      Action: "android.telephony.action.SIM_CARD_STATE_CHANGED"
+      Action: "android.telephony.action.SIM_APPLICATION_STATE_CHANGED"
+    Filter #1: BroadcastFilter{7a954b0}
+      Action: "android.intent.action.PACKAGE_ADDED"
+      Action: "android.intent.action.PACKAGE_REPLACED"
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Scheme: "package"
+  * ReceiverList{3f65b3e 390 system/1000/u0 local:6398ff9}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{fa5ed9f}
+      Action: "android.intent.action.USER_ADDED"
+      Action: "android.intent.action.USER_REMOVED"
+  * ReceiverList{354bd5a 1553 com.android.inputmethod.keyboard/1000/u0 remote:8c1f905}
+    app=1553:com.android.inputmethod.keyboard/1000 pid=1553 uid=1000 user=0
+    Filter #0: BroadcastFilter{a623b8b}
+      Action: "android.intent.action.SCREEN_OFF"
+      Action: "android.intent.action.SCREEN_ON"
+      Action: "keyboard_show"
+      Action: "keyboard_hide"
+      Action: "com.ratta.launcher.wifitrans.intent.action.START"
+      Action: "com.ratta.launcher.wifitrans.intent.action.STOP"
+  * ReceiverList{7827cdf 8962 com.android.bluetooth/1002/u0 remote:aba9f7e}
+    app=8962:com.android.bluetooth/1002 pid=8962 uid=1002 user=0
+    Filter #0: BroadcastFilter{8154d2c}
+      Action: "com.android.bluetooth.btservice.action.ALARM_WAKEUP"
+  * ReceiverList{117df5b 771 com.android.networkstack.process/1073/u0 remote:7ae4e6a}
+    app=771:com.android.networkstack.process/1073 pid=771 uid=1073 user=0
+    Filter #0: BroadcastFilter{89a03f8}
+      Action: "android.os.action.DEVICE_IDLE_MODE_CHANGED"
+  * ReceiverList{45f2100 8962 com.android.bluetooth/1002/u0 remote:24aab83}
+    app=8962:com.android.bluetooth/1002 pid=8962 uid=1002 user=0
+    Filter #0: BroadcastFilter{e8f3d39}
+      Action: "android.bluetooth.headset.action.HF_INDICATORS_VALUE_CHANGED"
+      Action: "android.bluetooth.headset.action.VENDOR_SPECIFIC_HEADSET_EVENT"
+      Action: "android.bluetooth.headset.profile.action.CONNECTION_STATE_CHANGED"
+      Category: "android.bluetooth.headset.intent.category.companyid.85"
+      Category: "android.bluetooth.headset.intent.category.companyid.76"
+  * ReceiverList{84f6449 860 com.android.phone/1001/u0 remote:b9a3a50}
+    app=860:com.android.phone/1001 pid=860 uid=1001 user=0
+    Filter #0: BroadcastFilter{3d2214e}
+      Action: "android.telephony.action.CARRIER_CONFIG_CHANGED"
+  * ReceiverList{952c100 390 system/1000/u0 local:a48cb83}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{50a5d39}
+      Action: "android.intent.action.DEVICE_STORAGE_LOW"
+      Action: "android.intent.action.DEVICE_STORAGE_OK"
+  * ReceiverList{ef2c46d 390 system/1000/u-1 local:5543484}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{e8508a2}
+      Action: "android.intent.action.PACKAGE_ADDED"
+      Action: "android.intent.action.PACKAGE_CHANGED"
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Scheme: "package"
+  * ReceiverList{744b65 390 system/1000/u-1 local:d8c1c5c}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{59b103a}
+      Action: "android.intent.action.PACKAGE_ADDED"
+      Action: "android.intent.action.PACKAGE_CHANGED"
+      Scheme: "package"
+    Filter #1: BroadcastFilter{8d3c4eb}
+      Action: "android.intent.action.USER_REMOVED"
+  * ReceiverList{5ed2212 1513 com.ratta.supernote.calendar/1000/u0 remote:c4e9d9d}
+    app=1513:com.ratta.supernote.calendar/1000 pid=1513 uid=1000 user=0
+    Filter #0: BroadcastFilter{2452de3}
+      Action: "com.ratta.settings.restore_calendar_start"
+      Action: "com.ratta.settings.restore_calendar_end"
+  * ReceiverList{6ef17fe 1396 com.ratta.settings/1000/u0 remote:e6047b9}
+    app=1396:com.ratta.settings/1000 pid=1396 uid=1000 user=0
+    Filter #0: BroadcastFilter{990cb5f}
+      Action: "com.ratta.supernote.screencast.intent.action.FILE_START"
+      Action: "com.ratta.supernote.screencast.intent.action.FILE_STOP"
+  * ReceiverList{842e99a 390 system/1000/u0 local:7982e45}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{ec692cb}
+      Action: "android.net.conn.CONNECTIVITY_CHANGE"
+      requiredPermission=android.permission.NETWORK_STACK
+  * ReceiverList{19a7d65 390 system/1000/u0 local:383d65c}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{21a5a3a}
+      Action: "android.intent.action.ACTION_DEFAULT_DATA_SUBSCRIPTION_CHANGED"
+  * ReceiverList{3c2662f 390 system/1000/u0 local:5ee1c0e}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{c42043c}
+      Action: "android.intent.action.BATTERY_CHANGED"
+      mPriority=1000, mOrder=0, mHasStaticPartialTypes=false, mHasDynamicPartialTypes=false
+  * ReceiverList{76074e4 1553 com.android.inputmethod.keyboard/1000/u0 remote:1971077}
+    app=1553:com.android.inputmethod.keyboard/1000 pid=1553 uid=1000 user=0
+    Filter #0: BroadcastFilter{4076d4d}
+      Action: "hw_type_change"
+      Action: "com.ratta.supernote.dialog.system_dialog"
+  * ReceiverList{e05cc88 707 com.android.systemui/10086/u0 remote:5ca302b}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{5f9b621}
+      Action: "android.intent.action.USER_UNLOCKED"
+  * ReceiverList{84bb9d9 8962 com.android.bluetooth/1002/u0 remote:1c32c20}
+    app=8962:com.android.bluetooth/1002 pid=8962 uid=1002 user=0
+    Filter #0: BroadcastFilter{1b46f9e}
+      Action: "android.bluetooth.a2dp.profile.action.CONNECTION_STATE_CHANGED"
+  * ReceiverList{adbd87c 390 system/1000/u0 local:e89e36f}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{7792505}
+      Action: "android.hardware.display.action.WIFI_DISPLAY_STATUS_CHANGED"
+  * ReceiverList{d0a052 8962 com.android.bluetooth/1002/u0 remote:9342cdd}
+    app=8962:com.android.bluetooth/1002 pid=8962 uid=1002 user=0
+    Filter #0: BroadcastFilter{b196f23}
+      Action: "android.bluetooth.device.action.BOND_STATE_CHANGED"
+  * ReceiverList{bc45ce9 860 com.android.phone/1001/u-1 remote:49b3170}
+    app=860:com.android.phone/1001 pid=860 uid=1001 user=-1
+    Filter #0: BroadcastFilter{c20bd6e}
+      Action: "android.telephony.action.CARRIER_CONFIG_CHANGED"
+  * ReceiverList{38276a7 390 system/1000/u-1 local:28ac366}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{add9754}
+      Action: "android.intent.action.USER_STARTED"
+      Action: "android.intent.action.USER_STOPPED"
+      Action: "android.intent.action.USER_ADDED"
+      Action: "android.intent.action.USER_REMOVED"
+      Action: "android.intent.action.USER_UNLOCKED"
+    Filter #1: BroadcastFilter{edb45f9}
+      Action: "android.intent.action.PACKAGE_ADDED"
+      Action: "android.intent.action.PACKAGE_REPLACED"
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Scheme: "package"
+  * ReceiverList{66db05d 390 system/1000/u-1 local:fd89a34}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{d5e9dd2}
+      Action: "android.intent.action.PACKAGE_ADDED"
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Action: "android.intent.action.PACKAGE_CHANGED"
+      Action: "android.intent.action.QUERY_PACKAGE_RESTART"
+      Action: "android.intent.action.PACKAGE_RESTARTED"
+      Action: "android.intent.action.PACKAGE_DATA_CLEARED"
+      Scheme: "package"
+    Filter #1: BroadcastFilter{7cb5ea3}
+      Action: "android.intent.action.UID_REMOVED"
+      Action: "android.intent.action.USER_STOPPED"
+      Action: "android.intent.action.PACKAGES_SUSPENDED"
+      Action: "android.intent.action.PACKAGES_UNSUSPENDED"
+    Filter #2: BroadcastFilter{d7f25a0}
+      Action: "android.intent.action.EXTERNAL_APPLICATIONS_AVAILABLE"
+      Action: "android.intent.action.EXTERNAL_APPLICATIONS_UNAVAILABLE"
+  * ReceiverList{91215c4 8962 com.android.bluetooth/1002/u0 remote:d3928d7}
+    app=8962:com.android.bluetooth/1002 pid=8962 uid=1002 user=0
+    Filter #0: BroadcastFilter{8ed2cad}
+      Action: "android.bluetooth.device.action.BOND_STATE_CHANGED"
+      Action: "android.bluetooth.adapter.action.STATE_CHANGED"
+  * ReceiverList{bca756a 707 com.android.systemui/10086/u0 remote:2ba4755}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{ef67a5b}
+      Action: "android.intent.action.SCREEN_OFF"
+  * ReceiverList{9e21435 707 com.android.systemui/10086/u0 remote:b83466c}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{d68f0ca}
+      requiredPermission=com.android.systemui.permission.SELF
+  * ReceiverList{a82cb5c 707 com.android.systemui/10086/u-1 remote:3b55cf}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=-1
+    Filter #0: BroadcastFilter{8cece65}
+      Action: "android.intent.action.SCREEN_OFF"
+  * ReceiverList{86f17e0 707 com.android.systemui/10086/u0 remote:c16b1e3}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{7d39a99}
+      Action: "android.os.action.ACTION_EFFECTS_SUPPRESSOR_CHANGED"
+  * ReceiverList{4b92e9 707 com.android.systemui/10086/u0 remote:2857f70}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{26bb6e}
+      Action: "android.intent.action.USER_INFO_CHANGED"
+  * ReceiverList{33b8ace 860 com.android.phone/1001/u0 remote:e3e83c9}
+    app=860:com.android.phone/1001 pid=860 uid=1001 user=0
+    Filter #0: BroadcastFilter{df90def}
+      Action: "android.intent.action.ACTION_DEFAULT_DATA_SUBSCRIPTION_CHANGED"
+  * ReceiverList{ddf30ce 390 system/1000/u0 local:3101c9}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{63abbef}
+      Action: "android.intent.action.DEVICE_STORAGE_LOW"
+      Action: "android.intent.action.DEVICE_STORAGE_OK"
+  * ReceiverList{189f391 860 com.android.phone/1001/u-1 remote:c43d9b8}
+    app=860:com.android.phone/1001 pid=860 uid=1001 user=-1
+    Filter #0: BroadcastFilter{31912f6}
+      Action: "android.intent.action.PACKAGE_ADDED"
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Action: "android.intent.action.PACKAGE_CHANGED"
+      Action: "android.intent.action.QUERY_PACKAGE_RESTART"
+      Action: "android.intent.action.PACKAGE_RESTARTED"
+      Scheme: "package"
+  * ReceiverList{3dacb5e 390 system/1000/u-1 local:5672c99}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{6d36b3f}
+      Action: "android.intent.action.USER_INITIALIZE"
+      Action: "android.intent.action.USER_REMOVED"
+  * ReceiverList{ed2bc4d 390 system/1000/u0 local:21b9fe4}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{5a7d302}
+      Action: "android.intent.action.MANAGED_PROFILE_ADDED"
+      Action: "android.intent.action.MANAGED_PROFILE_REMOVED"
+  * ReceiverList{25fd411 390 system/1000/u-1 local:23aec38}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{b90a976}
+      Action: "android.intent.action.PACKAGE_ADDED"
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Action: "android.intent.action.PACKAGE_CHANGED"
+      Action: "android.intent.action.QUERY_PACKAGE_RESTART"
+      Action: "android.intent.action.PACKAGE_RESTARTED"
+      Action: "android.intent.action.PACKAGE_DATA_CLEARED"
+      Scheme: "package"
+    Filter #1: BroadcastFilter{77e4b77}
+      Action: "android.intent.action.UID_REMOVED"
+      Action: "android.intent.action.USER_STOPPED"
+      Action: "android.intent.action.PACKAGES_SUSPENDED"
+      Action: "android.intent.action.PACKAGES_UNSUSPENDED"
+    Filter #2: BroadcastFilter{ce93e4}
+      Action: "android.intent.action.EXTERNAL_APPLICATIONS_AVAILABLE"
+      Action: "android.intent.action.EXTERNAL_APPLICATIONS_UNAVAILABLE"
+  * ReceiverList{6d886f3 771 com.android.networkstack.process/1073/u0 remote:360f562}
+    app=771:com.android.networkstack.process/1073 pid=771 uid=1073 user=0
+    Filter #0: BroadcastFilter{641afb0}
+      Action: "com.android.networkstack.tethering.PROVISIONING_RECHECK_ALARM"
+  * ReceiverList{f8cbe97 707 com.android.systemui/10086/u0 remote:f127516}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{c95884}
+      Action: "com.android.systemui.action.SNOOZE_VOLUME"
+      requiredPermission=android.permission.MOUNT_UNMOUNT_FILESYSTEMS
+  * ReceiverList{5332a1f 390 system/1000/u0 local:3b8b9be}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{98916c}
+      Action: "android.intent.action.DEVICE_STORAGE_LOW"
+  * ReceiverList{e3a6acc 707 com.android.systemui/10086/u0 remote:ef90cff}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{131d115}
+      Action: "android.net.wifi.STATE_CHANGE"
+  * ReceiverList{aa4de52 390 system/1000/u-1 local:cdaa2dd}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{95bd523}
+      Action: "android.intent.action.PACKAGE_ADDED"
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Action: "android.intent.action.PACKAGE_CHANGED"
+      Scheme: "package"
+      Ssp: "PatternMatcher{LITERAL: com.android.webview}"
+    Filter #1: BroadcastFilter{31c9a20}
+      Action: "android.intent.action.USER_STARTED"
+      Action: "android.intent.action.USER_REMOVED"
+  * ReceiverList{d476 8962 com.android.bluetooth/1002/u0 remote:d19cb11}
+    app=8962:com.android.bluetooth/1002 pid=8962 uid=1002 user=0
+    Filter #0: BroadcastFilter{a5a9a77}
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Action: "android.intent.action.PACKAGE_DATA_CLEARED"
+      Action: "android.intent.action.PACKAGE_ADDED"
+      Action: "android.intent.action.PACKAGE_CHANGED"
+      Scheme: "package"
+  * ReceiverList{9b3b5c4 390 system/1000/u0 local:add48d7}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{c7e4cad}
+      Action: "android.intent.action.TIME_SET"
+  * ReceiverList{78da6a5 390 system/1000/u0 local:290dc9c}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{8b46a7a}
+      Action: "com.android.server.NetworkTimeUpdateService.action.POLL"
+  * ReceiverList{ef7c57a 390 system/1000/u0 local:7a98da5}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{406712b}
+      Action: "android.intent.action.TIME_SET"
+      Action: "android.intent.action.TIMEZONE_CHANGED"
+      Action: "ScheduleConditionProvider.EVALUATE"
+      Action: "android.app.action.NEXT_ALARM_CLOCK_CHANGED"
+  * ReceiverList{49c7138 707 com.android.systemui/10086/u0 remote:b96b99b}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{a6b7511}
+      Action: "com.android.settingslib.action.UNREGISTER_SLICE_RECEIVER"
+  * ReceiverList{3696be6 707 com.android.systemui/10086/u-1 remote:8515a41}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=-1
+    Filter #0: BroadcastFilter{ca73527}
+      Action: "android.app.action.DEVICE_POLICY_MANAGER_STATE_CHANGED"
+  * ReceiverList{6e9ef2b 707 com.android.systemui/10086/u-1 remote:5627b7a}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=-1
+    Filter #0: BroadcastFilter{ebc1f88}
+      Action: "android.intent.action.MANAGED_PROFILE_REMOVED"
+  * ReceiverList{1cdeb67 390 system/1000/u0 local:93c1326}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{b10cd14}
+      Action: "android.intent.action.PACKAGE_ADDED"
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Action: "android.intent.action.PACKAGE_CHANGED"
+      Action: "android.intent.action.PACKAGE_REPLACED"
+      Action: "android.intent.action.PACKAGE_RESTARTED"
+      Scheme: "package"
+  * ReceiverList{1402f50 707 com.android.systemui/10086/u-1 remote:708c113}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=-1
+    Filter #0: BroadcastFilter{e9eb549}
+      Action: "SYSTEM_ACTION_BACK"
+      Action: "SYSTEM_ACTION_HOME"
+      Action: "SYSTEM_ACTION_RECENTS"
+      Action: "SYSTEM_ACTION_NOTIFICATIONS"
+      Action: "SYSTEM_ACTION_QUICK_SETTINGS"
+      Action: "SYSTEM_ACTION_POWER_DIALOG"
+      Action: "SYSTEM_ACTION_LOCK_SCREEN"
+      Action: "SYSTEM_ACTION_TAKE_SCREENSHOT"
+      Action: "SYSTEM_ACTION_ACCESSIBILITY_BUTTON"
+      Action: "SYSTEM_ACTION_ACCESSIBILITY_BUTTON_MENU"
+      Action: "SYSTEM_ACTION_ACCESSIBILITY_SHORTCUT"
+      requiredPermission=com.android.systemui.permission.SELF
+  * ReceiverList{1783c3b 860 com.android.phone/1001/u0 remote:d492ca}
+    app=860:com.android.phone/1001 pid=860 uid=1001 user=0
+    Filter #0: BroadcastFilter{32dcf58}
+      Action: "android.telephony.action.CARRIER_CONFIG_CHANGED"
+      Action: "android.telephony.action.NETWORK_COUNTRY_CHANGED"
+  * ReceiverList{d59f48f 1765 com.ratta.supernote.task/1000/u0 remote:1cb67ee}
+    app=1765:com.ratta.supernote.task/1000 pid=1765 uid=1000 user=0
+    Filter #0: BroadcastFilter{d6ae31c}
+      Action: "com.ratta.supernote.launcher.clicksync"
+      Action: "add_appdata_auto_sync_state"
+      Action: "supernote_account_loginout"
+      Action: "private_cloud_account_loginout"
+      Action: "com.ratta.supernote.launcher.changeAccount"
+      Action: "com.ratta.supernote.action.URL_CHANGE"
+  * ReceiverList{f8282b9 707 com.android.systemui/10086/u-1 remote:ea60c80}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=-1
+    Filter #0: BroadcastFilter{27c36fe}
+      Action: "android.intent.action.MANAGED_PROFILE_UNAVAILABLE"
+  * ReceiverList{238b1b2 707 com.android.systemui/10086/u-1 remote:d9627bd}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=-1
+    Filter #0: BroadcastFilter{9f41503}
+      Action: "android.intent.action.MANAGED_PROFILE_AVAILABLE"
+  * ReceiverList{61fdae9 390 system/1000/u-1 local:55de770}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{979636e}
+      Action: "android.intent.action.PACKAGE_FULLY_REMOVED"
+      Scheme: "package"
+    Filter #1: BroadcastFilter{a0f0a0f}
+      Action: "android.intent.action.USER_REMOVED"
+  * ReceiverList{6c9077c 390 system/1000/u-1 local:4426e6f}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{9c82805}
+      Action: "android.intent.action.PACKAGE_ADDED"
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Action: "android.intent.action.PACKAGE_CHANGED"
+      Action: "android.intent.action.QUERY_PACKAGE_RESTART"
+      Action: "android.intent.action.PACKAGE_RESTARTED"
+      Action: "android.intent.action.PACKAGE_DATA_CLEARED"
+      Scheme: "package"
+    Filter #1: BroadcastFilter{f48c05a}
+      Action: "android.intent.action.UID_REMOVED"
+      Action: "android.intent.action.USER_STOPPED"
+      Action: "android.intent.action.PACKAGES_SUSPENDED"
+      Action: "android.intent.action.PACKAGES_UNSUSPENDED"
+    Filter #2: BroadcastFilter{c31828b}
+      Action: "android.intent.action.EXTERNAL_APPLICATIONS_AVAILABLE"
+      Action: "android.intent.action.EXTERNAL_APPLICATIONS_UNAVAILABLE"
+  * ReceiverList{d186a30 390 system/1000/u-1 local:d439b73}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{4e006a9}
+      Action: "android.accounts.LOGIN_ACCOUNTS_CHANGED"
+  * ReceiverList{2aeb58 390 system/1000/u-1 local:608483b}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{40b34b1}
+      Action: "android.intent.action.PACKAGE_ADDED"
+      Action: "android.intent.action.PACKAGE_CHANGED"
+      Scheme: "package"
+  * ReceiverList{d773f94 390 system/1000/u0 local:dd497e7}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{19d5a3d}
+      Action: "android.net.conn.CONNECTIVITY_CHANGE"
+  * ReceiverList{3d31d03 390 system/1000/u-1 local:b8ed9b2}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{70c7480}
+      Action: "android.intent.action.PACKAGE_DATA_CLEARED"
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Scheme: "package"
+  * ReceiverList{8bbb5fd 707 com.android.systemui/10086/u0 remote:86ab254}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{80dc2f2}
+      Action: "android.intent.action.MANAGED_PROFILE_AVAILABLE"
+  * ReceiverList{e74c012 390 system/1000/u-1 local:5d9f39d}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{a2773e3}
+      Action: "android.intent.action.PACKAGE_REPLACED"
+      Action: "android.intent.action.PACKAGE_ADDED"
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Scheme: "package"
+  * ReceiverList{c1dc01c 1371 com.ratta.supernote.launcher/1000/u0 remote:fca258f}
+    app=1371:com.ratta.supernote.launcher/1000 pid=1371 uid=1000 user=0
+    Filter #0: BroadcastFilter{adb8425}
+      Action: "android.intent.action.TIME_TICK"
+      Action: "android.intent.action.TIME_SET"
+  * ReceiverList{ae18fa9 390 system/1000/u0 local:5767730}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{185d92e}
+      Action: "android.telephony.action.SIM_APPLICATION_STATE_CHANGED"
+  * ReceiverList{34fb4de 8962 com.android.bluetooth/1002/u0 remote:e5fcc19}
+    app=8962:com.android.bluetooth/1002 pid=8962 uid=1002 user=0
+    Filter #0: BroadcastFilter{3bfd6bf}
+      Action: "android.location.MODE_CHANGED"
+  * ReceiverList{1950dbe 390 system/1000/u0 local:2317c79}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{59aee1f}
+      Action: "android.intent.action.USER_REMOVED"
+      Action: "android.intent.action.USER_STOPPED"
+  * ReceiverList{de0c50a 707 com.android.systemui/10086/u-1 remote:b3f9175}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=-1
+    Filter #0: BroadcastFilter{479217b}
+      Action: "com.android.internal.intent.action.BUGREPORT_STARTED"
+  * ReceiverList{750b7ee 390 system/1000/u0 local:725b169}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{57d048f}
+      Action: "com.android.systemui.RELOAD_LATENCY_TRACKER_PROPERTY"
+  * ReceiverList{22f0497 8962 com.android.bluetooth/1002/u0 remote:55a1316}
+    app=8962:com.android.bluetooth/1002 pid=8962 uid=1002 user=0
+    Filter #0: BroadcastFilter{5352684}
+      Action: "android.intent.action.USER_SWITCHED"
+      Action: "android.intent.action.USER_UNLOCKED"
+  * ReceiverList{d3087cc 390 system/1000/u0 local:7b17dff}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{ad22a15}
+      Action: "android.intent.action.TIME_SET"
+      Action: "android.intent.action.TIMEZONE_CHANGED"
+      Action: "EventConditionProvider.EVALUATE"
+  * ReceiverList{88a4d3b 390 system/1000/u-1 local:99047ca}
+    app=390:system/1000 pid=390 uid=1000 user=-1
+    Filter #0: BroadcastFilter{d0d0c58}
+      Action: "android.intent.action.PACKAGE_ADDED"
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Action: "android.intent.action.PACKAGE_CHANGED"
+      Action: "android.intent.action.QUERY_PACKAGE_RESTART"
+      Action: "android.intent.action.PACKAGE_RESTARTED"
+      Action: "android.intent.action.PACKAGE_DATA_CLEARED"
+      Scheme: "package"
+    Filter #1: BroadcastFilter{c6141b1}
+      Action: "android.intent.action.UID_REMOVED"
+      Action: "android.intent.action.USER_STOPPED"
+      Action: "android.intent.action.PACKAGES_SUSPENDED"
+      Action: "android.intent.action.PACKAGES_UNSUSPENDED"
+    Filter #2: BroadcastFilter{7531696}
+      Action: "android.intent.action.EXTERNAL_APPLICATIONS_AVAILABLE"
+      Action: "android.intent.action.EXTERNAL_APPLICATIONS_UNAVAILABLE"
+  * ReceiverList{5278190 390 system/1000/u0 local:a0cf453}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{ac3a89}
+      Action: "android.os.action.CHARGING"
+      Action: "android.os.action.DISCHARGING"
+  * ReceiverList{874d014 707 com.android.systemui/10086/u0 remote:4041a67}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{49ae0bd}
+      Action: "com.android.systemui.pip.phone.NEXT"
+  * ReceiverList{8e0200e 860 com.android.phone/1001/u0 remote:86f2609}
+    app=860:com.android.phone/1001 pid=860 uid=1001 user=0
+    Filter #0: BroadcastFilter{a061a2f}
+      Action: "android.telephony.action.CARRIER_CONFIG_CHANGED"
+  * ReceiverList{7854d7f 390 system/1000/u0 local:4f9ce9e}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{98e14c}
+      Action: "SnoozeHelper.EVALUATE"
+      Scheme: "repost"
+  * ReceiverList{bd239c0 390 system/1000/u0 local:d2baf43}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{9b46f9}
+      Action: "com.android.server.notification.CountdownConditionProvider"
+  * ReceiverList{c785aec 707 com.android.systemui/10086/u0 remote:ff6299f}
+    app=707:com.android.systemui/u0a86 pid=707 uid=10086 user=0
+    Filter #0: BroadcastFilter{97aceb5}
+      Action: "android.intent.action.TIME_TICK"
+      Action: "android.intent.action.TIME_SET"
+      Action: "android.intent.action.CONFIGURATION_CHANGED"
+      Action: "android.intent.action.TIMEZONE_CHANGED"
+  * ReceiverList{3cb676a 390 system/1000/u0 local:b3fc155}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{d19845b}
+      Action: "android.app.action.ENTER_CAR_MODE"
+      Action: "android.app.action.EXIT_CAR_MODE"
+      Action: "android.app.action.ENTER_DESK_MODE"
+      Action: "android.app.action.EXIT_DESK_MODE"
+      Action: "android.intent.action.DOCK_EVENT"
+  * ReceiverList{6595ccd 390 system/1000/u0 local:c0e7264}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{1e12982}
+      Action: "android.intent.action.BATTERY_CHANGED"
+    Filter #1: BroadcastFilter{4107893}
+      Action: "android.intent.action.PACKAGE_REMOVED"
+      Scheme: "package"
+    Filter #2: BroadcastFilter{47250d0}
+      Action: "android.net.conn.CONNECTIVITY_CHANGE"
+  * ReceiverList{8b4aca9 1371 com.ratta.supernote.launcher/1000/u0 remote:a5fe830}
+    app=1371:com.ratta.supernote.launcher/1000 pid=1371 uid=1000 user=0
+    Filter #0: BroadcastFilter{53f322e}
+      Action: "android.intent.action.MEDIA_EJECT"
+      Action: "android.intent.action.MEDIA_MOUNTED"
+      Scheme: "file"
+  * ReceiverList{6dd326f 390 system/1000/u0 local:33f714e}
+    app=390:system/1000 pid=390 uid=1000 user=0
+    Filter #0: BroadcastFilter{2667b7c}
+      Action: "android.intent.action.ACTION_SHUTDOWN"
+  * ReceiverList{e9dc202 8962 com.android.bluetooth/1002/u0 remote:13f074d}
+    app=8962:com.android.bluetooth/1002 pid=8962 uid=1002 user=0
+    Filter #0: BroadcastFilter{9d46713}
+      Action: "android.bluetooth.a2dp.profile.action
+
+[TRUNCATED - Full dump available in dumpsys_all.txt]

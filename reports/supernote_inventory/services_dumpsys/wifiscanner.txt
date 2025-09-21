@@ -1,0 +1,718 @@
+Service: wifiscanner
+==================================================
+
+WifiScanningService - Log Begin ----
+2025-09-21T06:25:26.898 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T06:25:26.899 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T06:25:26.899 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T06:36:17.802 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=355,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:24Ghz & 5Ghz (DFS incl) & 6Ghz ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[  ]  } 
+2025-09-21T06:36:20.049 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=355,results=12
+2025-09-21T06:36:20.050 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=12
+2025-09-21T06:36:20.050 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=12
+2025-09-21T06:36:20.051 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=12
+2025-09-21T06:36:37.808 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=356,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T06:36:37.965 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=356,results=3
+2025-09-21T06:36:37.966 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T06:36:37.967 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T06:36:37.967 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T06:37:17.814 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=357,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T06:37:17.965 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=357,results=4
+2025-09-21T06:37:17.965 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T06:37:17.966 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T06:37:17.966 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T06:38:37.820 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=358,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T06:38:37.972 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=358,results=3
+2025-09-21T06:38:37.972 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T06:38:37.973 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T06:38:37.973 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T06:41:24.855 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=359,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T06:41:25.002 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=359,results=3
+2025-09-21T06:41:25.003 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T06:41:25.003 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T06:41:25.004 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T06:54:02.770 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=360,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:24Ghz & 5Ghz (DFS incl) & 6Ghz ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[  ]  } 
+2025-09-21T06:54:05.030 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=360,results=9
+2025-09-21T06:54:05.031 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=9
+2025-09-21T06:54:05.031 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=9
+2025-09-21T06:54:05.031 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=9
+2025-09-21T06:54:22.779 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=361,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T06:54:22.946 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=361,results=3
+2025-09-21T06:54:22.946 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T06:54:22.947 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T06:54:22.947 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T06:55:02.785 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=362,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T06:55:02.942 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=362,results=3
+2025-09-21T06:55:02.942 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T06:55:02.943 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T06:55:02.943 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T06:56:22.790 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=363,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T06:56:22.951 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=363,results=3
+2025-09-21T06:56:22.952 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T06:56:22.952 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T06:56:22.952 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T06:59:09.892 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=364,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T06:59:10.021 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=364,results=4
+2025-09-21T06:59:10.022 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T06:59:10.022 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T06:59:10.023 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T07:11:07.745 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=365,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:24Ghz & 5Ghz (DFS incl) & 6Ghz ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[  ]  } 
+2025-09-21T07:11:09.988 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=365,results=14
+2025-09-21T07:11:09.988 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=14
+2025-09-21T07:11:09.989 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=14
+2025-09-21T07:11:09.989 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=14
+2025-09-21T07:11:27.754 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=366,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T07:11:27.921 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=366,results=5
+2025-09-21T07:11:27.922 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=5
+2025-09-21T07:11:27.922 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=5
+2025-09-21T07:11:27.922 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=5
+2025-09-21T07:12:07.761 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=367,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T07:12:07.918 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=367,results=4
+2025-09-21T07:12:07.919 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T07:12:07.920 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T07:12:07.920 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T07:13:27.768 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=368,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T07:13:27.921 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=368,results=5
+2025-09-21T07:13:27.922 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=5
+2025-09-21T07:13:27.922 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=5
+2025-09-21T07:13:27.923 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=5
+2025-09-21T07:16:14.836 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=369,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T07:16:14.988 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=369,results=3
+2025-09-21T07:16:14.989 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T07:16:14.989 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T07:16:14.989 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T07:21:13.743 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=370,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T07:21:13.858 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=370,results=3
+2025-09-21T07:21:13.858 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T07:21:13.858 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T07:21:13.858 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T07:21:33.754 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=371,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T07:21:33.871 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=371,results=3
+2025-09-21T07:21:33.872 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T07:21:33.872 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T07:21:33.872 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T07:22:13.762 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=372,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T07:22:13.913 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=372,results=3
+2025-09-21T07:22:13.914 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T07:22:13.914 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T07:22:13.914 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T07:23:33.765 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=373,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T07:23:33.910 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=373,results=5
+2025-09-21T07:23:33.911 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=5
+2025-09-21T07:23:33.912 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=5
+2025-09-21T07:23:33.912 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=5
+2025-09-21T07:26:26.684 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=374,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T07:26:26.834 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=374,results=3
+2025-09-21T07:26:26.835 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T07:26:26.835 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T07:26:26.835 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T07:36:39.812 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=375,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:24Ghz & 5Ghz (DFS incl) & 6Ghz ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[  ]  } 
+2025-09-21T07:36:42.067 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=375,results=13
+2025-09-21T07:36:42.068 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=13
+2025-09-21T07:36:42.068 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=13
+2025-09-21T07:36:42.068 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=13
+2025-09-21T07:36:59.819 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=376,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T07:36:59.971 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=376,results=3
+2025-09-21T07:36:59.972 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T07:36:59.972 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T07:36:59.972 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T07:37:39.826 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=377,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T07:37:39.976 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=377,results=4
+2025-09-21T07:37:39.976 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T07:37:39.977 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T07:37:39.978 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T07:38:59.833 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=378,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T07:38:59.987 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=378,results=3
+2025-09-21T07:38:59.988 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T07:38:59.988 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T07:38:59.989 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T07:41:50.388 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=379,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T07:41:50.538 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=379,results=3
+2025-09-21T07:41:50.538 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T07:41:50.539 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T07:41:50.539 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T07:49:34.049 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=380,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T07:49:34.180 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=380,results=4
+2025-09-21T07:49:34.181 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T07:49:34.181 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T07:49:34.181 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T07:49:54.056 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=381,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T07:49:54.209 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=381,results=3
+2025-09-21T07:49:54.210 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T07:49:54.211 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T07:49:54.211 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T07:50:34.062 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=382,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T07:50:34.218 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=382,results=4
+2025-09-21T07:50:34.218 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T07:50:34.219 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T07:50:34.219 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T07:51:54.068 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=383,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T07:51:54.219 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=383,results=3
+2025-09-21T07:51:54.220 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T07:51:54.220 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T07:51:54.220 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T07:54:47.426 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=384,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T07:54:47.578 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=384,results=3
+2025-09-21T07:54:47.578 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T07:54:47.579 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T07:54:47.579 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T08:04:48.713 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=385,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:24Ghz & 5Ghz (DFS incl) & 6Ghz ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[  ]  } 
+2025-09-21T08:04:50.959 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=385,results=13
+2025-09-21T08:04:50.960 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=13
+2025-09-21T08:04:50.960 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=13
+2025-09-21T08:04:50.961 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=13
+2025-09-21T08:05:08.724 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=386,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T08:05:08.885 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=386,results=4
+2025-09-21T08:05:08.886 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T08:05:08.886 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T08:05:08.887 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T08:05:48.730 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=387,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T08:05:48.879 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=387,results=3
+2025-09-21T08:05:48.880 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T08:05:48.881 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T08:05:48.882 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T08:07:08.736 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=388,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T08:07:08.895 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=388,results=4
+2025-09-21T08:07:08.895 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T08:07:08.896 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T08:07:08.896 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T08:09:48.743 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=389,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T08:09:48.898 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=389,results=3
+2025-09-21T08:09:48.898 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T08:09:48.899 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T08:09:48.899 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T08:13:00.027 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=390,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T08:13:00.165 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=390,results=4
+2025-09-21T08:13:00.166 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T08:13:00.166 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T08:13:00.167 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T08:22:13.703 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=391,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T08:22:13.811 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=391,results=4
+2025-09-21T08:22:13.811 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T08:22:13.811 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T08:22:13.811 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T08:22:33.738 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=392,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T08:22:33.845 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=392,results=3
+2025-09-21T08:22:33.845 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T08:22:33.845 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T08:22:33.845 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T08:23:13.745 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=393,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T08:23:13.899 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=393,results=3
+2025-09-21T08:23:13.900 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T08:23:13.901 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T08:23:13.901 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T08:24:33.749 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=394,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T08:24:33.896 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=394,results=4
+2025-09-21T08:24:33.896 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T08:24:33.897 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T08:24:33.897 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T08:27:26.693 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=395,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T08:27:26.829 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=395,results=3
+2025-09-21T08:27:26.830 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T08:27:26.830 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T08:27:26.831 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T08:39:35.695 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=396,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:24Ghz & 5Ghz (DFS incl) & 6Ghz ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[  ]  } 
+2025-09-21T08:39:37.939 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=396,results=11
+2025-09-21T08:39:37.939 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=11
+2025-09-21T08:39:37.940 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=11
+2025-09-21T08:39:37.940 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=11
+2025-09-21T08:39:55.704 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=397,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T08:39:55.854 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=397,results=3
+2025-09-21T08:39:55.855 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T08:39:55.855 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T08:39:55.855 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T08:40:35.712 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=398,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T08:40:35.866 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=398,results=5
+2025-09-21T08:40:35.866 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=5
+2025-09-21T08:40:35.867 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=5
+2025-09-21T08:40:35.867 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=5
+2025-09-21T08:41:55.718 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=399,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T08:41:55.872 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=399,results=3
+2025-09-21T08:41:55.872 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T08:41:55.873 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T08:41:55.874 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T08:44:42.814 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=400,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T08:44:42.961 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=400,results=3
+2025-09-21T08:44:42.961 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T08:44:42.962 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T08:44:42.962 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T08:49:02.714 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=401,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T08:49:02.858 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=401,results=4
+2025-09-21T08:49:02.858 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T08:49:02.858 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T08:49:02.858 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T08:49:22.722 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=402,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T08:49:22.874 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=402,results=3
+2025-09-21T08:49:22.874 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T08:49:22.875 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T08:49:22.875 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T08:50:02.729 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=403,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T08:50:02.880 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=403,results=4
+2025-09-21T08:50:02.881 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T08:50:02.881 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T08:50:02.881 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T08:51:22.736 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=404,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T08:51:22.884 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=404,results=3
+2025-09-21T08:51:22.884 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T08:51:22.885 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T08:51:22.885 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T08:54:02.742 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=405,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T08:54:02.893 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=405,results=3
+2025-09-21T08:54:02.893 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T08:54:02.894 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T08:54:02.894 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T08:58:41.684 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=406,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T08:58:41.821 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=406,results=5
+2025-09-21T08:58:41.821 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=5
+2025-09-21T08:58:41.822 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=5
+2025-09-21T08:58:41.822 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=5
+2025-09-21T09:10:36.718 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=407,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:24Ghz & 5Ghz (DFS incl) & 6Ghz ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[  ]  } 
+2025-09-21T09:10:38.975 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=407,results=15
+2025-09-21T09:10:38.975 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=15
+2025-09-21T09:10:38.975 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=15
+2025-09-21T09:10:38.976 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=15
+2025-09-21T09:10:56.728 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=408,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T09:10:56.881 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=408,results=4
+2025-09-21T09:10:56.882 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T09:10:56.882 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T09:10:56.882 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T09:11:36.733 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=409,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T09:11:36.897 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=409,results=4
+2025-09-21T09:11:36.898 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T09:11:36.899 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T09:11:36.899 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T09:12:56.739 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=410,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T09:12:56.890 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=410,results=4
+2025-09-21T09:12:56.891 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T09:12:56.891 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T09:12:56.892 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T09:15:43.792 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=411,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T09:15:43.932 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=411,results=4
+2025-09-21T09:15:43.932 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T09:15:43.932 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T09:15:43.932 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T09:23:13.696 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=412,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T09:23:13.819 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=412,results=3
+2025-09-21T09:23:13.819 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T09:23:13.819 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T09:23:13.819 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T09:23:33.727 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=413,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T09:23:33.856 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=413,results=3
+2025-09-21T09:23:33.856 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T09:23:33.856 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T09:23:33.856 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T09:24:28.898 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=414,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T09:24:29.042 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=414,results=3
+2025-09-21T09:24:29.042 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T09:24:29.043 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T09:24:29.044 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T09:25:48.904 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=415,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T09:25:49.055 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=415,results=4
+2025-09-21T09:25:49.055 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T09:25:49.056 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T09:25:49.056 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T09:28:28.922 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=416,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T09:28:29.073 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=416,results=3
+2025-09-21T09:28:29.074 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T09:28:29.075 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T09:28:29.075 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T09:39:19.670 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=417,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:24Ghz & 5Ghz (DFS incl) & 6Ghz ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[  ]  } 
+2025-09-21T09:39:21.907 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=417,results=6
+2025-09-21T09:39:21.907 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=6
+2025-09-21T09:39:21.908 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=6
+2025-09-21T09:39:21.908 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=6
+2025-09-21T09:39:39.677 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=418,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T09:39:39.816 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=418,results=4
+2025-09-21T09:39:39.816 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T09:39:39.817 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T09:39:39.817 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T09:40:19.682 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=419,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T09:40:19.833 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=419,results=3
+2025-09-21T09:40:19.834 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T09:40:19.834 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T09:40:19.835 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T09:41:39.688 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=420,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T09:41:39.844 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=420,results=4
+2025-09-21T09:41:39.844 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T09:41:39.845 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T09:41:39.845 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T09:56:39.746 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=421,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:24Ghz & 5Ghz (DFS incl) & 6Ghz ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[  ]  } 
+2025-09-21T09:56:41.995 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=421,results=8
+2025-09-21T09:56:41.995 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=8
+2025-09-21T09:56:41.995 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=8
+2025-09-21T09:56:41.996 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=8
+2025-09-21T09:56:59.754 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=422,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T09:56:59.911 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=422,results=4
+2025-09-21T09:56:59.912 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T09:56:59.912 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T09:56:59.913 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T09:57:39.759 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=423,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T09:57:39.906 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=423,results=3
+2025-09-21T09:57:39.906 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T09:57:39.907 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T09:57:39.907 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T09:58:59.764 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=424,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T09:58:59.918 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=424,results=4
+2025-09-21T09:58:59.918 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T09:58:59.919 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T09:58:59.919 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T10:01:46.789 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=425,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T10:01:46.920 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=425,results=4
+2025-09-21T10:01:46.920 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T10:01:46.920 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T10:01:46.920 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T10:14:00.738 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=426,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:24Ghz & 5Ghz (DFS incl) & 6Ghz ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[  ]  } 
+2025-09-21T10:14:02.997 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=426,results=12
+2025-09-21T10:14:02.997 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=12
+2025-09-21T10:14:02.998 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=12
+2025-09-21T10:14:02.998 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=12
+2025-09-21T10:14:20.745 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=427,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T10:14:20.889 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=427,results=4
+2025-09-21T10:14:20.890 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T10:14:20.890 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T10:14:20.890 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T10:15:00.750 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=428,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T10:15:00.903 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=428,results=3
+2025-09-21T10:15:00.904 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T10:15:00.904 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T10:15:00.905 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T10:16:20.756 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=429,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T10:16:20.914 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=429,results=4
+2025-09-21T10:16:20.914 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T10:16:20.915 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T10:16:20.915 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T10:19:07.790 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=430,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T10:19:07.934 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=430,results=4
+2025-09-21T10:19:07.935 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T10:19:07.935 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T10:19:07.935 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T10:24:13.675 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=431,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T10:24:13.801 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=431,results=4
+2025-09-21T10:24:13.801 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T10:24:13.801 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T10:24:13.801 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T10:24:33.692 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=432,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T10:24:33.813 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=432,results=3
+2025-09-21T10:24:33.813 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T10:24:33.814 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T10:24:33.814 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T10:25:13.699 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=433,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T10:25:13.859 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=433,results=4
+2025-09-21T10:25:13.859 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T10:25:13.860 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T10:25:13.860 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T10:26:33.706 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=434,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T10:26:33.852 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=434,results=3
+2025-09-21T10:26:33.853 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T10:26:33.853 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T10:26:33.854 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T10:29:26.615 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=435,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T10:29:26.788 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=435,results=4
+2025-09-21T10:29:26.789 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T10:29:26.790 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T10:29:26.790 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T10:40:10.649 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=436,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:24Ghz & 5Ghz (DFS incl) & 6Ghz ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[  ]  } 
+2025-09-21T10:40:12.885 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=436,results=9
+2025-09-21T10:40:12.886 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=9
+2025-09-21T10:40:12.886 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=9
+2025-09-21T10:40:12.886 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=9
+2025-09-21T10:40:30.656 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=437,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T10:40:30.814 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=437,results=4
+2025-09-21T10:40:30.814 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T10:40:30.815 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T10:40:30.815 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T10:41:10.665 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=438,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T10:41:10.817 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=438,results=4
+2025-09-21T10:41:10.817 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T10:41:10.818 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T10:41:10.818 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T10:42:30.671 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=439,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T10:42:30.824 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=439,results=4
+2025-09-21T10:42:30.825 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T10:42:30.825 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T10:42:30.826 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T10:45:17.739 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=440,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T10:45:17.887 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=440,results=3
+2025-09-21T10:45:17.887 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T10:45:17.888 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T10:45:17.888 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T10:57:17.656 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=441,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:24Ghz & 5Ghz (DFS incl) & 6Ghz ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[  ]  } 
+2025-09-21T10:57:19.894 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=441,results=11
+2025-09-21T10:57:19.895 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=11
+2025-09-21T10:57:19.895 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=11
+2025-09-21T10:57:19.896 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=11
+2025-09-21T10:57:37.665 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=442,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T10:57:37.832 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=442,results=3
+2025-09-21T10:57:37.833 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T10:57:37.833 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T10:57:37.833 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T10:58:17.670 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=443,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T10:58:17.821 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=443,results=4
+2025-09-21T10:58:17.822 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T10:58:17.823 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T10:58:17.823 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T10:59:37.670 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=444,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T10:59:37.795 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=444,results=4
+2025-09-21T10:59:37.796 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T10:59:37.796 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T10:59:37.796 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T11:02:24.756 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=445,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T11:02:24.911 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=445,results=4
+2025-09-21T11:02:24.912 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T11:02:24.913 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T11:02:24.913 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T11:08:45.648 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=446,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T11:08:45.769 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=446,results=3
+2025-09-21T11:08:45.769 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T11:08:45.770 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T11:08:45.770 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T11:09:05.654 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=447,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T11:09:05.804 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=447,results=4
+2025-09-21T11:09:05.804 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T11:09:05.805 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T11:09:05.805 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T11:09:45.661 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=448,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T11:09:45.812 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=448,results=3
+2025-09-21T11:09:45.813 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T11:09:45.813 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T11:09:45.814 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T11:11:05.667 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=449,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T11:11:05.818 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=449,results=4
+2025-09-21T11:11:05.819 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T11:11:05.820 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T11:11:05.820 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T11:14:00.022 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=450,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T11:14:00.160 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=450,results=4
+2025-09-21T11:14:00.160 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T11:14:00.161 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T11:14:00.161 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T13:27:17.595 - registerScanListener: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=451
+2025-09-21T13:27:17.811 - deregisterScanListener: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=451
+2025-09-21T13:27:17.928 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=453,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:24Ghz & 5Ghz (DFS incl) & 6Ghz ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[  ]  } 
+2025-09-21T13:27:19.941 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=454,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:24Ghz & 5Ghz (DFS incl) & 6Ghz ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[  ]  } 
+2025-09-21T13:27:20.317 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=453,results=18
+2025-09-21T13:27:20.317 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=454,results=18
+2025-09-21T13:27:20.317 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=18
+2025-09-21T13:27:20.318 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=18
+2025-09-21T13:27:20.318 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=18
+2025-09-21T13:27:39.945 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=455,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T13:27:40.104 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=455,results=4
+2025-09-21T13:27:40.105 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=4
+2025-09-21T13:27:40.105 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=4
+2025-09-21T13:27:40.105 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=4
+2025-09-21T13:27:59.950 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=456,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T13:28:00.101 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=456,results=3
+2025-09-21T13:28:00.102 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T13:28:00.102 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T13:28:00.103 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T13:28:39.950 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=457,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T13:28:40.068 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=457,results=3
+2025-09-21T13:28:40.068 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T13:28:40.069 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T13:28:40.069 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+2025-09-21T13:29:59.957 - addSingleScanRequest: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=458,WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 channels:[ 2452 5805  ]  } 
+2025-09-21T13:30:00.096 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=458,results=3
+2025-09-21T13:30:00.096 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=1,results=3
+2025-09-21T13:30:00.096 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=2,results=3
+2025-09-21T13:30:00.096 - singleScanResults: ClientInfo[uid=1000,android.os.Messenger@222418a],Id=3,results=3
+WifiScanningService - Log End ----
+
+clients:
+  ClientInfo[uid=1000,android.os.Messenger@222418a]
+listeners:
+schedule:
+  base period: 30000
+  max ap per scan: 32
+  batched scans: 10
+  buckets:
+WifiPnoScanStateMachine:
+ total records=22
+ rec[0]: time=09-18 11:48:13.505 processed=DefaultState org=DefaultState dest=StartedState what=159774(0x2701e)
+ rec[1]: time=09-18 11:48:14.122 processed=StartedState org=StartedState dest=<null> what=159774(0x2701e)
+ rec[2]: time=09-18 12:54:41.875 processed=DefaultState org=StartedState dest=DefaultState what=159775(0x2701f)
+ rec[3]: time=09-18 16:21:51.370 processed=DefaultState org=DefaultState dest=StartedState what=159774(0x2701e)
+ rec[4]: time=09-18 16:21:51.603 processed=StartedState org=StartedState dest=<null> what=159774(0x2701e)
+ rec[5]: time=09-18 16:21:51.693 processed=StartedState org=StartedState dest=<null> what=159768(0x27018)
+ rec[6]: time=09-18 16:29:54.782 processed=DefaultState org=StartedState dest=DefaultState what=159775(0x2701f)
+ rec[7]: time=09-18 16:51:18.351 processed=DefaultState org=DefaultState dest=StartedState what=159774(0x2701e)
+ rec[8]: time=09-18 16:51:18.610 processed=StartedState org=StartedState dest=<null> what=159774(0x2701e)
+ rec[9]: time=09-18 16:51:18.722 processed=StartedState org=StartedState dest=<null> what=159768(0x27018)
+ rec[10]: time=09-18 16:59:22.876 processed=DefaultState org=StartedState dest=DefaultState what=159775(0x2701f)
+ rec[11]: time=09-19 13:39:22.231 processed=DefaultState org=DefaultState dest=StartedState what=159774(0x2701e)
+ rec[12]: time=09-19 13:39:22.438 processed=StartedState org=StartedState dest=<null> what=159774(0x2701e)
+ rec[13]: time=09-19 13:39:22.536 processed=StartedState org=StartedState dest=<null> what=159768(0x27018)
+ rec[14]: time=09-19 14:19:21.834 processed=DefaultState org=StartedState dest=DefaultState what=159775(0x2701f)
+ rec[15]: time=09-20 15:53:57.411 processed=DefaultState org=DefaultState dest=StartedState what=159774(0x2701e)
+ rec[16]: time=09-20 15:53:57.622 processed=StartedState org=StartedState dest=<null> what=159774(0x2701e)
+ rec[17]: time=09-20 15:53:57.705 processed=StartedState org=StartedState dest=<null> what=159768(0x27018)
+ rec[18]: time=09-21 11:17:30.953 processed=DefaultState org=StartedState dest=DefaultState what=159775(0x2701f)
+ rec[19]: time=09-21 13:27:17.597 processed=DefaultState org=DefaultState dest=StartedState what=159774(0x2701e)
+ rec[20]: time=09-21 13:27:17.814 processed=StartedState org=StartedState dest=<null> what=159774(0x2701e)
+ rec[21]: time=09-21 13:27:17.913 processed=StartedState org=StartedState dest=<null> what=159768(0x27018)
+curState=StartedState
+
+WifiSingleScanStateMachine:
+ total records=3415
+ rec[0]: time=09-21 10:40:30.816 processed=ScanningState org=ScanningState dest=IdleState what=160000(0x27100)
+ rec[1]: time=09-21 10:41:10.707 processed=DriverStartedState org=IdleState dest=ScanningState what=159765(0x27015)
+ rec[2]: time=09-21 10:41:10.815 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[3]: time=09-21 10:41:10.815 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[4]: time=09-21 10:41:10.816 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[5]: time=09-21 10:41:10.816 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[6]: time=09-21 10:41:10.819 processed=ScanningState org=ScanningState dest=IdleState what=160000(0x27100)
+ rec[7]: time=09-21 10:42:30.715 processed=DriverStartedState org=IdleState dest=ScanningState what=159765(0x27015)
+ rec[8]: time=09-21 10:42:30.823 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[9]: time=09-21 10:42:30.823 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[10]: time=09-21 10:42:30.823 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[11]: time=09-21 10:42:30.823 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[12]: time=09-21 10:42:30.826 processed=ScanningState org=ScanningState dest=IdleState what=160000(0x27100)
+ rec[13]: time=09-21 10:45:17.781 processed=DriverStartedState org=IdleState dest=ScanningState what=159765(0x27015)
+ rec[14]: time=09-21 10:45:17.886 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[15]: time=09-21 10:45:17.886 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[16]: time=09-21 10:45:17.886 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[17]: time=09-21 10:45:17.889 processed=ScanningState org=ScanningState dest=IdleState what=160000(0x27100)
+ rec[18]: time=09-21 10:57:17.751 processed=DriverStartedState org=IdleState dest=ScanningState what=159765(0x27015)
+ rec[19]: time=09-21 10:57:19.892 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[20]: time=09-21 10:57:19.893 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[21]: time=09-21 10:57:19.893 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[22]: time=09-21 10:57:19.893 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[23]: time=09-21 10:57:19.893 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[24]: time=09-21 10:57:19.893 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[25]: time=09-21 10:57:19.893 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[26]: time=09-21 10:57:19.893 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[27]: time=09-21 10:57:19.894 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[28]: time=09-21 10:57:19.894 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[29]: time=09-21 10:57:19.894 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[30]: time=09-21 10:57:19.896 processed=ScanningState org=ScanningState dest=IdleState what=160000(0x27100)
+ rec[31]: time=09-21 10:57:37.717 processed=DriverStartedState org=IdleState dest=ScanningState what=159765(0x27015)
+ rec[32]: time=09-21 10:57:37.832 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[33]: time=09-21 10:57:37.832 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[34]: time=09-21 10:57:37.832 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[35]: time=09-21 10:57:37.834 processed=ScanningState org=ScanningState dest=IdleState what=160000(0x27100)
+ rec[36]: time=09-21 10:58:17.712 processed=DriverStartedState org=IdleState dest=ScanningState what=159765(0x27015)
+ rec[37]: time=09-21 10:58:17.820 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[38]: time=09-21 10:58:17.820 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[39]: time=09-21 10:58:17.820 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[40]: time=09-21 10:58:17.821 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[41]: time=09-21 10:58:17.823 processed=ScanningState org=ScanningState dest=IdleState what=160000(0x27100)
+ rec[42]: time=09-21 10:59:37.685 processed=DriverStartedState org=IdleState dest=ScanningState what=159765(0x27015)
+ rec[43]: time=09-21 10:59:37.794 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[44]: time=09-21 10:59:37.794 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[45]: time=09-21 10:59:37.794 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[46]: time=09-21 10:59:37.794 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[47]: time=09-21 10:59:37.797 processed=ScanningState org=ScanningState dest=IdleState what=160000(0x27100)
+ rec[48]: time=09-21 11:02:24.805 processed=DriverStartedState org=IdleState dest=ScanningState what=159765(0x27015)
+ rec[49]: time=09-21 11:02:24.910 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[50]: time=09-21 11:02:24.911 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[51]: time=09-21 11:02:24.911 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[52]: time=09-21 11:02:24.911 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[53]: time=09-21 11:02:24.914 processed=ScanningState org=ScanningState dest=IdleState what=160000(0x27100)
+ rec[54]: time=09-21 11:08:45.709 processed=DriverStartedState org=IdleState dest=ScanningState what=159765(0x27015)
+ rec[55]: time=09-21 11:08:45.766 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[56]: time=09-21 11:08:45.767 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[57]: time=09-21 11:08:45.769 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[58]: time=09-21 11:08:45.770 processed=ScanningState org=ScanningState dest=IdleState what=160000(0x27100)
+ rec[59]: time=09-21 11:09:05.698 processed=DriverStartedState org=IdleState dest=ScanningState what=159765(0x27015)
+ rec[60]: time=09-21 11:09:05.803 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[61]: time=09-21 11:09:05.803 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[62]: time=09-21 11:09:05.803 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[63]: time=09-21 11:09:05.803 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[64]: time=09-21 11:09:05.806 processed=ScanningState org=ScanningState dest=IdleState what=160000(0x27100)
+ rec[65]: time=09-21 11:09:45.704 processed=DriverStartedState org=IdleState dest=ScanningState what=159765(0x27015)
+ rec[66]: time=09-21 11:09:45.810 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[67]: time=09-21 11:09:45.810 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[68]: time=09-21 11:09:45.810 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[69]: time=09-21 11:09:45.814 processed=ScanningState org=ScanningState dest=IdleState what=160000(0x27100)
+ rec[70]: time=09-21 11:11:05.709 processed=DriverStartedState org=IdleState dest=ScanningState what=159765(0x27015)
+ rec[71]: time=09-21 11:11:05.817 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[72]: time=09-21 11:11:05.817 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[73]: time=09-21 11:11:05.817 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[74]: time=09-21 11:11:05.818 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[75]: time=09-21 11:11:05.821 processed=ScanningState org=ScanningState dest=IdleState what=160000(0x27100)
+ rec[76]: time=09-21 11:14:00.053 processed=DriverStartedState org=IdleState dest=ScanningState what=159765(0x27015)
+ rec[77]: time=09-21 11:14:00.158 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[78]: time=09-21 11:14:00.158 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[79]: time=09-21 11:14:00.159 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[80]: time=09-21 11:14:00.159 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[81]: time=09-21 11:14:00.161 processed=ScanningState org=ScanningState dest=IdleState what=160000(0x27100)
+ rec[82]: time=09-21 11:17:30.953 processed=DefaultState org=IdleState dest=DefaultState what=159775(0x2701f)
+ rec[83]: time=09-21 13:27:17.597 processed=DefaultState org=DefaultState dest=IdleState what=159774(0x2701e)
+ rec[84]: time=09-21 13:27:17.597 processed=DefaultState org=IdleState dest=<null> what=159773(0x2701d)
+ rec[85]: time=09-21 13:27:17.814 processed=DriverStartedState org=IdleState dest=<null> what=159774(0x2701e)
+ rec[86]: time=09-21 13:27:17.936 processed=DriverStartedState org=IdleState dest=ScanningState what=159765(0x27015)
+ rec[87]: time=09-21 13:27:19.945 processed=DriverStartedState org=ScanningState dest=<null> what=159765(0x27015)
+ rec[88]: time=09-21 13:27:20.313 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[89]: time=09-21 13:27:20.314 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[90]: time=09-21 13:27:20.314 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[91]: time=09-21 13:27:20.314 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[92]: time=09-21 13:27:20.314 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[93]: time=09-21 13:27:20.314 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[94]: time=09-21 13:27:20.315 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[95]: time=09-21 13:27:20.315 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[96]: time=09-21 13:27:20.315 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[97]: time=09-21 13:27:20.315 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[98]: time=09-21 13:27:20.315 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[99]: time=09-21 13:27:20.315 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[100]: time=09-21 13:27:20.315 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[101]: time=09-21 13:27:20.316 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[102]: time=09-21 13:27:20.316 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[103]: time=09-21 13:27:20.316 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[104]: time=09-21 13:27:20.316 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[105]: time=09-21 13:27:20.316 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[106]: time=09-21 13:27:20.318 processed=ScanningState org=ScanningState dest=IdleState what=160000(0x27100)
+ rec[107]: time=09-21 13:27:39.981 processed=DriverStartedState org=IdleState dest=ScanningState what=159765(0x27015)
+ rec[108]: time=09-21 13:27:40.103 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[109]: time=09-21 13:27:40.103 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[110]: time=09-21 13:27:40.103 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[111]: time=09-21 13:27:40.103 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[112]: time=09-21 13:27:40.105 processed=ScanningState org=ScanningState dest=IdleState what=160000(0x27100)
+ rec[113]: time=09-21 13:27:59.994 processed=DriverStartedState org=IdleState dest=ScanningState what=159765(0x27015)
+ rec[114]: time=09-21 13:28:00.100 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[115]: time=09-21 13:28:00.100 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[116]: time=09-21 13:28:00.100 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[117]: time=09-21 13:28:00.103 processed=ScanningState org=ScanningState dest=IdleState what=160000(0x27100)
+ rec[118]: time=09-21 13:28:39.962 processed=DriverStartedState org=IdleState dest=ScanningState what=159765(0x27015)
+ rec[119]: time=09-21 13:28:40.067 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[120]: time=09-21 13:28:40.067 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[121]: time=09-21 13:28:40.067 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[122]: time=09-21 13:28:40.070 processed=ScanningState org=ScanningState dest=IdleState what=160000(0x27100)
+ rec[123]: time=09-21 13:29:59.999 processed=DriverStartedState org=IdleState dest=ScanningState what=159765(0x27015)
+ rec[124]: time=09-21 13:30:00.095 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[125]: time=09-21 13:30:00.095 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[126]: time=09-21 13:30:00.095 processed=ScanningState org=ScanningState dest=<null> what=160001(0x27101)
+ rec[127]: time=09-21 13:30:00.096 processed=ScanningState org=ScanningState dest=IdleState what=160000(0x27100)
+curState=IdleState
+
+Latest scan results:
+    BSSID              Frequency      RSSI           Age(sec)     SSID                                 Flags
+  18:a5:ff:86:d9:26       2452        -24            290.140    RooneyTunes                       [WPA2-PSK-CCMP][RSN-PSK+SAE-CCMP][ESS]
+  18:a5:22:8d:d9:27       5805        -39            290.140                                      [WPA2-PSK-CCMP][RSN-PSK+SAE-CCMP][ESS]
+  18:a5:ff:86:d9:27       5805        -40            290.140    RooneyTunes                       [WPA2-PSK-CCMP][RSN-PSK+SAE-CCMP][ESS]
+  42:f8:df:07:64:cc       2452        -42            290.140    DIRECT-ziCC-G7000series           [WPA2-PSK-CCMP][RSN-PSK-CCMP][ESS][WPS]
+  4a:4b:d4:53:29:e0       2437        -68            290.140    HOME-A710-2.4                     [WPA2-PSK-CCMP][RSN-PSK-CCMP][ESS][WPS]
+  4a:4b:d4:53:29:e5       2437        -68            290.140                                      [WPA2-EAP-CCMP][RSN-EAP-CCMP][ESS]
+  ae:4c:a5:53:66:85       2437        -78            290.140                                      [WPA2-PSK-CCMP][RSN-PSK-CCMP][ESS]
+  4a:4b:d4:5a:29:e9       5220        -78            290.140    HOME-A710-5                       [WPA2-PSK-CCMP][RSN-PSK-CCMP][ESS][WPS]
+  4a:4b:d4:5a:29:eb       5220        -78            290.140    xfinitywifi                       [ESS]
+  2c:00:ab:ca:3c:20       2427        -79            290.140    ATThNtCRqs                        [WPA2-PSK-CCMP][RSN-PSK-CCMP][ESS][WPS]
+  4a:4b:d4:5a:29:ec       5220        -79            290.140                                      [WPA2-PSK-CCMP][RSN-PSK-CCMP][ESS]
+  4a:4b:d4:5a:29:ee       5220        -79            290.140                                      [WPA2-EAP-CCMP][RSN-EAP-CCMP][ESS]
+  ae:4c:a5:53:66:84       2437        -80            290.140    mtyoung                           [WPA2-PSK-CCMP][RSN-PSK-CCMP][ESS][WPS]
+  ae:4c:a5:53:66:81       2437        -80            290.140                                      [WPA2-EAP-CCMP][RSN-EAP-CCMP][ESS]
+  18:a5:ff:55:b1:4c       2447        -83            290.140    Visnic                            [WPA2-PSK-CCMP][RSN-PSK+SAE-CCMP][ESS]
+  4a:4b:d4:5a:29:ed       5220        -85            290.140    Xfinity Mobile                    [WPA2-EAP-CCMP][RSN-EAP-CCMP][ESS][PASSPOINT]
+  18:a5:da:5c:b1:4d       5260        -88            290.140                                      [WPA2-PSK-CCMP][RSN-PSK+SAE-CCMP][ESS]
+  18:a5:ff:55:b1:4d       5260        -90            290.140    Visnic                            [WPA2-PSK-CCMP][RSN-PSK+SAE-CCMP][ESS]
+
+Latest native scan results:
+    BSSID              Frequency      RSSI           Age(sec)     SSID                                 Flags
+  42:f8:df:07:64:cc       2452        -43            130.328    DIRECT-ziCC-G7000series           [WPA2-PSK-CCMP][RSN-PSK-CCMP][ESS][WPS]
+  18:a5:ff:86:d9:26       2452        -26            130.328    RooneyTunes                       [WPA2-PSK-CCMP][RSN-PSK+SAE-CCMP][ESS]
+  18:a5:ff:86:d9:27       5805        -39            130.328    RooneyTunes                       [WPA2-PSK-CCMP][RSN-PSK+SAE-CCMP][ESS]
+Latest native pno scan results:
+Latest native scan results IEs:
+00174449524543542d7a6943432d473730303073657269657301088c129824b048606c0301092a01002d1a2c0103ff0000000000000000000000000000000000000000000030140100000fac040100000fac040100000fac0200003d1609080000000000000000000000000000000000000000dd180050f2020101800003a4000027a4000042435e0062322f00dda10050f204104a0001101044000102103b000103104700100000000000001000800042f8df0764cc1021000a43414e4f4e20494e432e1023000c4737303030207365726965731024000c4737303030207365726965731042000c3432463844463037363443431054000800030050f2040005101100174449524543542d7a6943432d4737303030736572696573100800020000103c0001011049000600372a000120
+000b526f6f6e657954756e6573010882848b960c1218240301090706555320010b1e2a010032043048606c30180100000fac040100000fac040200000fac02000fac088c000b0503001a0000460572000000003b0254002d1aef0917ffffffff000000000000000001000000000000000000003d16090706000000000000000000000000000000000000007f0a04000802010001400040f40120ff20230500081a441002200e920f03af10000c00aaffaaff3b1cc7711cc7711cc771ff0724f43f0025fcffff022703ff0e260008a9ff2fa9ff4575ff6575ffdd180050f2020101810003a4000027a4000042435e0062322f00dd04506f9a1e
+000b526f6f6e657954756e657301088c129824b048606c0301a10710555320240417340418640c1895051e0030180100000fac040100000fac040200000fac02000fac088c000b050400060000460572000000003b0280002d1aef0917ffffffff000000000000000001000000000000000000003d16a10704000000000000000000000000000000000000007f0a04000802010001400040bf0cb1798b33aaff0000aaff0020c005019b00fcffc304023c3c3cf40120ff20230500081a441004200e920f03af10000c00aaffaaff3b1cc7711cc7711cc771ff0724f43f002efcffff022703ff0e260008a9ff2fa9ff4575ff6575ffdd180050f2020101810003a4000027a4000042435e0062322f00dd04506f9a1e
+
+--------- 0.082s was the duration of dumpsys wifiscanner, ending at: 2025-09-21 13:32:10
+-------------------------------------------------------------------------------

@@ -1,0 +1,58 @@
+Service: color_display
+==================================================
+
+COLOR DISPLAY MANAGER dumpsys (color_display)
+Night display:
+    Not available
+Global saturation:
+    Not available
+App Saturation: 
+    com.android.permissioncontroller:
+        0:
+            mSaturationLevels: {}
+            mControllerRefs count: 3
+    com.android.provision:
+        0:
+            mSaturationLevels: {}
+            mControllerRefs count: 1
+    com.android.settings:
+        0:
+            mSaturationLevels: {}
+            mControllerRefs count: 3
+    com.inkwriter.fromteacher:
+        0:
+            mSaturationLevels: {}
+            mControllerRefs count: 2
+    com.ratta.settings:
+        0:
+            mSaturationLevels: {}
+            mControllerRefs count: 3
+    com.ratta.supernote.browser:
+        0:
+            mSaturationLevels: {}
+            mControllerRefs count: 1
+    com.ratta.supernote.inbox:
+        0:
+            mSaturationLevels: {}
+            mControllerRefs count: 2
+    com.ratta.supernote.launcher:
+        0:
+            mSaturationLevels: {}
+            mControllerRefs count: 1
+    com.ratta.supernote.note:
+        0:
+            mSaturationLevels: {}
+            mControllerRefs count: 2
+    com.ratta.supernote.setupwizard:
+        0:
+            mSaturationLevels: {}
+            mControllerRefs count: 9
+    com.supernote.document:
+        0:
+            mSaturationLevels: {}
+            mControllerRefs count: 1
+Display white balance:
+    Not available
+Color mode: -1
+--------- 0.002s was the duration of dumpsys color_display, ending at: 2025-09-21 13:31:50
+-------------------------------------------------------------------------------

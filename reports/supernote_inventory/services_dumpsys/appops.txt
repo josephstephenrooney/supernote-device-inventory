@@ -1,0 +1,498 @@
+Service: appops
+==================================================
+
+Current AppOps Service state:
+  Settings:
+    top_state_settle_time=+5s0ms
+    fg_service_state_settle_time=+5s0ms
+    bg_state_settle_time=+1s0ms
+
+  Op mode watchers:
+    Op COARSE_LOCATION:
+      #0: ModeCallback{3f69245 watchinguid=-1 flags=0x1 op=COARSE_LOCATION from uid=1000 pid=390}
+      #1: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op READ_CONTACTS:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op WRITE_CONTACTS:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op READ_CALL_LOG:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op WRITE_CALL_LOG:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op READ_CALENDAR:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op WRITE_CALENDAR:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op CALL_PHONE:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op READ_SMS:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op RECEIVE_SMS:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op RECEIVE_MMS:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op RECEIVE_WAP_PUSH:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op SEND_SMS:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op WRITE_SETTINGS:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op SYSTEM_ALERT_WINDOW:
+      #0: ModeCallback{524154a watchinguid=-1 flags=0x0 op=SYSTEM_ALERT_WINDOW from uid=1000 pid=390}
+      #1: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op CAMERA:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op RECORD_AUDIO:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op TOAST_WINDOW:
+      #0: ModeCallback{524154a watchinguid=-1 flags=0x0 op=SYSTEM_ALERT_WINDOW from uid=1000 pid=390}
+    Op READ_PHONE_STATE:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op ADD_VOICEMAIL:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op USE_SIP:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op PROCESS_OUTGOING_CALLS:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op BODY_SENSORS:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op READ_CELL_BROADCASTS:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op READ_EXTERNAL_STORAGE:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+      #1: ModeCallback{7483145 watchinguid=-1 flags=0x0 op=READ_EXTERNAL_STORAGE from uid=u0a87 pid=1224}
+    Op WRITE_EXTERNAL_STORAGE:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+      #1: ModeCallback{7483145 watchinguid=-1 flags=0x0 op=READ_EXTERNAL_STORAGE from uid=u0a87 pid=1224}
+    Op GET_ACCOUNTS:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+      #1: ModeCallback{d17055b watchinguid=-1 flags=0x0 op=GET_ACCOUNTS from uid=1000 pid=390}
+    Op RUN_IN_BACKGROUND:
+      #0: ModeCallback{1c95fb6 watchinguid=-1 flags=0x0 op=RUN_IN_BACKGROUND from uid=1000 pid=390}
+    Op READ_PHONE_NUMBERS:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op INSTANT_APP_START_FOREGROUND:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op ANSWER_PHONE_CALLS:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op RUN_ANY_IN_BACKGROUND:
+      #0: ModeCallback{1fdf2a watchinguid=-1 flags=0x0 op=RUN_ANY_IN_BACKGROUND from uid=1000 pid=390}
+    Op ACCEPT_HANDOVER:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op ACTIVITY_RECOGNITION:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op SMS_FINANCIAL_TRANSACTIONS:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op WRITE_MEDIA_VIDEO:
+      #0: ModeCallback{7483145 watchinguid=-1 flags=0x0 op=READ_EXTERNAL_STORAGE from uid=u0a87 pid=1224}
+    Op WRITE_MEDIA_IMAGES:
+      #0: ModeCallback{7483145 watchinguid=-1 flags=0x0 op=READ_EXTERNAL_STORAGE from uid=u0a87 pid=1224}
+    Op LEGACY_STORAGE:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+      #1: ModeCallback{7483145 watchinguid=-1 flags=0x0 op=READ_EXTERNAL_STORAGE from uid=u0a87 pid=1224}
+    Op ACCESS_MEDIA_LOCATION:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+      #1: ModeCallback{7483145 watchinguid=-1 flags=0x0 op=READ_EXTERNAL_STORAGE from uid=u0a87 pid=1224}
+    Op MANAGE_EXTERNAL_STORAGE:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+      #1: ModeCallback{7483145 watchinguid=-1 flags=0x0 op=READ_EXTERNAL_STORAGE from uid=u0a87 pid=1224}
+    Op INTERACT_ACROSS_PROFILES:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op LOADER_USAGE_STATS:
+      #0: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+    Op NO_ISOLATED_STORAGE:
+      #0: ModeCallback{7483145 watchinguid=-1 flags=0x0 op=READ_EXTERNAL_STORAGE from uid=u0a87 pid=1224}
+  All op mode watchers:
+    13a4c6a: ModeCallback{d17055b watchinguid=-1 flags=0x0 op=GET_ACCOUNTS from uid=1000 pid=390}
+    1b8fab5: ModeCallback{524154a watchinguid=-1 flags=0x0 op=SYSTEM_ALERT_WINDOW from uid=1000 pid=390}
+    20a6dbc: ModeCallback{7483145 watchinguid=-1 flags=0x0 op=READ_EXTERNAL_STORAGE from uid=u0a87 pid=1224}
+    a4c7b51: ModeCallback{1c95fb6 watchinguid=-1 flags=0x0 op=RUN_IN_BACKGROUND from uid=1000 pid=390}
+    c404015: ModeCallback{1fdf2a watchinguid=-1 flags=0x0 op=RUN_ANY_IN_BACKGROUND from uid=1000 pid=390}
+    ee1b2bc: ModeCallback{3f69245 watchinguid=-1 flags=0x1 op=COARSE_LOCATION from uid=1000 pid=390}
+    f9f391f: ModeCallback{72cf46c watchinguid=-1 flags=0x0 op=READ_SMS from uid=1000 pid=390}
+  All op active watchers:
+    22c85af ->
+        [CAMERA]
+        ActiveCallback{38bd3b4 watchinguid=-1 from uid=u0a87 pid=1224}
+    aab64b7 ->
+        [CAMERA]
+        ActiveCallback{e422bdd watchinguid=-1 from uid=1000 pid=390}
+    b6d8f51 ->
+        [COARSE_LOCATION, FINE_LOCATION, SYSTEM_ALERT_WINDOW, CAMERA, RECORD_AUDIO, PHONE_CALL_MICROPHONE, PHONE_CALL_CAMERA]
+        ActiveCallback{f4514b4 watchinguid=-1 from uid=u0a86 pid=707}
+  All op started watchers:
+    24e90c4 ->
+        [COARSE_LOCATION, FINE_LOCATION, CAMERA, RECORD_AUDIO]
+        StartedCallback{5783352 watchinguid=-1 from uid=1000 pid=390}
+  All op noted watchers:
+    8f6e3b6 ->
+        [COARSE_LOCATION, FINE_LOCATION, SYSTEM_ALERT_WINDOW, CAMERA, RECORD_AUDIO, PHONE_CALL_MICROPHONE, PHONE_CALL_CAMERA]
+        NotedCallback{2fb75bf watchinguid=-1 from uid=u0a86 pid=707}
+    dbc6356 ->
+        [COARSE_LOCATION, FINE_LOCATION, CAMERA, RECORD_AUDIO]
+        NotedCallback{3ab848c watchinguid=-1 from uid=1000 pid=390}
+
+  Uid 0:
+    state=cch
+    capability=---
+    appWidgetVisible=false
+    Package com.android.phone:
+      MANAGE_IPSEC_TUNNELS (allow): 
+  Uid 1000:
+    state=pers
+    capability=LCM
+    appWidgetVisible=false
+    Package com.ratta.search:
+      ACCESS_MEDIA_LOCATION (allow): 
+        null=[
+          Access: [pers-tpd] 2025-09-18 11:49:19.089 (-3d1h42m30s392ms) proxy[uid=10087, pkg=com.android.providers.media.module, attributionTag=null]
+        ]
+      MANAGE_EXTERNAL_STORAGE (default): 
+        null=[
+          Reject: [pers-s]2025-09-18 11:48:18.695 (-3d1h43m30s786ms)
+        ]
+    Package com.ratta.settings:
+      SYSTEM_ALERT_WINDOW (default): 
+        null=[
+          Access: [pers-s] 2025-09-20 16:09:53.119 (-21h21m56s362ms) duration=+3s518ms
+        ]
+    Package com.ratta.supernote.inbox:
+      WAKE_LOCK (allow): 
+        null=[
+          Access: [pers-s] 2025-09-20 18:31:24.897 (-19h0m24s584ms) duration=+13ms
+        ]
+    Package android:
+      COARSE_LOCATION (allow): 
+      FINE_LOCATION (allow / switch COARSE_LOCATION=allow): 
+        null=[
+          Access: [pers-s] 2025-09-21 13:27:23.639 (-4m25s842ms)
+        ]
+      VIBRATE (allow): 
+        null=[
+          Access: [pers-s] 2025-09-21 13:27:16.410 (-4m33s71ms) duration=+728ms
+        ]
+      WAKE_LOCK (allow): 
+        null=[
+          Access: [pers-s] 2025-09-21 13:27:21.431 (-4m28s50ms) duration=+36ms
+        ]
+      MONITOR_LOCATION (allow / switch COARSE_LOCATION=allow): 
+        SensorNotificationService=[
+          Access: [pers-s] 2025-09-18 11:48:15.995 (-3d1h43m33s486ms) duration=+3d1h43m30s753ms
+          Running start at: +3d1h43m30s749ms
+        ]
+      GET_USAGE_STATS (default): 
+        null=[
+          Reject: [pers-s]2025-09-21 13:27:17.162 (-4m32s319ms)
+        ]
+      TURN_ON_SCREEN (allow): 
+        null=[
+          Access: [pers-s] 2025-09-21 13:27:16.394 (-4m33s87ms)
+        ]
+    Package com.ratta.supernote.launcher:
+      COARSE_LOCATION (allow): 
+      FINE_LOCATION (allow / switch COARSE_LOCATION=allow): 
+        null=[
+          Access: [pers-s] 2025-09-21 13:27:22.545 (-4m26s936ms)
+        ]
+      SYSTEM_ALERT_WINDOW (default): 
+        null=[
+          Access: [pers-s] 2025-09-20 18:18:36.840 (-19h13m12s641ms) duration=+56s984ms
+        ]
+      WAKE_LOCK (allow): 
+        null=[
+          Access: [pers-s] 2025-09-18 11:48:21.934 (-3d1h43m27s547ms) duration=+202ms
+        ]
+    Package com.ratta.supernote.browser:
+      COARSE_LOCATION (allow): 
+      FINE_LOCATION (allow / switch COARSE_LOCATION=allow): 
+        null=[
+          Access: [pers-s] 2025-09-21 13:27:23.660 (-4m25s821ms)
+        ]
+    Package com.android.inputmethod.keyboard:
+      WAKE_LOCK (allow): 
+        null=[
+          Access: [pers-s] 2025-09-19 14:09:31.754 (-1d23h22m17s727ms) duration=+6m54s339ms
+        ]
+    Package com.engineer.corelogger:
+      START_FOREGROUND (allow): 
+        null=[
+          Access: [pers-s] 2025-09-18 11:48:19.828 (-3d1h43m29s653ms) duration=+3d1h43m26s921ms
+          Running start at: +3d1h43m26s916ms
+        ]
+    Package com.ratta.supernote.note:
+      WAKE_LOCK (allow): 
+        null=[
+          Access: [pers-s] 2025-09-20 17:02:05.120 (-20h29m44s361ms) duration=+30ms
+        ]
+    Package com.ratta.supernote.task:
+      WAKE_LOCK (allow): 
+        null=[
+          Access: [pers-s] 2025-09-18 11:48:24.985 (-3d1h43m24s496ms) duration=+10s42ms
+        ]
+    Package com.android.settings:
+      SYSTEM_ALERT_WINDOW (default): 
+        null=[
+          Access: [pers-s] 2025-09-19 13:42:02.134 (-1d23h49m47s347ms) duration=+10s806ms
+        ]
+      GET_USAGE_STATS (default): 
+        null=[
+          Reject: [pers-s]2025-09-20 17:53:30.490 (-19h38m18s991ms)
+        ]
+    Package com.ratta.supernote.setupwizard:
+      COARSE_LOCATION (allow): 
+      FINE_LOCATION (allow / switch COARSE_LOCATION=allow): 
+        null=[
+          Access: [pers-s] 2025-09-18 11:49:04.581 (-3d1h42m44s900ms)
+        ]
+    Package com.supernote.document:
+      WAKE_LOCK (allow): 
+        null=[
+          Access: [pers-s] 2025-09-19 13:41:04.168 (-1d23h50m45s313ms) duration=+1s330ms
+        ]
+  Uid 1001:
+    state=pers
+    capability=LCM
+    appWidgetVisible=false
+    foregroundOps:
+      COARSE_LOCATION: WATCHER
+    hasForegroundWatchers=true
+      COARSE_LOCATION: mode=foreground
+      LEGACY_STORAGE: mode=ignore
+    Package com.android.phone:
+      READ_SMS (allow): 
+        null=[
+          Access: [pers-tp] 2025-09-18 11:48:26.365 (-3d1h43m23s116ms)
+        ]
+      WAKE_LOCK (allow): 
+        null=[
+          Access: [pers-s] 2025-09-18 11:48:26.541 (-3d1h43m22s940ms) duration=+785ms
+        ]
+  Uid 1002:
+    state=pers
+    capability=LCM
+    appWidgetVisible=false
+    foregroundOps:
+      COARSE_LOCATION: WATCHER
+    hasForegroundWatchers=true
+      COARSE_LOCATION: mode=foreground
+      LEGACY_STORAGE: mode=ignore
+    Package com.android.bluetooth:
+      WAKE_LOCK (allow): 
+        null=[
+          Access: [pers-s] 2025-09-21 13:27:19.087 (-4m30s394ms) duration=+1ms
+          Access: [bg-s] 2025-09-19 14:19:24.961 (-1d23h12m24s520ms) duration=+7ms
+        ]
+      GET_USAGE_STATS (default): 
+        null=[
+          Reject: [pers-s]2025-09-21 13:27:19.076 (-4m30s405ms)
+        ]
+  Uid 1037:
+    state=cch
+    capability=---
+    appWidgetVisible=false
+  Uid 1041:
+    state=cch
+    capability=---
+    appWidgetVisible=false
+    Package audioserver:
+      WAKE_LOCK (allow): 
+        null=[
+          Access: [cch-s] 2025-09-18 11:48:12.155 (-3d1h43m37s326ms) duration=+2ms
+        ]
+      GET_USAGE_STATS (default): 
+        null=[
+          Reject: [cch-s]2025-09-20 18:31:24.830 (-19h0m24s651ms)
+        ]
+  Uid 1068:
+    state=pers
+    capability=LCM
+    appWidgetVisible=false
+  Uid 1073:
+    state=pers
+    capability=LCM
+    appWidgetVisible=false
+    foregroundOps:
+      COARSE_LOCATION: WATCHER
+    hasForegroundWatchers=true
+      COARSE_LOCATION: mode=foreground
+    Package com.android.networkstack:
+      WAKE_LOCK (allow): 
+        null=[
+          Access: [pers-s] 2025-09-19 14:12:06.946 (-1d23h19m42s535ms) duration=+4s261ms
+        ]
+    Package com.android.networkstack.tethering:
+      FINE_LOCATION (allow / switch COARSE_LOCATION=allow): 
+        null=[
+          Access: [pers-s] 2025-09-21 13:27:17.886 (-4m31s595ms)
+        ]
+  Uid 2000:
+    state=cch
+    capability=---
+    appWidgetVisible=false
+      LEGACY_STORAGE: mode=allow
+    Package com.android.shell:
+      WRITE_EXTERNAL_STORAGE (allow): 
+        null=[
+          Access: [cch-s] 2025-09-18 12:29:19.304 (-3d1h2m30s177ms)
+        ]
+      WRITE_MEDIA_VIDEO (deny): 
+        null=[
+          Reject: [cch-s]2025-09-18 12:29:19.309 (-3d1h2m30s172ms)
+        ]
+      WRITE_MEDIA_IMAGES (deny): 
+        null=[
+          Reject: [cch-s]2025-09-18 12:29:19.307 (-3d1h2m30s174ms)
+        ]
+  Uid u0a63:
+    state=bg
+    capability=---
+    appWidgetVisible=false
+      LEGACY_STORAGE: mode=allow
+    Package com.android.mtp:
+      WRITE_EXTERNAL_STORAGE (allow): 
+        null=[
+          Access: [bg-s] 2025-09-18 11:48:18.588 (-3d1h43m30s893ms)
+        ]
+  Uid u0a64:
+    state=cch
+    capability=---
+    appWidgetVisible=false
+      LEGACY_STORAGE: mode=allow
+  Uid u0a65:
+    state=cch
+    capability=---
+    appWidgetVisible=false
+  Uid u0a66:
+    state=cch
+    capability=---
+    appWidgetVisible=false
+  Uid u0a67:
+    state=cch
+    capability=---
+    appWidgetVisible=false
+  Uid u0a69:
+    state=cch
+    capability=---
+    appWidgetVisible=false
+      COARSE_LOCATION: mode=ignore
+  Uid u0a71:
+    state=cch
+    capability=---
+    appWidgetVisible=false
+      LEGACY_STORAGE: mode=allow
+  Uid u0a78:
+    state=cch
+    capability=---
+    appWidgetVisible=false
+      COARSE_LOCATION: mode=ignore
+      LEGACY_STORAGE: mode=allow
+  Uid u0a79:
+    state=cch
+    capability=---
+    appWidgetVisible=false
+      COARSE_LOCATION: mode=ignore
+  Uid u0a80:
+    state=cch
+    capability=---
+    appWidgetVisible=false
+  Uid u0a81:
+    state=cch
+    capability=---
+    appWidgetVisible=false
+      READ_PHONE_STATE: mode=ignore
+  Uid u0a83:
+    state=cch
+    capability=---
+    appWidgetVisible=false
+  Uid u0a84:
+    state=cch
+    capability=---
+    appWidgetVisible=false
+  Uid u0a85:
+    state=cch
+    capability=---
+    appWidgetVisible=false
+      LEGACY_STORAGE: mode=ignore
+  Uid u0a86:
+    state=pers
+    capability=LCM
+    appWidgetVisible=false
+    foregroundOps:
+      COARSE_LOCATION: WATCHER
+    hasForegroundWatchers=true
+      COARSE_LOCATION: mode=foreground
+      LEGACY_STORAGE: mode=allow
+    Package com.android.systemui:
+      TOAST_WINDOW (allow): 
+        null=[
+          Access: [pers-s] 2025-09-20 20:00:49.390 (-17h31m0s91ms) duration=+3s534ms
+        ]
+  Uid u0a87:
+    state=pers
+    capability=LCM
+    appWidgetVisible=false
+      LEGACY_STORAGE: mode=allow
+    Package com.android.providers.media.module:
+      WRITE_SETTINGS (default): 
+        null=[
+          Reject: [pers-s]2025-09-18 11:48:35.525 (-3d1h43m13s956ms)
+        ]
+      READ_EXTERNAL_STORAGE (allow): 
+        null=[
+          Access: [pers-s] 2025-09-20 17:53:44.477 (-19h38m5s4ms)
+        ]
+      WRITE_EXTERNAL_STORAGE (allow): 
+        null=[
+          Access: [pers-s] 2025-09-20 17:53:33.516 (-19h38m15s965ms)
+        ]
+      ACCESS_MEDIA_LOCATION (allow): 
+        null=[
+          Access: [pers-tp] 2025-09-18 11:49:19.089 (-3d1h42m30s392ms)
+        ]
+  Uid u0a88:
+    state=cch
+    capability=---
+    appWidgetVisible=false
+  Uid u0a89:
+    state=fg
+    capability=---
+    appWidgetVisible=false
+    foregroundOps:
+      COARSE_LOCATION: WATCHER
+    hasForegroundWatchers=true
+      COARSE_LOCATION: mode=foreground
+  Uid u0a92:
+    state=top
+    capability=LCM
+    appWidgetVisible=false
+      READ_EXTERNAL_STORAGE: mode=ignore
+      WRITE_EXTERNAL_STORAGE: mode=ignore
+      LEGACY_STORAGE: mode=ignore
+    Package com.inkwriter.fromteacher:
+      WRITE_MEDIA_AUDIO (deny): 
+        null=[
+          Reject: [top-s]2025-09-20 18:29:22.595 (-19h2m26s886ms)
+        ]
+      WRITE_MEDIA_VIDEO (deny): 
+        null=[
+          Reject: [top-s]2025-09-20 18:29:22.596 (-19h2m26s885ms)
+        ]
+      WRITE_MEDIA_IMAGES (deny): 
+        null=[
+          Reject: [top-s]2025-09-20 18:29:22.597 (-19h2m26s884ms)
+        ]
+      MANAGE_EXTERNAL_STORAGE (default): 
+        null=[
+          Reject: [top-s]2025-09-20 18:29:22.583 (-19h2m26s898ms)
+        ]
+      NO_ISOLATED_STORAGE (deny): 
+        null=[
+          Reject: [top-s]2025-09-20 18:29:22.583 (-19h2m26s898ms)
+        ]
+  Uid u0ai9000:
+    state=cch
+    capability=---
+    appWidgetVisible=false
+
+--------- 0.013s was the duration of dumpsys appops, ending at: 2025-09-21 13:31:49
+-------------------------------------------------------------------------------

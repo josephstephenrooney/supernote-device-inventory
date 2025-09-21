@@ -1,0 +1,34 @@
+EXTRACTED SERVICE DUMPS
+======================
+
+Total services extracted: 28
+
+Services:
+  - accessibility
+  - activity
+  - activity_task
+  - alarm
+  - android.hardware.power.IPower/default
+  - appops
+  - battery
+  - batteryproperties
+  - batterystats
+  - bluetooth_manager
+  - color_display
+  - content
+  - device_policy
+  - display
+  - input
+  - input_method
+  - inputflinger
+  - jobscheduler
+  - notification
+  - package
+  - package_native
+  - power
+  - usagestats
+  - wifi
+  - wifinl80211
+  - wifip2p
+  - wifiscanner
+  - window
